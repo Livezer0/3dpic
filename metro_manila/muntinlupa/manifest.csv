@@ -1,0 +1,3 @@
+rank,name,height_m,floors,osm,status,file,mapillary_url,captured,photographer,distance_m,off_centre_deg,license
+1,Crimson Hotel,102,27,way/568837224,ok,001_crimson-hotel.jpg,https://www.mapillary.com/app/?pKey=502454617571457,2018-09-25,mhayd,90,4,CC BY-SA 4.0
+2,Entrata,102,27,way/568837223,ok,002_entrata.jpg,https://www.mapillary.com/app/?pKey=1065308380861799,2022-04-26,kaart_2,88,0,CC BY-SA 4.0

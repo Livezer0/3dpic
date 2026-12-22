@@ -1,0 +1,3 @@
+rank,name,height_m,floors,osm,status,file,mapillary_url,captured,photographer,distance_m,off_centre_deg,license
+1,Park Royal,213,52,way/807067426,ok,001_park-royal.jpg,https://www.mapillary.com/app/?pKey=1254805158840025,2024-05-05,kaartcam,41,4,CC BY-SA 4.0
+2,Aspire Tower,172,48,way/308673931,ok,002_aspire-tower.jpg,https://www.mapillary.com/app/?pKey=340598192378391,2024-04-07,kaart_4,117,0,CC BY-SA 4.0

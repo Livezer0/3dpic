@@ -1,0 +1,2042 @@
+city,rank,name,type,height_m,floors,height_from,footprint_m2,reason,lat,lon,osm
+Caloocan,1,Salma,apartments,38,12,floors,708,tall,14.682631,121.016455,way/552855208
+Caloocan,2,Caloocan City Hall,civic,25,8,floors,2000,tall,14.648854,120.990608,way/559912017
+Caloocan,3,Lucio Tan Building,,25,8,floors,1855,tall,14.659646,120.977025,way/266413295
+Caloocan,4,Tan Yan Kee Building,,25,8,floors,3200,tall,14.658466,120.977018,way/266413070
+Caloocan,5,SM City Grand Central,retail,13,4,floors,22316,largest,14.654968,120.984745,way/48173643
+Caloocan,6,United Container Corporation,industrial,,,,13139,largest,14.718065,121.009029,way/542686742
+Caloocan,7,PNR Rolling Stock Maintenance Building,industrial,,,,11677,largest,14.653637,120.973719,way/266413453
+Caloocan,8,Paper City Corporation,,,,,11571,largest,14.709196,121.010802,way/124951710
+Caloocan,9,Metroplaza Vicas Mall,commercial,,,,11420,largest,14.748757,121.036474,way/1417972638
+Caloocan,10,Kai Mall Zabarte,,,,,11375,largest,14.75673,121.044357,way/587707462
+Caloocan,11,Puregold,,9,3,floors,9294,largest,14.65641,120.982733,way/265573279
+Caloocan,12,SM Center Sangandaan,retail,9,3,floors,9018,largest,14.658315,120.971918,way/354423184
+Caloocan,13,Victory Plaza Caloocan,,22,7,floors,8474,largest,14.655616,120.982942,way/114098680
+Caloocan,14,Metroplaza Mall,commercial,6,2,floors,8437,largest,14.769546,121.080673,way/924382341
+Caloocan,15,Puregold,,,,,5828,largest,14.755604,121.043057,way/151821398
+Caloocan,16,Choice Farm,industrial,,,,5493,largest,14.717558,121.000846,way/570123673
+Caloocan,17,WalterMart,,,,,5452,largest,14.641807,120.976212,way/312353877
+Caloocan,18,CVM Finance and Credit Corp.-Zabarte Branch,,,,,4791,largest,14.757837,121.044324,way/1013121413
+Caloocan,19,Caloocan,,6,2,floors,4768,largest,14.654646,120.974192,way/801909039
+Caloocan,20,"FDT BUILDING, MCU",,,,,4668,largest,14.658433,120.986243,way/121783527
+Caloocan,21,iMall,retail,,,,4342,largest,14.757062,121.058648,way/529685634
+Caloocan,22,Toyota Balintawak,,,,,4337,largest,14.657874,120.995924,way/121783528
+Caloocan,23,Puregold,retail,,,,3949,largest,14.7414,121.023658,way/577337472
+Caloocan,24,Ehya Plaza,retail,3,1,floors,3907,largest,14.755465,121.042262,way/1341431412
+Caloocan,25,Engineering Building,university,,,,3821,largest,14.659549,120.977889,way/116909113
+Caloocan,26,Hotel Sogo,,,,,3514,largest,14.658528,120.99514,way/265755614
+Caloocan,27,Araneta Square Mall,,13,4,floors,3481,largest,14.6568,120.983312,way/114098682
+Caloocan,28,Extension Building,,,,,3427,largest,14.756441,121.042703,way/528390899
+Caloocan,29,Main Building,,,,,3331,largest,14.756441,121.043278,way/220863277
+Caloocan,30,SM Hypermarket,retail,13,4,floors,3146,largest,14.657513,120.983482,way/114098675
+Las Piñas,1,Liran,,127,41,height,1326,tall,14.444445,120.999492,way/1061956967
+Las Piñas,2,Cadence,residential,125,40,height,1609,tall,14.444994,120.999296,way/1061956968
+Las Piñas,3,Stellan,,54,15,height,721,tall,14.445693,120.998578,way/1061956966
+Las Piñas,4,Tower 1,apartments,47,15,floors,1443,tall,14.430644,121.010108,way/378663715
+Las Piñas,5,Tower 2,apartments,47,15,floors,1105,tall,14.431245,121.00958,way/378663714
+Las Piñas,6,Tower 3,apartments,47,15,floors,1241,tall,14.431787,121.009003,way/682263397
+Las Piñas,7,Tower 4,apartments,47,15,floors,1179,tall,14.430894,121.010356,way/849099195
+Las Piñas,8,One Townsquare Place,commercial,43,12,height,2556,tall,14.42915,121.020104,way/153301774
+Las Piñas,9,Tower 1,apartments,37,10,height,1710,tall,14.472962,120.977768,way/890851026
+Las Piñas,10,Tower 2,apartments,37,10,height,1811,tall,14.473033,120.977499,way/890851034
+Las Piñas,11,Building C,apartments,36,10,height,2171,tall,14.431511,121.018114,way/912751916
+Las Piñas,12,Dr. Filemon C. Aguilar Memorial College of Las Piñas College of Engineering,,31,10,floors,1543,tall,14.446255,120.984964,way/1447048944
+Las Piñas,13,Aria,residential,28,9,floors,1382,tall,14.428297,121.016793,way/620079147
+Las Piñas,14,Blanca,apartments,28,9,floors,1176,tall,14.42794,121.016489,way/620079148
+Las Piñas,15,Clara,apartments,28,9,floors,1077,tall,14.427653,121.01681,way/691423367
+Las Piñas,16,Eurotel,hotel,27,6,height,744,tall,14.433993,121.012741,way/153302286
+Las Piñas,17,SM Southmall Main Building,commercial,9,3,floors,58628,largest,14.43303,121.010663,way/24956046
+Las Piñas,18,Uniwide Metromall,,13,4,floors,34601,largest,14.448168,120.989697,way/24956318
+Las Piñas,19,Dragon Center,,,,,19215,largest,14.449589,120.979637,way/28049710
+Las Piñas,20,Francisco Motors Corporation,,,,,19145,largest,14.447786,120.995481,way/28422233
+Las Piñas,21,SM Center Las Piñas,retail,6,2,floors,17325,largest,14.448863,120.980828,way/42293456
+Las Piñas,22,Floriad Lifestyle,retail,,,,14764,largest,14.476974,120.984647,way/775180741
+Las Piñas,23,SM Hypermarket Casimiro,,,,,11412,largest,14.445051,120.990405,way/97800503
+Las Piñas,24,South Tower,commercial,,,,10732,largest,14.431479,121.011552,way/526510526
+Las Piñas,25,Cerca Enterprise Plaza,,13,4,floors,9341,largest,14.424216,121.020607,way/1061229884
+Las Piñas,26,Village Square,retail,6,2,floors,8554,largest,14.429234,121.020652,way/311492427
+Las Piñas,27,Sika Philippines,,,,,5721,largest,14.427809,121.003594,way/157206902
+Las Piñas,28,Brittany Palazzo,church,,,,4968,largest,14.37048,121.008597,way/670300998
+Las Piñas,29,The Tent,entertainment,,,,4309,largest,14.476245,120.986416,way/892740289
+Las Piñas,30,Alabang West Parade,retail,6,2,floors,3999,largest,14.413187,121.016381,way/894783461
+Makati,1,The Stratford Residences,,312,74,height,3711,tall,14.566509,121.027252,way/301875277
+Makati,2,The Estate Makati,,277,54,height,876,tall,14.55319,121.027094,way/703806510
+Makati,3,North Tower,,276,69,height,1785,tall,14.559527,121.027408,way/914506295
+Makati,4,Trump Tower at Century City,apartments,251,57,height,868,tall,14.565173,121.028301,way/368314130
+Makati,5,Century Spire Residence,residential,250,60,height,1657,tall,14.566346,121.02816,way/1331269502
+Makati,6,The Gramercy Residences,residential,250,73,height,2560,tall,14.565627,121.028447,way/119300655
+Makati,7,South Tower,,217,57,height,1786,tall,14.558946,121.027128,way/914506294
+Makati,8,Garden Towers 2,apartments,215,60,height,1328,tall,14.549447,121.024654,way/538447152
+Makati,9,Knightsbridge Residences,residential,210,60,height,1054,tall,14.567328,121.027677,way/253778125
+Makati,10,Edades Tower and Garden Villas,apartments,205,54,height,1458,tall,14.566218,121.036455,way/532115277
+Makati,11,Garden Towers 1,apartments,200,54,height,1252,tall,14.549851,121.025167,way/538447151
+Makati,12,Philamlife Tower,commercial,200,47,height,2909,tall,14.557421,121.021765,way/22788808
+Makati,13,Milano Residences,residential,196,53,height,781,tall,14.567083,121.027281,way/532010558
+Makati,14,The Proscenium Residences,apartments,195,57,height,1490,tall,14.565643,121.03919,way/538171378
+Makati,15,Ayala Triangle Gardens Tower 2,office,195,40,height,2515,tall,14.557605,121.025463,way/914505605
+Makati,16,Sakura Tower,apartments,191,51,height,1159,tall,14.566996,121.038897,way/448966905
+Makati,17,Kirov Tower,apartments,184,52,height,1328,tall,14.566752,121.038034,way/448966904
+Makati,18,LKG Tower,,180,39,height,1179,tall,14.559281,121.017986,way/35893545
+Makati,19,The Shang Grand Tower,residential,180,46,height,1610,tall,14.554753,121.021429,way/35982644
+Makati,20,Lincoln Tower,apartments,176,47,height,1235,tall,14.566258,121.038999,way/448966907
+Makati,21,One Roxas Triangle,apartments,174,51,height,1704,tall,14.559478,121.02889,way/532115278
+Makati,22,Two Roxas Triangle,,174,51,height,1705,tall,14.559928,121.028089,way/538489721
+Makati,23,Makati Commerce Tower,office,170,36,height,3433,tall,14.559979,121.01101,way/1061945408
+Makati,24,Tower 6789,office,170,33,height,1462,tall,14.557954,121.020071,way/35893548
+Makati,25,Lorraine Tower,apartments,168,45,height,1217,tall,14.566108,121.038207,way/448966906
+Makati,26,Rizal Tower,apartments,161,47,height,1487,tall,14.564357,121.035096,way/24547895
+Makati,27,Tower One & Exchange Plaza,,160,35,height,1816,tall,14.556549,121.022474,way/29018268
+Makati,28,I’M Hotel,hotel,156,40,height,1162,tall,14.564623,121.029693,way/115951431
+Makati,29,Century Diamond Tower,,150,41,height,2045,tall,14.566984,121.028039,way/925194483
+Makati,30,Pacific Plaza Condominium,residential,150,52,height,1509,tall,14.552326,121.028124,way/36987506
+Makati,31,Luxe Tower,parking,150,40,height,911,tall,14.559725,121.024414,way/35116825
+Makati,32,The Gentry Residences,,149,46,height,1228,tall,14.558204,121.020636,way/1061369089
+Makati,33,The Eton Residences,residential,146,39,height,1290,tall,14.553976,121.020306,way/35982674
+Makati,34,Zuellig Building,office,146,31,height,2125,tall,14.557924,121.026595,way/368385871
+Makati,35,Greenbelt Parkplace,residential,145,39,height,1039,tall,14.554774,121.018976,way/35992834
+Makati,36,Burgundy Corporate Tower,commercial,142,38,height,1745,tall,14.560077,121.012963,way/36980159
+Makati,37,Cityland Pasong Tamo Tower,apartments,142,38,height,2102,tall,14.549756,121.013276,way/37613753
+Makati,38,Makati Executive Tower III,residential,142,38,height,1571,tall,14.557872,121.008692,way/36992595
+Makati,39,Solstice Tower 1,,138,41,height,1320,tall,14.574485,121.01848,way/924971177
+Makati,40,Solstice Tower 2,,138,41,height,1290,tall,14.574326,121.019004,way/924971178
+Makati,41,Brio Tower,apartments,138,37,height,1940,tall,14.562775,121.042572,way/1022449215
+Makati,42,The Peak,office,138,38,height,666,tall,14.560087,121.01956,way/35912247
+Makati,43,Luna Gardens,apartments,135,39,height,1053,tall,14.565087,121.035088,way/24547947
+Makati,44,The Metropolitan,,135,36,height,1388,tall,14.563912,121.039006,way/1063192665
+Makati,45,Somerset Dowell Tower Residences,residential,134,35,height,755,tall,14.559451,121.024921,way/35064595
+Makati,46,Makati Executive Tower II,residential,131,35,height,944,tall,14.557313,121.008566,way/36992594
+Makati,47,Oxford Suites Makati,,130,30,height,735,tall,14.563693,121.029817,way/96691309
+Makati,48,Senta,,128,41,floors,1217,tall,14.554826,121.016894,way/36730842
+Makati,49,The Columns,apartments,128,41,floors,2037,tall,14.55163,121.015688,way/35569377
+Makati,50,Antel Spa Suites,hotel,127,32,height,915,tall,14.566287,121.028975,way/115951433
+Makati,51,St Giles Hotel,hotel,127,34,height,660,tall,14.564201,121.029497,way/97048327
+Makati,52,West of Ayala,office,127,34,height,1529,tall,14.559927,121.012664,way/36980160
+Makati,53,Palm Towers,apartments,125,40,floors,1420,tall,14.563394,121.010035,way/154422832
+Makati,54,BPI-Philam Life Makati,commercial,123,33,height,1258,tall,14.559794,121.017307,way/35893546
+Makati,55,City Garden Grand Hotel,hotel,120,,height,887,tall,14.564766,121.029146,way/363501341
+Makati,56,BDO Towers Valero,office,119,33,height,1953,tall,14.558961,121.025162,way/35394225
+Makati,57,Centuria Medical Center,hospital,118,31,height,2245,tall,14.566638,121.028418,way/532013383
+Makati,58,Forbes Tower,hotel,116,31,height,1877,tall,14.559769,121.025577,way/29005089
+Makati,59,Tiffany Place,residential,116,31,height,700,tall,14.55988,121.024977,way/35116733
+Makati,60,Valero Grand Suites,hotel,116,31,height,660,tall,14.559153,121.023848,way/35423080
+Makati,61,The Stiles Enterprise Plaza Circuit Makati,,116,37,floors,1884,tall,14.572392,121.018671,way/924971180
+Makati,62,Tower 1,apartments,113,36,floors,990,tall,14.560154,121.009892,way/291739370
+Makati,63,Tower 2,apartments,113,36,floors,985,tall,14.560446,121.009619,way/291739371
+Makati,64,Avida Towers San Lorenzo,apartments,112,30,height,5840,tall,14.550128,121.012822,way/1068373265
+Makati,65,Easton Place,residential,112,30,height,834,tall,14.559409,121.019881,way/35909194
+Makati,66,The Ellis,,112,30,height,643,tall,14.560535,121.018824,way/35912243
+Makati,67,139 Corporate Center,commercial,112,30,height,1598,tall,14.557991,121.022062,way/35775471
+Makati,68,PSBank Center,office,112,30,height,1770,tall,14.557625,121.022435,way/27787306
+Makati,69,PET Plans Tower,office,108,29,height,545,tall,14.562095,121.042765,way/30756170
+Makati,70,Amorsolo East,residential,107,30,height,809,tall,14.565532,121.035603,way/24547950
+Makati,71,Makati Diamond Residences,apartments,107,28,height,1988,tall,14.553894,121.020884,way/35982679
+Makati,72,The Palisades,,106,34,floors,618,tall,14.554327,121.021415,way/35982666
+Makati,73,Greenbelt Madison,residential,105,31,height,695,tall,14.557153,121.015576,way/36782193
+Makati,74,Citadel Inn,hotel,105,32,height,648,tall,14.563056,121.029239,way/221690467
+Makati,75,Makati Prime Tower,residential,105,34,height,586,tall,14.56412,121.030317,way/221967864
+Makati,76,Chatham House,office,105,28,height,946,tall,14.559577,121.019498,way/35893543
+Makati,77,The Manhattan Square,residential,105,28,height,711,tall,14.559515,121.025151,way/29005176
+Makati,78,The Stiles South Tower,office,104,28,height,1591,tall,14.572593,121.018106,way/924971181
+Makati,79,Salcedo Square,residential,103,32,height,694,tall,14.560334,121.019184,way/1061369088
+Makati,80,Citrine Residences,residential,102,27,height,714,tall,14.559837,121.019103,way/35894616
+Makati,81,TechZone,commercial,102,27,height,2590,tall,14.559091,121.009183,way/36993528
+Makati,82,Trafalgar Plaza,office,101,27,height,982,tall,14.560801,121.026326,way/29005188
+Makati,83,Greenbelt Radissons Condotel,,100,32,floors,733,tall,14.552783,121.017535,way/36705063
+Makati,84,Berjaya,hotel,100,,height,483,tall,14.56511,121.02939,way/98572693
+Makati,85,One Lafayette Square,residential,100,30,height,936,tall,14.559125,121.022001,way/32948076
+Makati,86,Antel Platinum Tower,residential,97,26,height,658,tall,14.55922,121.024059,way/35423083
+Makati,87,Circuit Makati Corporate Center One,office,97,26,height,2826,tall,14.573108,121.01831,way/620758154
+Makati,88,Grand Tower,residential,97,26,height,872,tall,14.559659,121.024164,way/35344930
+Makati,89,Island Plaza,residential,97,26,height,894,tall,14.560325,121.01998,way/35799030
+Makati,90,Ritz Tower 1,residential,97,26,height,1251,tall,14.552677,121.027745,way/162249485
+Makati,91,Ritz Tower 2,residential,97,26,height,1251,tall,14.552993,121.027411,way/162249369
+Makati,92,The Makati Tuscany,residential,95,25,height,1442,tall,14.553884,121.026316,way/27663639
+Makati,93,Keyland Centre,commercial,94,30,floors,694,tall,14.558562,121.014969,way/36776835
+Makati,94,Citiland Herrera Tower,residential,94,25,height,1308,tall,14.558985,121.01954,way/35396478
+Makati,95,Rada Regency,residential,94,25,height,1096,tall,14.556428,121.018981,way/36524246
+Makati,96,The Frabella I,residential,94,25,height,940,tall,14.555971,121.018089,way/80482888
+Makati,97,Prince Plaza II,hotel,90,24,height,806,tall,14.554138,121.022606,way/35982725
+Makati,98,Solaris One,office,90,24,height,3461,tall,14.558102,121.017376,way/36785527
+Makati,99,Sunette Tower,hotel,90,24,height,297,tall,14.563774,121.029377,way/115878673
+Makati,100,Twin Towers I,residential,90,24,height,736,tall,14.551998,121.028413,way/162248652
+Makati,101,Twin Towers II,residential,90,24,height,760,tall,14.551793,121.028749,way/162248917
+Makati,102,Kingswood Tower A,apartments,88,,height,709,tall,14.567045,121.012002,way/130860377
+Makati,103,Kingswood Tower B,apartments,88,,height,553,tall,14.567023,121.012489,way/213015946
+Makati,104,Hidalgo Place,residential,88,24,height,1744,tall,14.563791,121.035327,way/24547892
+Makati,105,Antel Corporate Center,office,87,20,height,1266,tall,14.558849,121.019751,way/35396479
+Makati,106,The Gentry Corporate Plaza,,86,23,height,1538,tall,14.558524,121.02022,way/1061369090
+Makati,107,Crown Tower,residential,86,23,height,928,tall,14.560905,121.026095,way/29086485
+Makati,108,Mandarin Oriental Hotel,hotel,86,23,height,1331,tall,14.55733,121.024867,way/925600227
+Makati,109,Nobel Plaza,office,86,23,height,866,tall,14.559958,121.01892,way/35894617
+Makati,110,West Tower,,82,22,height,1109,tall,14.542997,121.01502,way/69576068
+Makati,111,1898 Hotel,hotel,82,22,height,420,tall,14.564033,121.030536,way/469744380
+Makati,112,88 Corporate Center,office,82,22,height,838,tall,14.558139,121.022286,way/35775473
+Makati,113,City Garden Hotel,hotel,82,22,height,425,tall,14.564071,121.029376,way/97048329
+Makati,114,LPL Manor,,82,22,height,677,tall,14.559624,121.020284,way/35915676
+Makati,115,Multinational Bancorporation Centre,commercial,82,22,height,847,tall,14.559459,121.017771,way/27880652
+Makati,116,Ponte Salcedo,residential,82,22,height,908,tall,14.559244,121.020056,way/35909195
+Makati,117,One Proscenium,commercial,80,21,height,721,tall,14.565147,121.038902,way/1063192659
+Makati,118,BDO North Tower,office,78,21,height,1128,tall,14.560494,121.026894,way/29005223
+Makati,119,Makati City Hall,civic,78,22,height,2084,tall,14.570486,121.027218,way/844522094
+Makati,120,Pearl Bank Centre,office,78,21,height,890,tall,14.558947,121.023202,way/32947219
+Makati,121,Splendido Gardens,residential,78,21,height,1471,tall,14.560824,121.019372,way/34236366
+Makati,122,Y2 Residence Hotel,,78,21,height,804,tall,14.56691,121.029671,way/309392248
+Makati,123,Millenium Plaza Condominium,,78,25,floors,648,tall,14.564921,121.029252,way/98572698
+Makati,124,Phinma,,78,25,floors,878,tall,14.563963,121.037423,way/24547954
+Makati,125,The Asia Tower,,78,25,floors,1326,tall,14.551828,121.018911,way/35769190
+Makati,126,Westgate Plaza,,78,25,floors,891,tall,14.561246,121.023127,way/35914406
+Makati,127,BSA Mansion,,75,24,floors,720,tall,14.55188,121.017603,way/36701386
+Makati,128,Eton Parkview Greenbelt,residential,75,24,floors,816,tall,14.553332,121.017082,way/260727179
+Makati,129,Island Tower,,75,24,floors,530,tall,14.551978,121.015996,way/36702434
+Makati,130,LPL Center,residential,75,24,floors,804,tall,14.559079,121.021752,way/28955054
+Makati,131,League One Southgate Tower,,75,20,height,2023,tall,14.541148,121.019512,way/30112442
+Makati,132,B. A . Lepanto,office,75,20,height,1562,tall,14.558103,121.024222,way/35608151
+Makati,133,BDO Plaza,office,75,24,height,800,tall,14.558636,121.025664,way/35166203
+Makati,134,Balmori Suites,apartments,75,20,height,1496,tall,14.564674,121.036815,way/926909131
+Makati,135,Citiland Condominium 10 Tower 1,residential,75,26,height,1103,tall,14.560444,121.017151,way/34236428
+Makati,136,Citiland Condominium 10 Tower 2,residential,75,26,height,1269,tall,14.56063,121.017415,way/34236382
+Makati,137,L.V. Locsin Building,office,75,20,height,1086,tall,14.55453,121.023885,way/29103538
+Makati,138,Security Bank Centre,office,75,20,height,1493,tall,14.557189,121.019953,way/28618136
+Makati,139,The Avignon Tower,,75,20,height,738,tall,14.560777,121.018407,way/368220393
+Makati,140,8 Rockwell,commercial,71,19,height,1615,tall,14.563315,121.036717,way/78145756
+Makati,141,Edades Suite,residential,69,20,height,785,tall,14.566473,121.035239,way/291338344
+Makati,142,Amorsolo West,residential,67,18,height,754,tall,14.565603,121.035092,way/531942633
+Makati,143,SEC Headquarters,office,67,18,height,1389,tall,14.55898,121.026143,way/35117819
+Makati,144,PMI Tower,commercial,65,,height,3088,tall,14.567285,121.011539,way/942792029
+Makati,145,Circuit Makati Corporate Center Two,office,64,17,height,2169,tall,14.574013,121.018519,way/694417420
+Makati,146,MRJ Corporate Center,office,64,17,height,1087,tall,14.567614,121.031729,way/929036702
+Makati,147,Calcan Building,,63,20,floors,1366,tall,14.561896,121.011174,way/38795411
+Makati,148,Classica Tower,,63,20,floors,949,tall,14.561279,121.023797,way/35914408
+Makati,149,KL Tower,residential,63,20,floors,701,tall,14.553378,121.016864,way/36702554
+Makati,150,Cosmopolitan Tower,residential,60,16,height,950,tall,14.558504,121.021614,way/32947981
+Makati,151,Destiny Hotel,hotel,60,16,height,331,tall,14.564909,121.02994,way/913948003
+Makati,152,Frabelle Corporate Plaza,office,60,16,height,785,tall,14.560868,121.023915,way/32945966
+Makati,153,One Oculus Center,commercial,60,16,height,701,tall,14.557884,121.012671,way/36981836
+Makati,154,Victor Hotel Makati,hotel,60,14,height,292,tall,14.55325,121.012864,way/262819565
+Makati,155,Virra,residential,60,16,height,420,tall,14.563477,121.029441,way/1063192664
+Makati,156,WT Building,commercial,60,16,height,481,tall,14.56419,121.045049,way/153741189
+Makati,157,Wilcon IT Hub,commercial,56,15,height,6295,tall,14.542915,121.018132,way/37615123
+Makati,158,ACT Tower,,56,15,height,862,tall,14.561762,121.022624,way/35938027
+Makati,159,Centro Escolar University,education,56,15,height,708,tall,14.55763,121.016849,way/36784672
+Makati,160,Citiland Dela Rosa Condominium,apartments,56,15,height,2602,tall,14.557794,121.009633,way/36982145
+Makati,161,Global Tower,residential,56,15,height,567,tall,14.546577,121.010196,way/290491972
+Makati,162,LPL Plaza,residential,56,15,height,495,tall,14.559117,121.021066,way/35915681
+Makati,163,M1 Tower,office,56,15,height,1072,tall,14.561643,121.021826,way/35938025
+Makati,164,Parc Regent,residential,56,15,height,918,tall,14.56103,121.025881,way/29086646
+Makati,165,Ramon Cojuangco Building,office,56,15,height,3039,tall,14.554082,121.023489,way/27787251
+Makati,166,The Flats at Amorsolo,dormitory,56,15,height,472,tall,14.558257,121.013834,way/1068373262
+Makati,167,iAcademy,education,56,15,height,2138,tall,14.55967,121.0081,way/262829343
+Makati,168,Robinsons Summit Center,office,54,10,height,1602,tall,14.557587,121.020708,way/35893550
+Makati,169,Pryce Center,,53,17,floors,857,tall,14.562288,121.011143,way/38317829
+Makati,170,DPC Place,commercial,52,14,height,2039,tall,14.531421,121.023541,way/27832036
+Makati,171,Allied Bank Center,office,52,14,height,2775,tall,14.554993,121.023337,way/29018300
+Makati,172,Bankmer,,52,14,height,540,tall,14.555441,121.022698,way/34128573
+Makati,173,Cordova,residential,52,14,height,661,tall,14.558677,121.022115,way/32947939
+Makati,174,EuroVilla III,,52,14,height,583,tall,14.55982,121.024759,way/35116732
+Makati,175,Frabelle Business Center,office,52,14,height,901,tall,14.555789,121.017964,way/253869976
+Makati,176,Makati Bel-Air Apartments,apartments,52,14,height,866,tall,14.563713,121.030144,way/309396150
+Makati,177,Marajo Group Building,,52,14,height,293,tall,14.567047,121.030909,way/929035705
+Makati,178,Nestlé Center,office,52,14,height,1223,tall,14.564421,121.037482,way/22883036
+Makati,179,Prince Tower,residential,52,14,height,611,tall,14.560597,121.020921,way/35914413
+Makati,180,SGV I,,52,14,height,689,tall,14.55565,121.022268,way/34128558
+Makati,181,SGV II,,52,14,height,691,tall,14.55553,121.022467,way/35895371
+Makati,182,Sage House,office,52,14,height,634,tall,14.556043,121.017593,way/36785752
+Makati,183,Telecom Plaza,,52,14,height,1279,tall,14.561278,121.018594,way/35938023
+Makati,184,The Valero Tower,office,52,14,height,755,tall,14.55912,121.020261,way/35909198
+Makati,185,Urdaneta Apartments,apartments,52,14,height,1289,tall,14.551417,121.029124,way/162248157
+Makati,186,Valero Telepark,office,52,14,height,1655,tall,14.559594,121.018699,way/35893538
+Makati,187,Asian Mansion I,,50,16,floors,1012,tall,14.555195,121.020777,way/35963018
+Makati,188,Luz Building,commercial,50,16,floors,710,tall,14.553418,121.016665,way/35585521
+Makati,189,Port Royal Place,,50,16,floors,572,tall,14.555098,121.018027,way/36524216
+Makati,190,Armstrong Corporate Center,office,50,14,height,1084,tall,14.561065,121.021424,way/1061369055
+Makati,191,Isabelle Royale Hotel,hotel,49,12,height,203,tall,14.566056,121.030748,way/291339552
+Makati,192,6780 Ayala Avenue,commercial,49,13,height,1430,tall,14.557465,121.019476,way/34205538
+Makati,193,Citiland VIII,residential,49,13,height,1602,tall,14.558073,121.008995,way/36982147
+Makati,194,Lub d Manila,hotel,49,13,height,474,tall,14.566566,121.030595,way/309392249
+Makati,195,MCC Center,office,49,13,height,700,tall,14.557367,121.019656,way/34205568
+Makati,196,Tiara Oriental,hotel,49,13,height,656,tall,14.561585,121.013304,way/233816951
+Makati,197,VGP Center,commercial,49,13,height,1287,tall,14.556953,121.020279,way/34205369
+Makati,198,Classica 1,,47,15,floors,845,tall,14.561305,121.024068,way/35914409
+Makati,199,The Flats at Circuit,residential,46,12,height,1240,tall,14.573942,121.017886,way/1063170174
+Makati,200,Proscenium Theater,apartments,45,7,height,1360,tall,14.565548,121.038302,way/538171379
+Makati,201,China Bank Savings Building,office,45,12,height,821,tall,14.561292,121.018205,way/35938022
+Makati,202,MJ Plaza,,45,12,height,3022,tall,14.532585,121.022265,way/121507935
+Makati,203,AMA Computer College,college,45,12,height,699,tall,14.548291,121.012188,way/87488701
+Makati,204,BDO Salcedo Tower,office,45,12,height,1020,tall,14.559286,121.024377,way/35423001
+Makati,205,Country Space 1,office,45,12,height,714,tall,14.56178,121.022884,way/35938028
+Makati,206,Ferros Bel-Air Tower,residential,45,12,height,687,tall,14.562688,121.030333,way/309396394
+Makati,207,Insular Life Building,office,45,12,height,2118,tall,14.557309,121.020955,way/22788814
+Makati,208,LPL Mansion,residential,45,12,height,661,tall,14.559235,121.020867,way/35915680
+Makati,209,Legaspi Suites,residential,45,12,height,472,tall,14.556972,121.015622,way/36782194
+Makati,210,Liroville Apartments,apartments,45,12,height,449,tall,14.559217,121.022433,way/35344927
+Makati,211,Makati City Building II,,45,12,height,2695,tall,14.569628,121.027567,way/291200710
+Makati,212,Noble Square,office,45,12,height,960,tall,14.555873,121.022021,way/34128569
+Makati,213,One Valero Suites,apartments,45,12,height,266,tall,14.567547,121.029333,way/309399098
+Makati,214,PDCP Bank Centre,,45,12,height,784,tall,14.559961,121.01975,way/35912248
+Makati,215,Pacifica Corporate Center,office,45,12,height,505,tall,14.554472,121.013481,way/36969698
+Makati,216,Pacquiao Mansion,,45,12,height,731,tall,14.561386,121.019523,way/35912250
+Makati,217,Prince Plaza I,office,45,12,height,869,tall,14.554097,121.022276,way/35982721
+Makati,218,Royal Bellagio Hotel,hotel,45,12,height,198,tall,14.56346,121.029605,way/115878676
+Makati,219,SSHG Law Center,office,45,12,height,1643,tall,14.555383,121.019873,way/35907739
+Makati,220,SSS Makati,office,45,12,height,1875,tall,14.557882,121.018921,way/28618299
+Makati,221,STI Holdings Center,office,45,12,height,1317,tall,14.556067,121.02164,way/27787196
+Makati,222,Solar Century Tower,,45,12,height,614,tall,14.560968,121.019892,way/35912255
+Makati,223,V Corporate Center,office,45,12,height,2272,tall,14.560407,121.024899,way/34901910
+Makati,224,Vernida 4,office,45,12,height,506,tall,14.558968,121.021539,way/35915684
+Makati,225,AIM Conference Center,,44,14,floors,1295,tall,14.551867,121.018571,way/35769191
+Makati,226,Dolmar Gold Tower,,44,14,floors,650,tall,14.555595,121.018953,way/35992841
+Makati,227,The Atrium of Makati,,44,14,floors,5354,tall,14.557228,121.02621,way/22927862
+Makati,228,Alveo Financial Tower,office,43,10,height,2319,tall,14.559103,121.016755,way/1071895623
+Makati,229,"Bethany Baptist Church Educational Ministries Foundation, Inc.",school,41,11,height,300,tall,14.556429,121.003766,way/218193396
+Makati,230,Blue Cross Building,office,41,11,height,255,tall,14.567011,121.030697,way/98572691
+Makati,231,Chang An Building,commercial,41,12,height,572,tall,14.565824,121.030174,way/98572700
+Makati,232,Eco Plaza Building,,41,11,height,3443,tall,14.533772,121.023123,way/121507862
+Makati,233,Heart Tower,,41,11,height,909,tall,14.560096,121.018724,way/35894618
+Makati,234,King's Court,commercial,41,11,height,1662,tall,14.557614,121.013488,way/36969052
+Makati,235,La Maison Rada,residential,41,11,height,724,tall,14.555606,121.017843,way/36521630
+Makati,236,Leez Inn,hotel,41,11,height,204,tall,14.565603,121.030793,way/291339534
+Makati,237,Philam Life,office,41,11,height,584,tall,14.559108,121.021297,way/35915682
+Makati,238,Ram Plaza,,41,11,height,1259,tall,14.558315,121.014645,way/36776400
+Makati,239,Scandic Palace Suite,residential,41,11,height,571,tall,14.556327,121.003139,way/1036042035
+Makati,240,Sterling Centre,office,41,11,height,589,tall,14.557567,121.017233,way/36785365
+Makati,241,The Peninsula Manila,hotel,41,11,height,7036,tall,14.554951,121.025194,way/22648530
+Makati,242,Anson's,warehouse,41,13,floors,3474,tall,14.533372,121.021767,way/69702923
+Makati,243,The Parklane,,41,13,floors,618,tall,14.561276,121.023561,way/35799058
+Makati,244,GT Tower International,office,40,11,height,2548,tall,14.559978,121.017024,way/1061369099
+Makati,245,Rufino Plaza,commercial,40,10,height,1605,tall,14.558076,121.01851,way/27732304
+Makati,246,The KPMG Center,office,40,12,height,1482,tall,14.557751,121.020394,way/35893549
+Makati,247,Vicente Madrigal Building,office,40,10,height,1110,tall,14.558136,121.019679,way/35893547
+Makati,248,Security Bank Savings Center,office,38,9,height,2161,tall,14.558698,121.018812,way/35893542
+Makati,249,142 Amorsolo Building,,38,12,floors,744,tall,14.553341,121.015373,way/35569371
+Makati,250,Altaire Tower,commercial,38,12,floors,3540,tall,14.563102,121.018243,way/425758258
+Makati,251,Cattleya Gardens,,38,12,floors,579,tall,14.555244,121.018708,way/35992843
+Makati,252,Four Seasons,hotel,38,12,floors,821,tall,14.5604,121.023721,way/32946219
+Makati,253,Hotel Sogo,hotel,38,12,floors,240,tall,14.562716,121.028752,way/469746542
+Makati,254,Le Grand Condominium,,38,12,floors,682,tall,14.558617,121.021067,way/35909193
+Makati,255,Tritan Plaza,commercial,38,10,height,711,tall,14.538488,121.017239,way/1060933357
+Makati,256,Eurotel,hotel,37,10,height,627,tall,14.551712,121.013372,way/36748217
+Makati,257,Feliza Building,office,37,10,height,1540,tall,14.556322,121.017778,way/36785753
+Makati,258,Glass Tower,office,37,10,height,476,tall,14.555026,121.018603,way/35992844
+Makati,259,Grepalife,office,37,10,height,1565,tall,14.5595,121.010379,way/36993530
+Makati,260,Grepalife Building,office,37,10,height,936,tall,14.559763,121.010371,way/36993531
+Makati,261,Hop Inn,hotel,37,10,height,453,tall,14.567496,121.030513,way/208167741
+Makati,262,Jacinta II Building,office,37,10,height,561,tall,14.560989,121.042713,way/60619246
+Makati,263,L'Ermitage Apartments,residential,37,10,height,555,tall,14.560007,121.023792,way/35125809
+Makati,264,Legaspi Parkview,residential,37,10,height,741,tall,14.554435,121.018182,way/35992848
+Makati,265,Legaspi Towers 200,office,37,10,height,1314,tall,14.554974,121.019569,way/35907738
+Makati,266,Philcom Building,office,37,10,height,1061,tall,14.557861,121.02327,way/35608148
+Makati,267,Red Planet Amorsolo,hotel,37,10,height,714,tall,14.559518,121.013295,way/36980692
+Makati,268,Red Planet Makati,hotel,37,10,height,918,tall,14.564576,121.030581,way/187141515
+Makati,269,Salustiana D. Ty Tower,office,37,10,height,1565,tall,14.55483,121.020285,way/35677014
+Makati,270,T Tower Condominium,residential,37,10,height,284,tall,14.56437,121.030822,way/1063192663
+Makati,271,The Colonnade Residences,residential,37,10,height,1552,tall,14.554423,121.018718,way/35992833
+Makati,272,The Grid,residential,37,10,height,846,tall,14.560804,121.009002,way/262894973
+Makati,273,eWestPod,commercial,37,10,height,3233,tall,14.561157,121.011469,way/38317826
+Makati,274,Maxx Hotel Makati,hotel,36,10,height,221,tall,14.566982,121.030306,way/929035707
+Makati,275,PBCom Tower,,36,7,height,3068,tall,14.55855,121.019385,way/27323722
+Makati,276,Paseo de Roces,residential,35,7,height,2891,tall,14.556247,121.013822,way/1068373263
+Makati,277,Marvin Plaza,commercial,35,10,height,1643,tall,14.555305,121.014,way/34943303
+Makati,278,837 Arnaiz,commercial,34,11,floors,449,tall,14.551271,121.018212,way/36104558
+Makati,279,Casa Grato,,34,11,floors,272,tall,14.556863,121.006071,way/37376462
+Makati,280,Fedman Suites,,34,8,height,966,tall,14.556545,121.015233,way/36776828
+Makati,281,Maxicare Tower,,34,8,height,610,tall,14.556199,121.01527,way/36776827
+Makati,282,Adamson Centre,residential,34,9,height,527,tall,14.560201,121.024499,way/35064600
+Makati,283,The Picasso,residential,34,9,height,1180,tall,14.560077,121.024164,way/35125808
+Makati,284,Y Tower II,residential,34,9,height,530,tall,14.560055,121.020354,way/35912254
+Makati,285,WalterMart Makati,retail,33,6,height,7621,tall,14.5511,121.013051,way/28573573
+Makati,286,Casmer Building,commercial,32,8,height,335,tall,14.557098,121.015166,way/36776830
+Makati,287,Dao 1,,32,8,height,687,tall,14.557764,121.015098,way/36776834
+Makati,288,First Life Center,office,32,8,height,565,tall,14.557361,121.015518,way/36782192
+Makati,289,Glorietta 1,,32,8,height,6289,tall,14.550459,121.025647,way/320331819
+Makati,290,Salamin,,32,8,height,575,tall,14.556847,121.015152,way/36776829
+Makati,291,One Santillan Place,residential,32,8,height,521,tall,14.556782,121.012533,way/262823342
+Makati,292,Döhle Haus Manila,,31,10,floors,1859,tall,14.555448,121.002826,way/197898524
+Makati,293,Finman Centre,commercial,31,10,floors,789,tall,14.560966,121.024291,way/32946216
+Makati,294,Metropolitan Manila Development Authority,,31,10,floors,1646,tall,14.561186,121.043097,way/26513604
+Makati,295,NDC Building,office,31,10,floors,527,tall,14.560664,121.024425,way/35462243
+Makati,296,Orient Mansion,,31,10,floors,836,tall,14.560806,121.024667,way/35462244
+Makati,297,PCCI Corporate Center,,31,10,floors,591,tall,14.559491,121.020478,way/35915677
+Makati,298,Sagittarius Building,office,31,10,floors,1717,tall,14.561168,121.025559,way/144850882
+Makati,299,The Plaza Royale,,31,10,floors,606,tall,14.559375,121.02066,way/35915679
+Makati,300,Wigwam Place,commercial,31,10,floors,289,tall,14.563726,121.045205,way/310217935
+Makati,301,Herald Suites,residential,31,8,height,413,tall,14.553706,121.01356,way/36969700
+Makati,302,One Central,office,30,5,height,2341,tall,14.561222,121.017532,way/1061369079
+Makati,303,BSA Suites,residential,30,8,height,983,tall,14.555978,121.019221,way/35992838
+Makati,304,Century City Mall,retail,30,5,height,4813,tall,14.565633,121.027657,way/301875276
+Makati,305,Dormitels.ph Fort BGC,,30,2,height,283,tall,14.55707,121.039132,way/264872371
+Makati,306,Rufino Pacific Tower,commercial,30,5,height,1763,tall,14.558048,121.018163,way/35776021
+Makati,307,Cocolife,commercial,30,8,height,1228,tall,14.55961,121.017539,way/34236578
+Makati,308,Convergys One,commercial,30,8,height,2314,tall,14.559437,121.016345,way/28955225
+Makati,309,Oriental Place Condo,residential,30,6,height,1415,tall,14.554664,121.013339,way/36969697
+Makati,310,Peninsula Court,office,30,8,height,954,tall,14.558615,121.02607,way/35117809
+Makati,311,Serenity Suites,hotel,30,6,height,1335,tall,14.566416,121.028777,way/925196221
+Makati,312,Dominion Building,,28,9,floors,607,tall,14.551258,121.018706,way/36104560
+Makati,313,Don Chua Lamko Building,,28,9,floors,787,tall,14.560844,121.018716,way/35912242
+Makati,314,Exportbank Plaza,commercial,28,9,floors,3135,tall,14.559286,121.011504,way/658568356
+Makati,315,Mareic Building,residential,28,9,floors,842,tall,14.560764,121.022968,way/32946212
+Makati,316,One Corporate Plaza,,28,9,floors,1202,tall,14.551448,121.017276,way/36104555
+Makati,317,Princess Traveller's Inn 1,apartments,28,9,floors,275,tall,14.564133,121.046102,way/264880693
+Makati,318,Queensway,,28,9,floors,459,tall,14.556342,121.014733,way/36776393
+Makati,319,U Hotels Makati,hotel,28,9,floors,252,tall,14.566835,121.030998,way/309400671
+Makati,320,BenLife,office,28,7,height,1032,tall,14.558199,121.015585,way/36782188
+Makati,321,Erechem,commercial,28,7,height,565,tall,14.555633,121.015443,way/36776825
+Makati,322,Golden Rock Building,office,28,7,height,567,tall,14.557786,121.0155,way/36782189
+Makati,323,Kalayaan Building,commercial,28,7,height,659,tall,14.558534,121.015643,way/35972602
+Makati,324,Zeta Building,,28,7,height,1532,tall,14.557342,121.01506,way/36776833
+Makati,325,BPI Headquarters,,28,5,height,5291,tall,14.5564,121.020449,way/1071461656
+Makati,326,Avida Towers Asten,residential,27,6,height,7646,tall,14.559757,121.0088,way/262829345
+Makati,327,San Antonio Residence,residential,27,6,height,2622,tall,14.559277,121.009642,way/36993529
+Makati,328,Victoria de Makati,residential,27,8,height,2943,tall,14.558098,121.010516,way/36982143
+Makati,329,Red Residences,residential,27,5,height,3194,tall,14.555806,121.013893,way/1068373260
+Makati,330,Eton Tower Makati,office,26,6,height,2093,tall,14.557715,121.01803,way/35776022
+Makati,331,Medical Plaza,residential,26,7,height,1446,tall,14.558322,121.014358,way/36776399
+Makati,332,S & L Building,commercial,26,6,height,482,tall,14.557845,121.016926,way/36784673
+Makati,333,100 West Makati,residential,25,8,floors,4287,tall,14.558119,121.009442,way/1061945403
+Makati,334,ACE,,25,8,floors,1298,tall,14.556603,121.018592,way/36521636
+Makati,335,Alexander House,,25,8,floors,570,tall,14.554651,121.015149,way/35582803
+Makati,336,Amorsolo Mansion,,25,8,floors,1269,tall,14.555006,121.015067,way/704565017
+Makati,337,Aurum One Makati,,25,8,floors,277,tall,14.542047,121.011679,way/760239310
+Makati,338,Banco Filipino,,25,8,floors,954,tall,14.555744,121.020102,way/35677018
+Makati,339,Centro,,25,8,floors,462,tall,14.556616,121.01562,way/36782195
+Makati,340,Century Plaza,,25,8,floors,1123,tall,14.554363,121.020852,way/35982664
+Makati,341,Chemphil,,25,8,floors,533,tall,14.551409,121.0167,way/36104552
+Makati,342,Cocofed,,25,8,floors,439,tall,14.553108,121.01537,way/35569372
+Makati,343,Coherco Corporate Center,,25,8,floors,692,tall,14.555594,121.017129,way/36785748
+Makati,344,Concorde,,25,8,floors,1093,tall,14.552,121.016441,way/36701391
+Makati,345,Cristina Condominium,,25,8,floors,516,tall,14.555703,121.016262,way/36782818
+Makati,346,Don Pablo Building,,25,8,floors,825,tall,14.55666,121.014687,way/36776394
+Makati,347,Euro Villa 1,,25,8,floors,1131,tall,14.555325,121.016754,way/35590592
+Makati,348,Eurovilla 4,,25,8,floors,589,tall,14.551442,121.016473,way/36104546
+Makati,349,Gervacia Corporate Center,,25,8,floors,390,tall,14.552169,121.01555,way/35569380
+Makati,350,Herco Center,,25,8,floors,446,tall,14.551885,121.016918,way/36701390
+Makati,351,L.T.A. Building,,25,8,floors,566,tall,14.554421,121.020522,way/35982659
+Makati,352,La Paz Centre,,25,8,floors,602,tall,14.555191,121.015452,way/35583595
+Makati,353,Liberty,,25,8,floors,652,tall,14.551265,121.018462,way/36104559
+Makati,354,Loyola Plans,,25,8,floors,500,tall,14.55139,121.016917,way/36104554
+Makati,355,MG,,25,8,floors,495,tall,14.552395,121.015505,way/35569375
+Makati,356,Mapua University Makati,school,25,8,floors,4312,tall,14.566311,121.015421,way/213015950
+Makati,357,Mayfair Mansion,,25,8,floors,571,tall,14.554435,121.020289,way/35982654
+Makati,358,McKinley Exchange Corporate Center,commercial,25,8,floors,3920,tall,14.549535,121.029356,way/360110028
+Makati,359,Metropolitan Manila Development Authority,,25,8,floors,1643,tall,14.561186,121.043097,way/317027451
+Makati,360,ODC International Plaza,,25,8,floors,590,tall,14.554564,121.015601,way/35583597
+Makati,361,Office of the Solicitor General,public,25,8,floors,534,tall,14.554478,121.015183,way/35582804
+Makati,362,Optima,,25,8,floors,451,tall,14.554329,121.015691,way/35583598
+Makati,363,Pacific Star Building,office,25,8,floors,3694,tall,14.561287,121.026984,way/27649869
+Makati,364,Paseo Parkview Suites,,25,8,floors,2830,tall,14.558834,121.022763,way/32947216
+Makati,365,Pilar Building,office,25,8,floors,432,tall,14.552629,121.015449,way/35569374
+Makati,366,Pioneer House,retail,25,8,floors,1077,tall,14.554055,121.019819,way/35677016
+Makati,367,RCI Building,commercial,25,8,floors,609,tall,14.556308,121.018388,way/36521634
+Makati,368,Salcedo Park Twin Towers,residential,25,8,floors,3076,tall,14.561653,121.024388,way/28595003
+Makati,369,Salcedo SkySuites,residential,25,8,floors,1122,tall,14.561797,121.023418,way/35938030
+Makati,370,TBA Center,,25,8,floors,508,tall,14.551872,121.017165,way/36701389
+Makati,371,The Charter House,,25,8,floors,755,tall,14.553854,121.021354,way/35982692
+Makati,372,The Renaissance,,25,8,floors,803,tall,14.554958,121.015511,way/35583596
+Makati,373,VM Condominium,,25,8,floors,558,tall,14.552872,121.01541,way/35569373
+Makati,374,YL Holdings,commercial,25,8,floors,560,tall,14.555658,121.015837,way/35583979
+Makati,375,GSIS,office,25,7,height,750,tall,14.557224,121.016009,way/36782813
+Makati,376,Soliman Corporate Center,,25,6,height,411,tall,14.554124,121.013565,way/36969706
+Makati,377,Windsor Tower,office,25,7,height,1105,tall,14.557586,121.016007,way/36782811
+Makati,378,CAP Building,office,24,6,height,981,tall,14.555549,121.014955,way/35569649
+Makati,379,Laureano di Trevi Towers,residential,24,5,height,3784,tall,14.548754,121.013539,way/1068373266
+Malabon,1,Savemore,commercial,34,11,floors,1636,tall,14.657158,120.951771,way/353765521
+Malabon,2,Robinsons Town Mall Malabon,supermarket,,,,9663,largest,14.669189,120.96659,way/293691048
+Malabon,3,Fisher Mall,retail,,,,6440,largest,14.656672,120.960676,way/935822990
+Malabon,4,Lifetruck International Inc.,,,,,5159,largest,14.665259,120.96745,way/547462976
+Malabon,5,New Langaray Wet Market,retail,,,,3336,largest,14.650746,120.96438,way/269464599
+Malabon,6,Francis Market,,,,,3222,largest,14.668601,120.965988,way/156205078
+Malabon,7,Awakening Church,religious,3,1,floors,2994,largest,14.659547,120.96439,way/266388858
+Malabon,8,MGC Veranda,,,,,2671,largest,14.670063,120.970435,way/156203295
+Malabon,9,Malabon Citisquare,retail,,,,2525,largest,14.657774,120.960889,way/225855278
+Malabon,10,San Bartolome Parish Church,church,,,,2196,largest,14.658694,120.951535,way/288589515
+Malabon,11,Oreta Sports Complex,,,,,2105,largest,14.658187,120.950338,way/139821302
+Malabon,12,Del Monte Cockpit Arena,,,,,1984,largest,14.667738,120.981636,way/547399985
+Malabon,13,Rufina Patis,industrial,,,,1962,largest,14.672011,120.942854,way/353764898
+Malabon,14,Reaton Mart,,,,,1524,largest,14.675271,120.942631,way/569191644
+Malabon,15,L. B. Corea Enterprises,,,,,1354,largest,14.681286,120.959665,way/266408183
+Malabon,16,Ponciana Center,,,,,1319,largest,14.667299,120.982321,way/336957692
+Malabon,17,The Church of Jesus Christ of Latter-day Saints,church,,,,1180,largest,14.670374,120.970649,relation/19838084
+Malabon,18,San Roque Supermarket,,,,,1150,largest,14.657005,120.951813,way/288597886
+Malabon,19,Malabon City Hall,office,,,,1133,largest,14.657705,120.95094,way/353765109
+Malabon,20,DLSAU Institutional Activity Center,school,,,,1107,largest,14.672142,120.998448,way/555858489
+Malabon,21,Pescadores,commercial,,,,1091,largest,14.659342,120.961543,way/353747412
+Malabon,22,Immaculate Heart of Mary Parish Church,church,,,,1090,largest,14.680973,120.961406,way/609247577
+Malabon,23,Pagamutang Bayan ng Malabon,,,,,1085,largest,14.655088,120.962537,way/527339367
+Malabon,24,Lokal ng Malabon,church,,,,1082,largest,14.660791,120.951759,way/288588968
+Malabon,25,Aeon Complex,commercial,9,3,floors,1044,largest,14.670372,120.971506,way/324138291
+Malabon,26,Dampalit All Star Cockpit Arena,,,,,1017,largest,14.688413,120.944803,way/549696140
+Malabon,27,Matadero Cockpit Arena,commercial,3,1,floors,1016,largest,14.661329,120.952551,way/546726031
+Malabon,28,Our Lady of Victory Chapel,church,3,1,floors,994,largest,14.666203,120.987787,way/117327213
+Malabon,29,Malabon Amphitheater,,,,,962,largest,14.657606,120.950366,way/1346538200
+Malabon,30,Saints Peter & John Parish Church,church,,,,909,largest,14.662931,120.985753,way/116909135
+Mandaluyong,1,The Mega Tower,office,250,50,height,2373,tall,14.582871,121.055675,way/538197337
+Mandaluyong,2,Tower 1,apartments,213,60,height,908,tall,14.580337,121.056239,way/531912926
+Mandaluyong,3,Tower 2,apartments,213,60,height,796,tall,14.579821,121.056337,way/531912925
+Mandaluyong,4,Iguazu Tower,apartments,207,56,height,758,tall,14.567849,121.03697,way/485448923
+Mandaluyong,5,Livingstone Tower,apartments,196,53,height,832,tall,14.568117,121.036613,way/485448927
+Mandaluyong,6,Dettifoss Tower,apartments,170,46,height,762,tall,14.568369,121.036281,way/485448926
+Mandaluyong,7,Tower 1,,166,45,height,997,tall,14.583161,121.050009,way/1066848826
+Mandaluyong,8,Tower 2,,166,45,height,1042,tall,14.582956,121.050425,way/1066848825
+Mandaluyong,9,Shang Residences,,165,50,height,1265,tall,14.587088,121.048432,way/1066848817
+Mandaluyong,10,Tower A,apartments,165,48,height,2312,tall,14.574562,121.051035,way/103600689
+Mandaluyong,11,Tower B,apartments,165,48,height,2612,tall,14.575169,121.051757,way/103600685
+Mandaluyong,12,Sutherland Tower,apartments,163,44,height,1066,tall,14.568513,121.035952,way/485448925
+Mandaluyong,13,Tower 3,apartments,159,43,height,1981,tall,14.572244,121.049654,way/531966232
+Mandaluyong,14,Lancaster Suites Tower 1,apartments,158,42,height,643,tall,14.583902,121.050203,way/153732161
+Mandaluyong,15,Niagara Tower,apartments,155,42,height,843,tall,14.568243,121.035642,way/485448924
+Mandaluyong,16,Axis Residences Tower A,apartments,152,41,height,848,tall,14.570207,121.049752,way/103381273
+Mandaluyong,17,Axis Residences Tower B,,152,41,height,947,tall,14.570473,121.050148,way/453255627
+Mandaluyong,18,Hinoki Tower,,152,41,height,2186,tall,14.576353,121.04404,way/1066848829
+Mandaluyong,19,Icho Tower,,152,41,height,1659,tall,14.576883,121.04412,way/1066848828
+Mandaluyong,20,Novotel Suites Manila,hotel,152,41,height,1056,tall,14.567827,121.035431,way/1063203997
+Mandaluyong,21,8 Wack Wack,residential,148,40,height,1390,tall,14.58639,121.049657,way/71485553
+Mandaluyong,22,GA Tower 1,apartments,148,30,height,1110,tall,14.574081,121.047858,way/60198085
+Mandaluyong,23,GA Tower 2,apartments,148,30,height,1106,tall,14.574295,121.048031,way/60198084
+Mandaluyong,24,Lancaster Suites Tower 2,apartments,148,40,height,995,tall,14.583663,121.049952,way/153732158
+Mandaluyong,25,Sugi Tower,apartments,144,39,height,2222,tall,14.576254,121.0447,way/1066848831
+Mandaluyong,26,Tower B,apartments,140,38,height,1087,tall,14.588362,121.045718,way/696080896
+Mandaluyong,27,Urban Deca Tower 8990,residential,133,40,height,490,tall,14.578273,121.050932,way/153739791
+Mandaluyong,28,Tower 3,apartments,133,36,height,767,tall,14.572588,121.048577,way/538308905
+Mandaluyong,29,Tower 4,residential,133,36,height,906,tall,14.572681,121.04909,way/538308907
+Mandaluyong,30,Tower 5,apartments,133,36,height,945,tall,14.572287,121.049185,way/1063979374
+Mandaluyong,31,Tower 6,,133,36,height,1185,tall,14.572068,121.048747,way/1063979369
+Mandaluyong,32,AMA Towers Residences,apartments,125,40,floors,1647,tall,14.590932,121.057301,way/533523928
+Mandaluyong,33,Gateway Regency Studios,,122,33,height,870,tall,14.570442,121.049352,way/538308906
+Mandaluyong,34,Cityland Shaw Tower,,118,32,height,1287,tall,14.57958,121.056129,way/30328191
+Mandaluyong,35,Gateway Garden Heights,apartments,118,32,height,1028,tall,14.570494,121.048719,way/130017649
+Mandaluyong,36,The Address,apartments,118,32,height,1747,tall,14.58635,121.049274,way/460117686
+Mandaluyong,37,Paloverde Tower,apartments,115,31,height,874,tall,14.575491,121.043352,way/102120797
+Mandaluyong,38,Sycamore Tower,apartments,115,31,height,912,tall,14.575431,121.043753,way/102120795
+Mandaluyong,39,Sora Tower,residential,113,36,floors,3986,tall,14.569698,121.049415,way/1481757996
+Mandaluyong,40,Gateway Garden Ridge,residential,111,30,height,798,tall,14.569369,121.04685,way/30756147
+Mandaluyong,41,One Sierra,,111,30,height,848,tall,14.578407,121.051071,way/153739781
+Mandaluyong,42,Tower 1,residential,111,30,height,892,tall,14.572863,121.048192,way/136989805
+Mandaluyong,43,Tower 2,residential,111,30,height,892,tall,14.572759,121.048376,way/561037845
+Mandaluyong,44,Wack Wack Twin Towers Tower A,apartments,111,30,height,1097,tall,14.586626,121.048799,way/460117681
+Mandaluyong,45,Greenfield Tower,commercial,107,29,height,2544,tall,14.576451,121.053426,way/279262219
+Mandaluyong,46,Ortigas Residences,residential,107,29,height,692,tall,14.581012,121.058237,way/532029136
+Mandaluyong,47,Sonata Private Residences,residential,107,29,height,732,tall,14.581424,121.058526,way/532029135
+Mandaluyong,48,Bauhinia Tower,apartments,104,28,height,1310,tall,14.572685,121.030401,relation/15905165
+Mandaluyong,49,One Gateway Place,apartments,104,28,height,1064,tall,14.571026,121.049094,way/130017647
+Mandaluyong,50,Robinsons Cybergate Tower 3,office,104,28,height,2051,tall,14.570974,121.049986,way/130017646
+Mandaluyong,51,Robinsons Gateway Regency,apartments,102,33,height,884,tall,14.570638,121.049169,way/453255657
+Mandaluyong,52,Robinsons Cybergate Tower 2,office,100,27,height,2842,tall,14.571151,121.048477,way/96494340
+Mandaluyong,53,North Tower,residential,96,26,height,924,tall,14.575776,121.024733,way/331959433
+Mandaluyong,54,North Tower,residential,96,26,height,1337,tall,14.576162,121.024218,way/1063203996
+Mandaluyong,55,Pines Peak Tower 1,apartments,95,27,height,1474,tall,14.574316,121.050519,way/266114830
+Mandaluyong,56,Pines Peak Tower 2,apartments,95,27,height,1344,tall,14.574822,121.050366,way/674434574
+Mandaluyong,57,Pioneer Heights 1,apartments,92,25,height,2346,tall,14.571272,121.053706,way/954072750
+Mandaluyong,58,Shaw Residenza,apartments,85,23,height,1026,tall,14.589043,121.042938,way/273200608
+Mandaluyong,59,Citynet Central,office,81,22,height,2483,tall,14.581281,121.052506,way/153739792
+Mandaluyong,60,Sun Plaza Building,commercial,81,22,height,821,tall,14.585328,121.049142,way/279522116
+Mandaluyong,61,Mandaluyong Legislative Building,,78,17,height,1571,tall,14.57737,121.033355,way/1579258315
+Mandaluyong,62,Equinox Plaza,office,78,21,height,794,tall,14.575976,121.049249,way/697890446
+Mandaluyong,63,Wack Wack Royal Mansion,apartments,74,20,height,1445,tall,14.586465,121.050037,way/278905085
+Mandaluyong,64,Fairfax Tower 1,apartments,70,19,height,428,tall,14.578557,121.046969,way/541832090
+Mandaluyong,65,Pinnacle Condominium,residential,70,19,height,1057,tall,14.586679,121.048508,way/460117704
+Mandaluyong,66,Glenhaven Tower 3,apartments,66,18,height,531,tall,14.578792,121.047243,way/541832084
+Mandaluyong,67,Willow Tower,apartments,66,18,height,776,tall,14.575295,121.04412,way/102120793
+Mandaluyong,68,Burbank Tower 2,apartments,63,17,height,549,tall,14.578073,121.048223,way/264250482
+Mandaluyong,69,Hennessy Tower 3,apartments,63,17,height,573,tall,14.579243,121.046065,way/541832086
+Mandaluyong,70,NEX 54,commercial,62,17,height,1691,tall,14.572522,121.046485,way/30756138
+Mandaluyong,71,East Gate Center,office,59,16,height,836,tall,14.576142,121.04937,way/40006049
+Mandaluyong,72,Glenhaven Tower 2,apartments,59,16,height,559,tall,14.578975,121.047257,way/541832079
+Mandaluyong,73,LYFE Tower,office,59,16,height,371,tall,14.591189,121.031797,way/330873502
+Mandaluyong,74,Robinsons Cybergate Tower 1,office,59,16,height,1814,tall,14.570508,121.048207,way/96494341
+Mandaluyong,75,The Boni Tower,residential,59,16,height,339,tall,14.57609,121.034975,way/538562472
+Mandaluyong,76,Tower 2,apartments,59,16,height,482,tall,14.585432,121.047707,way/460117684
+Mandaluyong,77,Tower 3,apartments,59,16,height,482,tall,14.585081,121.047472,way/460117682
+Mandaluyong,78,Cityland Pioneer,apartments,56,15,height,2523,tall,14.571612,121.053651,way/35356946
+Mandaluyong,79,Hennessy Tower 1,apartments,55,15,height,618,tall,14.579333,121.046417,way/541832081
+Mandaluyong,80,Carlton Tower 1,apartments,52,14,height,505,tall,14.578278,121.047847,way/541832088
+Mandaluyong,81,Carlton Tower 3,apartments,52,14,height,504,tall,14.578405,121.047464,way/541832089
+Mandaluyong,82,El Dorado Tower 1,apartments,52,14,height,604,tall,14.579283,121.046795,way/541832083
+Mandaluyong,83,El Dorado Tower 2,apartments,52,14,height,621,tall,14.579054,121.046768,way/541832082
+Mandaluyong,84,El Dorado Tower 3,apartments,52,14,height,650,tall,14.578853,121.046744,way/541832085
+Mandaluyong,85,Fairfax Tower 2,apartments,52,14,height,431,tall,14.578576,121.046771,way/541832092
+Mandaluyong,86,Glenhaven Tower 1,apartments,52,14,height,507,tall,14.579178,121.047282,way/541832080
+Mandaluyong,87,The Columbia Tower,commercial,50,16,floors,1218,tall,14.59444,121.056197,way/27788518
+Mandaluyong,88,Anaheim Tower 2,apartments,48,13,height,506,tall,14.578863,121.048349,way/264250475
+Mandaluyong,89,Anaheim Tower 3,apartments,48,13,height,512,tall,14.578672,121.048325,way/264250483
+Mandaluyong,90,Burbank Tower 3,apartments,48,13,height,485,tall,14.577911,121.048157,way/264250484
+Mandaluyong,91,Hennessy Tower 1,apartments,48,13,height,537,tall,14.578993,121.046361,way/1066848835
+Mandaluyong,92,Philippine Red Cross National Headquarters,commercial,48,13,height,755,tall,14.572145,121.046616,way/60198081
+Mandaluyong,93,Tower 1,commercial,45,8,height,4815,tall,14.571778,121.049656,way/27787751
+Mandaluyong,94,Building A,residential,44,12,height,317,tall,14.580211,121.022192,way/616260652
+Mandaluyong,95,Carlton Tower 2,apartments,44,12,height,528,tall,14.578371,121.047655,way/541832087
+Mandaluyong,96,DMG Building,office,44,12,height,634,tall,14.579678,121.045462,way/60009819
+Mandaluyong,97,Dayton Tower 2,apartments,44,12,height,569,tall,14.578911,121.047752,way/389328487
+Mandaluyong,98,East Gate Center,office,44,12,height,564,tall,14.576551,121.049615,way/279273343
+Mandaluyong,99,Fairfax Tower 3,apartments,44,12,height,509,tall,14.578607,121.046581,way/541832091
+Mandaluyong,100,First Metro Strata,apartments,44,12,height,610,tall,14.586727,121.043569,way/153739392
+Mandaluyong,101,One Libertad Place,residential,44,12,height,295,tall,14.57942,121.04565,way/687015752
+Mandaluyong,102,Princeville Condominium,residential,44,12,height,1719,tall,14.587782,121.043678,way/798178532
+Mandaluyong,103,Robinsons Cybergate Plaza,commercial,44,12,height,3658,tall,14.56999,121.047047,way/30756148
+Mandaluyong,104,SM Megamall Building C,commercial,44,12,height,3923,tall,14.585272,121.056339,way/126782556
+Mandaluyong,105,SNAGAH Building,university,44,12,height,1445,tall,14.574396,121.04096,way/377896243
+Mandaluyong,106,Tower 1,residential,44,12,height,532,tall,14.580148,121.022574,way/693131202
+Mandaluyong,107,Tower 2,residential,44,12,height,527,tall,14.580127,121.021777,way/693131212
+Mandaluyong,108,Wack Wack Apartments,apartments,44,12,height,972,tall,14.58657,121.050358,way/243982048
+Mandaluyong,109,One Sapphire Condominium,apartments,41,11,height,603,tall,14.580378,121.034159,way/166091096
+Mandaluyong,110,Tower 1,apartments,41,11,height,482,tall,14.585672,121.047874,way/460117685
+Mandaluyong,111,Tower 4,apartments,41,11,height,482,tall,14.584831,121.047323,way/1025053449
+Mandaluyong,112,MG Tower,office,40,11,height,315,tall,14.593208,121.028492,way/685980008
+Mandaluyong,113,State Center II,,38,12,floors,928,tall,14.5936,121.057215,way/128835108
+Mandaluyong,114,SM Light Mall,retail,37,6,height,11770,tall,14.573607,121.049065,way/343526580
+Mandaluyong,115,Anaheim Tower 4,apartments,37,10,height,543,tall,14.578476,121.048289,way/264250481
+Mandaluyong,116,Burbank Tower 1,apartments,37,10,height,514,tall,14.578269,121.048246,way/264250478
+Mandaluyong,117,City Residences,residential,37,10,height,2542,tall,14.59128,121.029555,way/393463456
+Mandaluyong,118,Dayton Tower 3,apartments,37,10,height,583,tall,14.578718,121.047725,way/541832078
+Mandaluyong,119,San Francisco Gardens,residential,37,10,height,351,tall,14.574201,121.043077,way/32775503
+Mandaluyong,120,Shaw House,apartments,37,10,height,344,tall,14.589702,121.03689,way/153739380
+Mandaluyong,121,The Bonifacio Residences,residential,37,10,height,1160,tall,14.575542,121.036153,way/929366514
+Mandaluyong,122,Sannovex Building,office,34,11,floors,540,tall,14.576502,121.043441,way/1534969182
+Mandaluyong,123,Dayton Tower 1,apartments,33,9,height,575,tall,14.579116,121.047778,way/389328485
+Mandaluyong,124,Olive Grove,apartments,33,9,height,2335,tall,14.590068,121.038545,way/449476018
+Mandaluyong,125,JRU Tower Building,university,31,10,floors,297,tall,14.593109,121.027863,way/567514054
+Mandaluyong,126,One Corporate Central,office,31,10,floors,690,tall,14.573244,121.044901,way/279297709
+Mandaluyong,127,Summit One Tower,office,31,9,height,2458,tall,14.586663,121.04644,way/71368687
+Mandaluyong,128,Grand Central Residences,residential,31,4,height,1602,tall,14.58101,121.052849,way/72656236
+Mandaluyong,129,SM Megamall Bridgeway,retail,30,5,height,1749,tall,14.584354,121.0568,way/137055697
+Mandaluyong,130,SM Megamall Building A,retail,30,5,height,20317,tall,14.585739,121.057036,way/137055698
+Mandaluyong,131,SM Megamall Building B,retail,30,5,height,26107,tall,14.583151,121.057145,way/130223836
+Mandaluyong,132,SM Megamall Building D,retail,30,5,height,13063,tall,14.583608,121.056156,relation/3464802
+Mandaluyong,133,Shangri-La Plaza Mall,,30,7,height,23319,tall,14.580925,121.055038,way/130741427
+Mandaluyong,134,Starmall EDSA,,30,5,height,16299,tall,14.582642,121.053422,way/31858869
+Mandaluyong,135,The Atrium,,30,5,height,3463,tall,14.584339,121.057333,way/130223834
+Mandaluyong,136,Transcom Building,,30,7,height,694,tall,14.57105,121.046338,way/40006001
+Mandaluyong,137,Twin Oaks Place 1,residential,30,3,height,2295,tall,14.578892,121.055734,way/1063979375
+Mandaluyong,138,Twin Oaks Place 2,residential,30,3,height,2653,tall,14.578461,121.056227,way/1063979366
+Mandaluyong,139,Anaheim Tower 1,apartments,30,8,height,505,tall,14.579051,121.04837,way/264250486
+Mandaluyong,140,RFM Corporate Center,office,30,8,height,964,tall,14.571001,121.052438,way/103488658
+Mandaluyong,141,San Miguel Corporation Headquarters,office,30,8,height,4394,tall,14.582689,121.059259,way/130741426
+Mandaluyong,142,Fame Residences,apartments,29,6,height,12212,tall,14.577432,121.052256,way/532141574
+Mandaluyong,143,Pioneer Pointe,residential,29,5,height,1155,tall,14.571993,121.054252,way/103488652
+Mandaluyong,144,588 Residences,,28,9,floors,944,tall,14.57516,121.047403,way/279286234
+Mandaluyong,145,Building 7,apartments,28,9,floors,541,tall,14.576206,121.030088,way/1079338398
+Mandaluyong,146,Building 8,apartments,28,9,floors,702,tall,14.576038,121.030305,way/1079338231
+Mandaluyong,147,Mandaluyong City Jail – Male Dormitory,,28,9,floors,1015,tall,14.577658,121.033146,way/470125599
+Mandaluyong,148,Soho Central Private Residences,residential,28,3,height,2417,tall,14.57918,121.055391,way/30328209
+Mandaluyong,149,Blas F. Ople Building,office,25,8,floors,2361,tall,14.593101,121.057785,way/27190233
+Mandaluyong,150,CLMC Building,,25,8,floors,909,tall,14.600553,121.059086,way/82900208
+Mandaluyong,151,Sunshine Garden Condominium,residential,25,8,floors,515,tall,14.57541,121.047994,way/279273363
+Mandaluyong,152,Westin Manila Sonata Place,residential,24,5,height,4062,tall,14.580882,121.058793,way/1066848814
+Manila,1,Park Royal,,213,52,height,788,tall,14.600111,120.975408,way/807067426
+Manila,2,Aspire Tower,,172,48,height,1449,tall,14.566483,120.985334,way/308673931
+Manila,3,University Tower España,residential,156,52,height,1349,tall,14.60705,120.990404,way/119985348
+Manila,4,Oxford Parksuites,residential,146,40,height,1003,tall,14.607482,120.978311,way/182920358
+Manila,5,Banhao Tower,,143,40,height,1042,tall,14.597801,120.970124,way/183550353
+Manila,6,Century Peak Tower,hotel,143,40,height,886,tall,14.576567,120.982331,way/533298898
+Manila,7,3 Torre Lorenzo,residential,132,37,height,1152,tall,14.563174,120.998138,way/262834431
+Manila,8,168 Residences - Tower 1,residential,131,42,floors,867,tall,14.605121,120.971574,way/354743781
+Manila,9,168 Residences - Tower 2,residential,131,42,floors,886,tall,14.605566,120.971205,way/574882791
+Manila,10,Orwell Heights,residential,129,36,height,966,tall,14.602157,120.986239,way/1061242894
+Manila,11,University Home Lacson,residential,128,36,height,934,tall,14.612512,120.991012,way/834075298
+Manila,12,Regencia Development Solution,residential,125,40,floors,1689,tall,14.596838,120.968945,way/182967955
+Manila,13,2 Torre Lorenzo,residential,122,35,height,945,tall,14.565406,120.994264,way/291478095
+Manila,14,Princeview Parksuites,,122,39,floors,1015,tall,14.598106,120.976026,way/183944609
+Manila,15,Supreme Garden Residences,apartments,118,33,height,968,tall,14.608399,120.976221,way/769023426
+Manila,16,España Tower,residential,114,32,height,742,tall,14.616666,120.999942,way/287706761
+Manila,17,Illumina Residences Manila,apartments,114,32,height,1486,tall,14.59562,121.020654,way/563367619
+Manila,18,Pacific Skyloft Residences,residential,114,32,height,419,tall,14.612774,120.99032,way/834075295
+Manila,19,Rich Tower,retail,114,32,height,500,tall,14.601205,120.969214,way/1067146486
+Manila,20,Bandong Tower,,111,31,height,910,tall,14.598007,120.973799,way/807409972
+Manila,21,Citysquare Residences,,110,31,height,1062,tall,14.607988,120.974213,way/685685430
+Manila,22,The Covent Towers 1,apartments,107,30,height,1164,tall,14.601606,121.013456,way/255991075
+Manila,23,The Covent Towers 2,,107,30,height,726,tall,14.601941,121.013016,way/691059646
+Manila,24,W.H. Taft Residences,residential,107,30,height,1181,tall,14.565898,120.993202,way/291478090
+Manila,25,Baywatch Tower,hotel,104,29,height,545,tall,14.56687,120.985107,way/308673918
+Manila,26,Chinatown Steel Towers Condo Corporation,residential,104,29,height,1905,tall,14.599073,120.9704,way/183550995
+Manila,27,Pacific Elements Tres Hermanas Residences,residential,104,29,height,513,tall,14.612952,120.989283,way/834066065
+Manila,28,Acacia Tower,,103,29,height,653,tall,14.591849,120.98393,way/1061988721
+Manila,29,Lee Tower,,100,32,floors,1471,tall,14.60281,120.977182,way/533299571
+Manila,30,Hokka Tower 2,retail,100,28,height,605,tall,14.596963,120.970018,way/182967977
+Manila,31,Hokka Tower VII,,100,28,height,288,tall,14.615902,120.973219,way/1067146479
+Manila,32,Hollywood Suites,,100,28,height,637,tall,14.576264,120.982432,way/308695369
+Manila,33,Rysso Tower,retail,100,28,height,1287,tall,14.610532,120.969568,way/685707057
+Manila,34,Shuta Sky Tower,retail,100,28,height,1472,tall,14.610093,120.968189,way/351874017
+Manila,35,Sunjoy Tower 5,,97,31,floors,1153,tall,14.59874,120.977088,way/183946688
+Manila,36,Burgundy Forbes Tower,,96,27,height,1432,tall,14.612305,120.990777,way/287973032
+Manila,37,España Grand Residences,residential,96,27,height,664,tall,14.606498,120.988872,way/184710373
+Manila,38,Le Mirage de Malate,,96,27,height,1057,tall,14.565805,120.986708,way/122383428
+Manila,39,Metropolitan Hospital School Building,school,96,27,height,1578,tall,14.6099,120.977982,way/38666621
+Manila,40,Sunjoy Tower 2,,96,27,height,379,tall,14.601247,120.970754,way/827996117
+Manila,41,Sunjoy Tower 2,retail,96,27,height,808,tall,14.602198,120.970939,way/189479163
+Manila,42,671 Madrid Tower,residential,93,26,height,799,tall,14.599618,120.968238,way/1067146483
+Manila,43,Gotesco Twin Tower A,residential,93,26,height,777,tall,14.591196,120.984892,way/654709131
+Manila,44,Gotesco Twin Tower B,residential,93,26,height,934,tall,14.590979,120.985217,way/179251362
+Manila,45,Hokka Tower VI,,93,26,height,543,tall,14.61544,120.973144,way/1067146480
+Manila,46,Brother Andrew Gonzalez Hall,university,90,20,height,1734,tall,14.567086,120.992597,way/68194576
+Manila,47,Richville Place,residential,90,25,height,782,tall,14.613538,120.989648,way/291642937
+Manila,48,Space Romualdez,residential,90,28,height,712,tall,14.588331,120.986431,way/642781529
+Manila,49,Space San Marcelino,residential,90,28,height,929,tall,14.5876,120.985357,way/542686799
+Manila,50,Kassel Condominium,residential,89,25,height,502,tall,14.561997,120.995082,way/138385053
+Manila,51,Pacific Icon Residences 1,residential,89,25,height,218,tall,14.611566,120.987993,way/287975584
+Manila,52,The Empire Plaza,,89,25,height,844,tall,14.610807,120.979702,way/290701792
+Manila,53,Primark Head Office,office,88,28,floors,908,tall,14.565231,120.994387,way/162102794
+Manila,54,KP Tower,residential,86,24,height,1041,tall,14.605492,120.970688,way/354743683
+Manila,55,One Miho Place,,86,23,height,556,tall,14.607877,120.978457,way/182922863
+Manila,56,Pacific Icon Residences 2,residential,86,24,height,376,tall,14.611819,120.988197,way/287975635
+Manila,57,738 Ongpin,,84,28,height,1003,tall,14.600946,120.976344,way/183692437
+Manila,58,Chateau Lorraine,residential,84,22,height,703,tall,14.605087,120.980607,way/769251740
+Manila,59,High Infinity One,commercial,82,23,height,1850,tall,14.595538,120.983008,way/187141380
+Manila,60,"Saint Pier Giorgio Frassati, O.P. Building",university,82,23,height,2573,tall,14.608634,120.992169,way/127202856
+Manila,61,VMed Medical Building,office,82,23,height,314,tall,14.610346,120.972103,way/1067146485
+Manila,62,iPacific Residences,residential,82,23,height,886,tall,14.600974,120.970595,way/184095349
+Manila,63,P. Campa Tower II,,82,23,height,726,tall,14.604599,120.989125,way/354314145
+Manila,64,One University Place,,79,22,height,240,tall,14.60771,120.994386,way/1061242895
+Manila,65,The Ritz Royale,,79,22,height,471,tall,14.599749,120.969112,way/184095312
+Manila,66,Zen Tower,residential,79,22,height,620,tall,14.590556,120.984246,way/762587818
+Manila,67,FEU Institute of Technology Building,university,76,17,height,1880,tall,14.604079,120.988591,way/324120276
+Manila,68,Pacific Grand Tower II,residential,75,24,floors,252,tall,14.610905,120.986799,way/187135496
+Manila,69,Goldmine Tower,residential,75,21,height,563,tall,14.56092,120.993591,way/308683003
+Manila,70,HS Commercial Tower,chapel,75,21,height,1576,tall,14.602934,120.974842,way/824719969
+Manila,71,M Residences,residential,75,21,height,662,tall,14.607077,120.990846,way/188303631
+Manila,72,Sunville Trading,retail,75,21,height,872,tall,14.597606,120.969715,way/182967972
+Manila,73,Imperial Sky Gardens,apartments,72,25,height,976,tall,14.60092,120.975723,way/427930819
+Manila,74,Regina Garden ll,,72,23,floors,1036,tall,14.601416,120.973476,way/354488861
+Manila,75,Fortune Palace,,69,22,floors,577,tall,14.602818,120.971844,way/189479172
+Manila,76,La Granda Mansion,,69,22,floors,818,tall,14.600988,120.977494,way/183692438
+Manila,77,Amazon Tower,apartments,68,19,height,568,tall,14.581916,121.007974,way/606531329
+Manila,78,Astral Tower,residential,68,19,height,859,tall,14.579915,120.986541,way/277977986
+Manila,79,Mahogany Tower,apartments,68,19,height,876,tall,14.585482,120.996474,way/1068060799
+Manila,80,Marc 2000 Tower,office,68,19,height,799,tall,14.570468,120.991036,way/50834793
+Manila,81,Rhine Tower,apartments,68,19,height,660,tall,14.581525,121.007787,way/606531315
+Manila,82,San Fernando Tower,,68,19,height,370,tall,14.598907,120.973405,way/182955959
+Manila,83,D&G University Residences,residential,66,21,floors,190,tall,14.607251,120.991117,way/190851792
+Manila,84,Dahlia Tower,residential,64,18,height,724,tall,14.592058,120.983711,way/1061988722
+Manila,85,Mango Tower,apartments,64,18,height,697,tall,14.586261,120.997443,way/601629815
+Manila,86,Narra Tower,apartments,64,18,height,826,tall,14.585354,120.996018,way/567079367
+Manila,87,Spiol Resources,apartments,64,18,height,1202,tall,14.580732,120.990782,way/277961469
+Manila,88,The Richfield Tower,,64,18,height,939,tall,14.599304,120.969185,way/183549570
+Manila,89,Crystal Plaza,,63,20,floors,504,tall,14.602861,120.975857,way/161414154
+Manila,90,Aina's Space,residential,61,17,height,134,tall,14.608584,120.987253,way/264858455
+Manila,91,Bellagio Residences,residential,61,17,height,525,tall,14.612841,120.990233,way/834075292
+Manila,92,Federal Tower,office,61,17,height,1237,tall,14.596629,120.974245,way/181382671
+Manila,93,Malate Crown Plaza,residential,61,17,height,1107,tall,14.568751,120.986561,way/308674944
+Manila,94,Mandarin Tower,apartments,61,17,height,742,tall,14.585843,120.996149,way/567079366
+Manila,95,Richtown Tower,,61,17,height,914,tall,14.609195,120.979987,way/182918559
+Manila,96,Mandarin Mansions,residential,59,19,floors,1430,tall,14.601017,120.974166,way/1079665632
+Manila,97,Tytana Plaza,commercial,59,19,floors,1333,tall,14.600832,120.973964,way/108850880
+Manila,98,Ambassador Hotel,hotel,57,16,height,976,tall,14.567061,120.985629,way/308673920
+Manila,99,Cintiley Residences 新麗大厦,apartments,57,16,height,601,tall,14.607976,120.975713,way/354488332
+Manila,100,G.E. Antonino Building,office,57,16,height,1376,tall,14.581134,120.980566,way/89846391
+Manila,101,Lotus de Cataluña,residential,57,16,height,328,tall,14.607664,120.987315,way/187395358
+Manila,102,Manly Mansion,residential,57,16,height,444,tall,14.601026,120.989065,way/176432954
+Manila,103,Sy Chi Hiong Goods Depot,retail,57,16,height,687,tall,14.602546,120.967769,way/188303524
+Manila,104,The Residences,apartments,57,16,height,735,tall,14.604816,120.98893,way/179381120
+Manila,105,iTower 2.0,residential,57,16,height,934,tall,14.606449,120.987944,way/184710371
+Manila,106,Alonzo Tower Residence,,56,18,floors,561,tall,14.6022,120.978417,way/183695999
+Manila,107,One Legacy Grandsuites,,55,10,height,2609,tall,14.604333,120.977623,way/183957279
+Manila,108,G.A. Cu-Unjieng Centre,,54,18,height,500,tall,14.597612,120.976391,way/183944622
+Manila,109,Binondominium 1,residential,54,15,height,523,tall,14.598804,120.966184,way/182969149
+Manila,110,Henry Sy Sr. Hall,university,54,15,height,2926,tall,14.565071,120.993079,way/22480435
+Manila,111,Isabelle de Hidalgo,residential,54,15,height,608,tall,14.598224,120.986333,relation/6203499
+Manila,112,Jas Tower,,54,15,height,270,tall,14.606862,120.97484,way/182973528
+Manila,113,Jose Tan Echio Building,residential,54,15,height,400,tall,14.600002,120.976963,way/807409959
+Manila,114,K Place,residential,54,15,height,350,tall,14.608845,120.986647,way/186735536
+Manila,115,Madison Square Condominium,residential,54,15,height,734,tall,14.563265,120.995204,way/817512586
+Manila,116,Maple Tower,apartments,54,15,height,859,tall,14.58591,120.995829,way/567079368
+Manila,117,Mimosa Tower,apartments,54,15,height,797,tall,14.585932,120.99722,way/1068060796
+Manila,118,Narra Tower,apartments,54,15,height,691,tall,14.586333,120.996959,way/601629817
+Manila,119,Philippine Chinese Charitable Association Building,,54,15,height,971,tall,14.60462,120.977088,way/809153621
+Manila,120,Tondominium Tower 1,apartments,54,15,height,696,tall,14.628347,120.960503,way/1067146488
+Manila,121,Tondominium Tower 2,apartments,54,15,height,658,tall,14.628634,120.960803,way/1067146487
+Manila,122,You.Suites,residential,54,15,height,694,tall,14.601307,120.990013,way/1061242896
+Manila,123,Gel Tower,apartments,53,17,floors,305,tall,14.601262,120.978408,way/636522827
+Manila,124,Swiss-Belhotel Blulane,hotel,53,17,floors,632,tall,14.601767,120.979614,way/769259221
+Manila,125,Manila Cathedral,cathedral,53,,height,4314,tall,14.591511,120.973638,way/331777144
+Manila,126,Maritime Plaza,commercial,52,15,height,1066,tall,14.579363,120.98007,way/575422165
+Manila,127,Pearl of the Orient,,52,13,height,2361,tall,14.577,120.979622,way/54029855
+Manila,128,Mandarin Square,residential,52,9,height,2416,tall,14.601964,120.976571,way/184014532
+Manila,129,Lido de Paris,,50,16,floors,615,tall,14.600557,120.979878,way/181382002
+Manila,130,State Center,,50,16,floors,1897,tall,14.598777,120.974183,way/182955965
+Manila,131,Crown Galleria,residential,50,14,height,154,tall,14.609564,120.986502,way/832113044
+Manila,132,Executive Hotel,,50,14,height,661,tall,14.573469,120.983545,way/308673838
+Manila,133,Jhocson Residences,residential,50,14,height,557,tall,14.604369,120.995002,way/1061242897
+Manila,134,Kumagawa Tower,apartments,50,14,height,682,tall,14.581592,121.008022,way/606531331
+Manila,135,Le Mar Ben II,residential,50,14,height,701,tall,14.603691,120.979749,way/235259827
+Manila,136,S-Tower,residential,50,14,height,806,tall,14.613195,120.976912,way/183694254
+Manila,137,University College Residence,residential,50,14,height,481,tall,14.565815,120.998107,way/309609324
+Manila,138,Vellagio Tower,,50,14,height,691,tall,14.570607,120.992204,way/50834782
+Manila,139,Vertex One,commercial,50,14,height,2456,tall,14.619532,120.985259,way/72879082
+Manila,140,Victoria Building,,50,14,height,1268,tall,14.579534,120.978661,way/90134167
+Manila,141,Yangtze Tower,apartments,50,14,height,562,tall,14.581782,121.008479,way/606531333
+Manila,142,Park Tower,residential,48,11,height,1241,tall,14.601604,120.980054,way/181382334
+Manila,143,Orchard Residences,residential,47,10,height,2913,tall,14.608942,120.978556,way/182922907
+Manila,144,Dela Chambre Hotel,,47,15,floors,382,tall,14.603335,120.97269,way/825706006
+Manila,145,Pacific Grand Tower,residential,47,15,floors,385,tall,14.610767,120.986711,way/187135502
+Manila,146,Sunland Development Corporation,,47,15,floors,568,tall,14.592918,120.987623,way/175822874
+Manila,147,Avenida Home Depot,,46,8,height,2886,tall,14.602238,120.981298,way/234859622
+Manila,148,Columbia Tower,apartments,46,13,height,622,tall,14.603625,121.014103,way/255988579
+Manila,149,Earnshaw Residences,residential,46,13,height,458,tall,14.607142,120.99348,way/187135660
+Manila,150,El Pueblo A,residential,46,13,height,1793,tall,14.5955,121.012105,relation/8035181
+Manila,151,El Pueblo AB,residential,46,13,height,419,tall,14.595488,121.012707,way/548319783
+Manila,152,El Pueblo B and C,residential,46,13,height,1359,tall,14.595806,121.012433,relation/8035182
+Manila,153,Maria Natividad Building,office,46,13,height,750,tall,14.58048,120.979224,way/90305614
+Manila,154,Molave Tower,residential,46,13,height,579,tall,14.591438,120.983678,way/1061988719
+Manila,155,Narra Tower,residential,46,13,height,675,tall,14.590886,120.983702,way/1061988717
+Manila,156,Ray Burton Mansion,apartments,46,13,height,475,tall,14.608311,120.97665,way/769020866
+Manila,157,S&N Building,retail,46,13,height,1046,tall,14.606779,120.969379,way/181385588
+Manila,158,T. Global Elite Residences,residential,46,13,height,231,tall,14.604094,120.990681,way/915524092
+Manila,159,Tower 1,apartments,46,13,height,3108,tall,14.625577,120.961472,way/564700684
+Manila,160,Tower 10,apartments,46,13,height,3120,tall,14.625862,120.96324,way/564700692
+Manila,161,Tower 11,apartments,46,13,height,3075,tall,14.625459,120.963461,way/833696380
+Manila,162,Tower 12,apartments,46,13,height,3254,tall,14.626574,120.963558,way/480774934
+Manila,163,Tower 13,apartments,46,13,height,3048,tall,14.625905,120.963937,way/564700689
+Manila,164,Tower 2,apartments,46,13,height,3108,tall,14.625934,120.962163,way/564700687
+Manila,165,Tower 3,apartments,46,13,height,3108,tall,14.625129,120.961687,way/564700681
+Manila,166,Tower 4,apartments,46,13,height,2932,tall,14.625509,120.962374,way/833696381
+Manila,167,Tower 5,apartments,46,13,height,3108,tall,14.62471,120.961931,way/564700679
+Manila,168,Tower 6,apartments,46,13,height,3205,tall,14.624299,120.962168,way/1067146481
+Manila,169,Tower 7,apartments,46,13,height,3210,tall,14.624866,120.962573,way/1067146482
+Manila,170,Tower 8,apartments,46,13,height,1618,tall,14.624022,120.962426,way/1067146484
+Manila,171,Tower 9,apartments,46,13,height,3046,tall,14.626301,120.963014,way/480774935
+Manila,172,WWW Residences Taft,,46,13,height,328,tall,14.564939,120.995311,way/412083737
+Manila,173,PLDT Sampaloc Tower,,45,5,height,616,tall,14.617879,120.999808,way/287750259
+Manila,174,The Grand Place,office,45,11,height,516,tall,14.575501,120.981397,way/308696308
+Manila,175,Anchor Grandsuites,residential,44,12,height,3527,tall,14.601817,120.975192,way/548864170
+Manila,176,Fu-Yong Mansion,,44,14,floors,546,tall,14.601605,120.978508,way/808403275
+Manila,177,Juan Luna Plaza,,44,14,floors,1917,tall,14.603038,120.972234,way/824726514
+Manila,178,Park Royal,residential,44,14,floors,85,tall,14.611912,120.986683,way/189162906
+Manila,179,The Prudence Mansion,,44,14,floors,512,tall,14.601746,120.979203,way/184010718
+Manila,180,Benavidez Garden Building,residential,43,12,height,1424,tall,14.606476,120.97839,way/182920380
+Manila,181,Binondo Terrace,residential,43,12,height,1533,tall,14.602673,120.974726,way/193947609
+Manila,182,Blue Danube Tower,apartments,43,12,height,636,tall,14.581099,121.008253,way/606531320
+Manila,183,"Buenaventura Garcia Paredes, O.P. Building",school,43,12,height,1773,tall,14.608329,120.988297,way/18585116
+Manila,184,Colorado Tower,apartments,43,12,height,489,tall,14.58128,121.00859,way/606531324
+Manila,185,Dasma Corporate Center,,43,12,height,808,tall,14.598822,120.97783,way/181382892
+Manila,186,Dnieper Tower,apartments,43,12,height,564,tall,14.581165,121.008429,way/606531322
+Manila,187,Doña Elena Tower,commercial,43,11,height,1708,tall,14.595531,121.021281,way/255991088
+Manila,188,Elcano Tower 2,,43,12,height,666,tall,14.601234,120.969662,way/184095353
+Manila,189,Euphrates Tower,apartments,43,12,height,459,tall,14.581341,121.008753,way/606531326
+Manila,190,F&C Tower,retail,43,12,height,326,tall,14.597954,120.983343,way/179226726
+Manila,191,Galleria Suites,residential,43,12,height,747,tall,14.607221,120.988637,way/184710378
+Manila,192,Grace Tower,residential,43,12,height,1291,tall,14.601698,120.9714,way/183959422
+Manila,193,Jemarsons Place,,43,12,height,720,tall,14.575422,120.987868,way/308706516
+Manila,194,KB Binondo Tower,residential,43,12,height,377,tall,14.599516,120.978003,way/765358689
+Manila,195,Lope de Vega Tower,residential,43,12,height,774,tall,14.606762,120.983683,way/183101440
+Manila,196,NU Annex Building,,43,12,height,923,tall,14.604791,120.994588,way/706257827
+Manila,197,Ocean Cell Building,,43,12,height,232,tall,14.598894,120.972471,way/183728126
+Manila,198,Paco Catholic School Residences,dormitory,43,12,height,898,tall,14.582375,120.993654,way/302444283
+Manila,199,Parkway Suites,residential,43,12,height,144,tall,14.612432,120.988378,way/833711599
+Manila,200,Plaza Towers,,43,12,height,839,tall,14.578387,120.979631,way/377696638
+Manila,201,Presidential Management Staff Office,office,43,12,height,968,tall,14.596388,120.99178,way/89416988
+Manila,202,RSG Aguila Residences,,43,12,height,596,tall,14.597725,120.98794,way/179222630
+Manila,203,Shi Boon Shiak Building,residential,43,12,height,454,tall,14.597711,120.971488,way/183727424
+Manila,204,University Pad Residences Taft,dormitory,43,12,height,929,tall,14.563149,120.996685,way/165672762
+Manila,205,White Knight Hotel,hotel,43,12,height,722,tall,14.580609,121.008271,way/838900323
+Manila,206,iTower 3,,43,12,height,429,tall,14.612731,120.990797,way/834075294
+Manila,207,KB Arizona Tower,,43,12,height,1549,tall,14.605154,120.989178,way/119985352
+Manila,208,Winford Hotel and Casino,hotel,43,11,height,5178,tall,14.61755,120.987405,way/409654873
+Manila,209,BPI,,41,13,floors,566,tall,14.599617,120.975215,way/188152342
+Manila,210,Belton Mansion,,41,13,floors,589,tall,14.605392,120.974865,way/182973552
+Manila,211,Columna,commercial,41,13,floors,1191,tall,14.598088,120.975613,way/826055532
+Manila,212,Crystal Mansion II,apartments,41,13,floors,1373,tall,14.602775,120.972534,way/161005100
+Manila,213,MG Storage Building,,41,13,floors,675,tall,14.598367,120.977048,way/1446341326
+Manila,214,Ramada Manila Central Hotel,hotel,41,13,floors,813,tall,14.599936,120.974963,way/154983534
+Manila,215,S.H.C. Tower,,41,13,floors,1243,tall,14.600375,120.970422,way/184095363
+Manila,216,Sunny Bay Suites,,41,13,floors,989,tall,14.574817,120.980855,way/267171200
+Manila,217,United Group Building,apartments,41,13,floors,1204,tall,14.601953,120.972203,way/189479159
+Manila,218,Metro District Suites,residential,39,11,height,195,tall,14.608553,120.986473,way/450042746
+Manila,219,North Forbes,dormitory,39,11,height,322,tall,14.612558,120.988723,way/287975626
+Manila,220,Novo Ecijano D3,,39,11,height,591,tall,14.608108,120.987411,way/1061242898
+Manila,221,Sky I Tower,,39,11,height,932,tall,14.596613,120.973839,way/181382672
+Manila,222,Zen Tower Phase 2,residential,39,11,height,943,tall,14.590614,120.983954,way/762587817
+Manila,223,Cornell Parksuites,,39,7,height,1236,tall,14.605676,120.977261,way/223373145
+Manila,224,Wharton Parksuites,residential,39,40,height,1200,tall,14.607983,120.977972,way/533299572
+Manila,225,1322 Golden Empire Tower,,38,55,height,3523,tall,14.576411,120.980054,way/90308376
+Manila,226,BSM House,,38,11,height,992,tall,14.571849,120.991358,way/308596429
+Manila,227,GCK Building,office,38,11,height,816,tall,14.579154,120.987345,way/156307598
+Manila,228,T One Garden Residences,,38,6,height,2127,tall,14.604593,120.976142,way/548866883
+Manila,229,BF Condominium Building,,38,7,height,3420,tall,14.593217,120.974143,way/16826142
+Manila,230,Green Building,residential,38,10,height,257,tall,14.605579,120.976861,way/223373117
+Manila,231,The Bayleaf Intramuros,hotel,38,,height,1085,tall,14.590002,120.978733,way/89568405
+Manila,232,Anchor Skysuites,residential,38,9,height,2575,tall,14.601999,120.977828,way/533299570
+Manila,233,1010 Building,,38,12,floors,460,tall,14.580624,120.980151,way/824007360
+Manila,234,A. CBK Building,,38,12,floors,372,tall,14.598758,120.975195,way/183947778
+Manila,235,ACG Residences,residential,38,12,floors,603,tall,14.604488,120.980257,way/835662458
+Manila,236,Armada Hotel,,38,12,floors,704,tall,14.566505,120.985785,way/308673937
+Manila,237,Casa Blanca,residential,38,12,floors,1029,tall,14.575626,120.982778,way/267171292
+Manila,238,El Pueblo Condominium,,38,12,floors,805,tall,14.602871,121.0029,way/375355699
+Manila,239,Moraga Mansion,apartments,38,12,floors,712,tall,14.59659,120.976473,way/181381941
+Manila,240,Red Planet Binondo,,38,12,floors,807,tall,14.598154,120.974616,way/182955955
+Manila,241,Trinity Place,,38,12,floors,330,tall,14.612046,120.987171,way/189162910
+Manila,242,UBE Tower,,38,12,floors,594,tall,14.600063,120.975164,way/184107646
+Manila,243,Wilson Fishing Supply,,38,12,floors,111,tall,14.602555,120.972019,way/189479161
+Manila,244,Golden Valley,retail,36,9,height,1168,tall,14.60362,120.980778,way/179238115
+Manila,245,Palacío del Gobernador,commercial,36,8,height,4310,tall,14.591653,120.972525,relation/14885963
+Manila,246,Anson Tower,apartments,36,11,height,147,tall,14.612556,120.988522,way/287975633
+Manila,247,Bellagio Residences,residential,36,10,height,382,tall,14.565237,120.995172,way/290091496
+Manila,248,Elcano Tower 1,,36,10,height,678,tall,14.601478,120.970037,way/184095316
+Manila,249,Gaisano Tower,apartments,36,10,height,853,tall,14.595281,120.983232,way/59342709
+Manila,250,Hop Inn,,36,10,height,531,tall,14.570435,120.983989,way/308678669
+Manila,251,Narra Tower,apartments,36,10,height,815,tall,14.585969,120.996677,way/567079365
+Manila,252,Red Planet,,36,10,height,734,tall,14.571212,120.984524,way/308694310
+Manila,253,The Luxe Suites,residential,36,10,height,181,tall,14.612172,120.991768,way/287973038
+Manila,254,iTower 1,residential,36,10,height,629,tall,14.606997,120.988791,way/184710387
+Manila,255,Manila Real Residences,residential,36,10,height,1405,tall,14.590709,120.984998,way/603658634
+Manila,256,Victoria de Malate,,35,8,height,3935,tall,14.575055,120.994173,way/1063921925
+Manila,257,De La Salle University College of St. Benilde Academic Building 4,university,35,10,height,1217,tall,14.56534,120.998309,way/991847261
+Manila,258,Sunview Palace,hotel,35,10,height,1222,tall,14.58025,120.979062,way/90305613
+Manila,259,Angela Apartments 安吉拉公馆,,34,11,floors,1985,tall,14.565867,120.985548,way/308674608
+Manila,260,Atlantica Star,residential,34,11,floors,367,tall,14.611072,120.987079,way/187135515
+Manila,261,Dome,university,34,11,floors,984,tall,14.596936,121.010775,way/561433438
+Manila,262,ETY Building,,34,11,floors,2219,tall,14.598847,120.975789,way/806696611
+Manila,263,East Wing,university,34,11,floors,1686,tall,14.596736,121.010964,relation/8022788
+Manila,264,Elegant Tower,,34,11,floors,241,tall,14.599079,120.971758,way/183728845
+Manila,265,Equitable Bank Building,commercial,34,11,floors,1840,tall,14.598527,120.974879,way/182955968
+Manila,266,LCT Mansion,residential,34,11,floors,269,tall,14.60782,120.976241,way/769020864
+Manila,267,North Wing,university,34,11,floors,1641,tall,14.597339,121.010781,relation/8022786
+Manila,268,One Soler,,34,11,floors,667,tall,14.604739,120.974048,way/182973535
+Manila,269,Regina Garden I,,34,11,floors,629,tall,14.601238,120.973232,way/184107820
+Manila,270,South Wing,university,34,11,floors,2263,tall,14.596599,121.010779,relation/6752506
+Manila,271,Victoria de Manila 2,,34,11,floors,2483,tall,14.574234,120.988995,way/533298894
+Manila,272,West Wing,university,34,11,floors,1528,tall,14.596884,121.010521,relation/6752507
+Manila,273,H.L.C. Building,,34,9,height,224,tall,14.604536,120.9764,way/548866884
+Manila,274,La Nobleza Terrazas,residential,32,10,height,2473,tall,14.574684,120.98218,way/823295207
+Manila,275,Pearl Garden Hotel,hotel,32,9,height,593,tall,14.572376,120.985051,way/38744082
+Manila,276,1328 Soler Residences,,32,8,height,2285,tall,14.603178,120.978088,way/1062295628
+Manila,277,National Museum of Fine Arts,entertainment,32,4,height,5765,tall,14.586897,120.981256,relation/61326
+Manila,278,San Ignacio Church,,32,1,height,1106,tall,14.590026,120.973107,way/829052700
+Manila,279,Paragon Tower,,32,9,height,649,tall,14.579717,120.981071,way/90125779
+Manila,280,615 Center,,31,10,floors,250,tall,14.601157,120.982695,way/179231587
+Manila,281,Amelie Hotel Manila,,31,10,floors,558,tall,14.573204,120.985024,way/308676780
+Manila,282,Bagong Ospital ng Maynila,hospital,31,10,floors,2544,tall,14.564086,120.986982,way/222612842
+Manila,283,Cathay Mansion,,31,10,floors,560,tall,14.609348,120.979722,way/548866888
+Manila,284,Chiang Kai-shek College (Narra Campus),college,31,10,floors,1080,tall,14.611186,120.974987,way/825090407
+Manila,285,Diamond Tower,,31,10,floors,601,tall,14.60725,120.977583,way/182920368
+Manila,286,Downtown Center Building,commercial,31,10,floors,646,tall,14.599234,120.975379,way/183947794
+Manila,287,Enrique M. Razon Sports Center,,31,10,floors,2876,tall,14.56693,120.991874,way/22480452
+Manila,288,Futura Centro (Building A),residential,31,10,floors,1113,tall,14.596513,121.01276,way/1585788439
+Manila,289,Futura Centro (Building B),residential,31,10,floors,1290,tall,14.596268,121.013043,way/1117360690
+Manila,290,Hertiage Condominum,,31,10,floors,1580,tall,14.572063,120.988475,way/267165590
+Manila,291,High School Division,school,31,10,floors,734,tall,14.601337,120.982751,way/179231586
+Manila,292,Hotel Benilde,,31,10,floors,1672,tall,14.566319,120.997712,way/180210666
+Manila,293,L & S Building,commercial,31,10,floors,1092,tall,14.573804,120.981297,way/103494320
+Manila,294,Land Bank of the Philippines,commercial,31,10,floors,3561,tall,14.572694,120.98307,way/34365411
+Manila,295,Manila Ocean Park,,31,10,floors,12224,tall,14.579275,120.972387,way/29282233
+Manila,296,Manila Science High School,school,31,10,floors,1915,tall,14.580847,120.98606,way/1175528040
+Manila,297,Medical Arts Building,parking,31,10,floors,3234,tall,14.625506,120.988649,way/330326554
+Manila,298,Most. Rev Sui Kim Centennial Hall,,31,10,floors,595,tall,14.608131,120.9748,way/824755505
+Manila,299,Mount Carmel Residences I,,31,10,floors,462,tall,14.607034,120.99239,way/187593346
+Manila,300,Nile Tower,apartments,31,10,floors,677,tall,14.581091,121.00781,way/606531318
+Manila,301,One Morayta,,31,10,floors,432,tall,14.603306,120.987835,way/179244182
+Manila,302,Orlando Suites,,31,10,floors,629,tall,14.565624,120.996694,way/231044603
+Manila,303,San Carlos Mansion,,31,10,floors,526,tall,14.580676,120.980449,way/90160355
+Manila,304,Shih Ching Tang Building,,31,10,floors,121,tall,14.603981,120.968295,way/185223348
+Manila,305,Smilee Apparel,,31,10,floors,432,tall,14.601135,120.973509,way/184107823
+Manila,306,UN Residences,,31,10,floors,197,tall,14.583046,120.986997,way/449823057
+Manila,307,UST Hospital Extension Building,hospital,31,10,floors,3546,tall,14.611474,120.990562,way/180923149
+Manila,308,V Hotel,,31,10,floors,207,tall,14.571053,120.985761,way/38744090
+Manila,309,Yuchengco Tower 1,commercial,31,10,floors,921,tall,14.599079,120.975593,way/183947757
+Manila,310,Broadview Towers,residential,31,8,height,2522,tall,14.608985,120.979611,way/182916871
+Manila,311,Citigold Building,commercial,30,10,height,258,tall,14.576747,120.996461,way/244384560
+Manila,312,PUP Engineering and Science Research Center,university,30,7,height,667,tall,14.599543,121.011126,way/961977252
+Manila,313,Powing Building,,30,8,height,288,tall,14.604251,120.97662,way/769547892
+Manila,314,West Sector Regional Office,office,30,7,height,1384,tall,14.602188,121.013567,way/255982742
+Manila,315,Riverview Mansion,residential,30,8,height,1621,tall,14.597823,120.979292,way/183757654
+Manila,316,National Commission for Culture and the Arts,public,29,8,height,838,tall,14.588288,120.975929,way/421439722
+Manila,317,Beato Angelico Building,college,29,8,height,1475,tall,14.607176,120.989304,way/18585108
+Manila,318,Dakota Residences,,29,8,height,1651,tall,14.572776,120.984916,way/38530469
+Manila,319,Electronic Data Processing Center,commercial,29,8,height,5106,tall,14.560493,120.987568,way/27650388
+Manila,320,400 Barangay Hall,civic,28,9,floors,381,tall,14.603513,120.990511,way/186594964
+Manila,321,Birch Tower,residential,28,9,floors,1067,tall,14.574056,120.985011,way/533298902
+Manila,322,Central Laboratory,university,28,9,floors,1406,tall,14.609784,120.986862,way/562991838
+Manila,323,Charisland Building,,28,9,floors,370,tall,14.597172,120.976599,way/183946669
+Manila,324,Co Ban Kiat Bldg II,,28,9,floors,987,tall,14.597609,120.97482,way/182955946
+Manila,325,Don Enrique T. Yuchengco Hall,university,28,9,floors,1359,tall,14.564298,120.993125,way/22480429
+Manila,326,Don Norberto Ty & Doña Salustiana D. Ty Building,,28,9,floors,305,tall,14.599943,120.970106,way/417023775
+Manila,327,Emilia I,,28,9,floors,1142,tall,14.601973,120.994647,way/186374699
+Manila,328,Enterprise Building,,28,9,floors,496,tall,14.599413,120.975355,way/183947766
+Manila,329,Gedisco Tower,,28,9,floors,401,tall,14.599275,120.97067,way/183729633
+Manila,330,Golla & Associates,commercial,28,9,floors,464,tall,14.598086,120.978477,way/183946672
+Manila,331,Heroes Hotel,hotel,28,9,floors,182,tall,14.568994,121.001073,way/309189587
+Manila,332,Hotel Kimberly,commercial,28,9,floors,761,tall,14.575421,120.987241,way/268207654
+Manila,333,Isetann Cinerama Carriedo,retail,28,9,floors,1635,tall,14.598786,120.981515,way/30106371
+Manila,334,Jaboneros Garden,,28,9,floors,709,tall,14.599454,120.971768,way/183728837
+Manila,335,Kimmee Building,,28,9,floors,734,tall,14.580814,120.980005,way/308701704
+Manila,336,Li Seng Giap Tower 1,,28,9,floors,677,tall,14.601056,120.969372,way/828053099
+Manila,337,MBI,,28,9,floors,1069,tall,14.600139,120.979927,way/181382010
+Manila,338,Manila Manor Hotel,,28,9,floors,614,tall,14.573532,120.985213,way/297884223
+Manila,339,Maruy Tower,,28,9,floors,166,tall,14.610272,120.976131,way/1445815647
+Manila,340,Mayfair Tower,,28,9,floors,1058,tall,14.580037,120.980565,way/86401784
+Manila,341,New Divisoria Condominium,,28,9,floors,2820,tall,14.603051,120.971179,way/181387302
+Manila,342,Pacific Center,retail,28,9,floors,1842,tall,14.598568,120.975967,way/806696606
+Manila,343,Primer Star Center,,28,9,floors,398,tall,14.568184,120.993722,way/362553439
+Manila,344,S&L Building,,28,9,floors,1050,tall,14.575007,120.980725,way/267171202
+Manila,345,SLK,,28,9,floors,380,tall,14.610873,120.981984,way/187134604
+Manila,346,SM Manila Parking Lot,parking,28,9,floors,3460,tall,14.588953,120.983751,way/817516193
+Manila,347,School Buliding FEU,,28,9,floors,1004,tall,14.604371,120.987272,way/713606285
+Manila,348,Skylark Condo,,28,9,floors,952,tall,14.600229,120.982281,way/179231580
+Manila,349,T.M. Kalaw Center,,28,9,floors,790,tall,14.582471,120.982765,way/90139029
+Manila,350,Tropicana Suites,,28,9,floors,1337,tall,14.5746,120.986566,way/820822642
+Manila,351,UCF,,28,9,floors,528,tall,14.59763,120.988245,way/175211583
+Manila,352,Urban Loft Zobel,residential,28,9,floors,168,tall,14.562461,120.999192,way/290089891
+Manila,353,World Trade Exchange Building,,28,9,floors,1421,tall,14.597384,120.974919,way/161306468
+Manila,354,Asia Plaza,,28,8,height,2001,tall,14.575217,120.9828,way/1061988733
+Manila,355,CNT Centre,residential,28,7,height,452,tall,14.601877,120.980283,way/181382599
+Manila,356,Eton Baypark Manila,,28,8,height,821,tall,14.579756,120.977883,way/89760235
+Manila,357,Manila Executive Regency,residential,28,8,height,1644,tall,14.57878,120.982414,way/89830977
+Manila,358,PNTC Colleges,college,28,8,height,1449,tall,14.588165,120.977895,way/83591310
+Manila,359,San Agustin Church,church,28,3,height,2076,tall,14.588905,120.975357,way/89571506
+Manila,360,Four Seasons Riviera Tower 1-2,residential,28,35,height,3419,tall,14.596441,120.973141,way/807409976
+Manila,361,Arsenio Lacson Building,university,26,,height,824,tall,14.586585,120.975859,way/331770762
+Manila,362,Silk Residences,apartments,26,5,height,3109,tall,14.602994,121.013999,way/255988554
+Manila,363,City Plaza,residential,25,5,height,2089,tall,14.598787,120.972836,way/183728130
+Manila,364,Artex Building,,25,8,floors,389,tall,14.600235,120.973372,way/184107815
+Manila,365,Atlantis Beacon Tower,,25,8,floors,442,tall,14.567531,120.993625,way/165407395
+Manila,366,Birch Tree Plaza,,25,8,floors,2073,tall,14.596324,120.975193,way/181382667
+Manila,367,Bureau of Land,,25,8,floors,1321,tall,14.596835,120.976306,way/181381942
+Manila,368,Camelot Building,,25,8,floors,714,tall,14.601605,120.97261,way/806696637
+Manila,369,Casa Esperanza,,25,8,floors,499,tall,14.610336,120.992683,way/834432403
+Manila,370,Chinatown Lai Lai Hotel,,25,8,floors,845,tall,14.601999,120.97752,way/808403269
+Manila,371,City State Hotel,hotel,25,8,floors,469,tall,14.598052,120.981937,way/179222355
+Manila,372,Consolidated Condominium,residential,25,8,floors,1269,tall,14.607542,120.978919,way/87335578
+Manila,373,Cuevas Tower,,25,8,floors,756,tall,14.575765,120.988039,way/308704912
+Manila,374,Don Mariano Building,apartments,25,8,floors,1049,tall,14.592532,120.987399,way/32981577
+Manila,375,Dona Amparo,,25,8,floors,743,tall,14.606266,120.988639,way/184710389
+Manila,376,Dr. Carlos Tiu Building,,25,8,floors,614,tall,14.586203,120.98716,way/1241836090
+Manila,377,EGI Taft Tower,residential,25,8,floors,1577,tall,14.566088,120.993089,way/162097326
+Manila,378,ELS Tower,,25,8,floors,219,tall,14.568794,120.993468,way/308689772
+Manila,379,Federation Center,,25,8,floors,1007,tall,14.59641,120.974253,way/181382670
+Manila,380,GCK Building,,25,8,floors,298,tall,14.580898,120.992958,way/277961445
+Manila,381,GLC Building,,25,8,floors,601,tall,14.580757,120.979694,way/90128945
+Manila,382,Golden Success College,college,25,8,floors,610,tall,14.607705,120.991836,way/183695628
+Manila,383,K.B. Lepanto II,,25,8,floors,477,tall,14.604826,120.989595,way/182994400
+Manila,384,Kaizen Building,commercial,25,8,floors,606,tall,14.568244,120.992802,way/830623049
+Manila,385,Kim Siu Ching Foundation Building,,25,8,floors,1144,tall,14.59951,120.972506,way/183728375
+Manila,386,La Tondeña Distillers,commercial,25,8,floors,734,tall,14.594912,120.984788,way/59342716
+Manila,387,Li Seng Giap Tower 2,,25,8,floors,366,tall,14.599314,120.971175,way/183729635
+Manila,388,Luis Gonzaga,,25,8,floors,823,tall,14.599149,120.981581,way/112548019
+Manila,389,Magcoop,,25,8,floors,142,tall,14.579735,120.980015,way/822413212
+Manila,390,Magsaysay,,25,8,floors,905,tall,14.581051,120.980179,way/90160687
+Manila,391,Nursing Building,residential,25,8,floors,1146,tall,14.597703,120.992368,way/836291216
+Manila,392,OSM Building,,25,8,floors,700,tall,14.573841,120.982434,way/308673837
+Manila,393,Ora Building,retail,25,8,floors,785,tall,14.60049,120.983714,way/179221362
+Manila,394,Orchid Garden Suites,,25,8,floors,668,tall,14.560257,120.991455,way/817409009
+Manila,395,Oversea Mansion•I,,25,8,floors,223,tall,14.59947,120.979699,way/183696001
+Manila,396,Phi House,apartments,25,8,floors,241,tall,14.576733,120.986979,way/967725831
+Manila,397,Philippine Bible Society,,25,8,floors,517,tall,14.582606,120.98596,way/91216391
+Manila,398,Philippine Cultural College (Manila Campus),school,25,8,floors,2636,tall,14.607596,120.975055,way/161414132
+Manila,399,Physicians' Tower,,25,8,floors,535,tall,14.580495,120.980618,way/90160332
+Manila,400,Plumeria Heights,,25,8,floors,1538,tall,14.569738,120.992352,way/1061261885
+Manila,401,R Square,residential,25,8,floors,3292,tall,14.562221,120.995597,way/817432172
+Manila,402,Rizal Park Hotel,hotel,25,8,floors,2282,tall,14.578706,120.976307,way/314235479
+Manila,403,Royal Plaza,residential,25,8,floors,3559,tall,14.570894,120.987963,way/38744402
+Manila,404,San Luis Terraces,,25,8,floors,520,tall,14.582062,120.982057,way/90138829
+Manila,405,Splendor Place,,25,8,floors,506,tall,14.571591,120.985976,way/308677437
+Manila,406,The Pearl Manila Hotel,,25,8,floors,2422,tall,14.581804,120.98567,way/91233254
+Manila,407,Tierra Linda Ladies' Dormitory,dormitory,25,8,floors,165,tall,14.612281,120.987953,way/287975604
+Manila,408,Victoria de Manila,residential,25,8,floors,2500,tall,14.575062,120.988483,way/190916824
+Manila,409,Vieve Hotel,,25,8,floors,334,tall,14.574595,120.98294,way/308587996
+Manila,410,YMCA,hotel,25,8,floors,862,tall,14.589152,120.982659,way/89536436
+Manila,411,Ante's Place,residential,25,7,height,289,tall,14.60781,120.988071,way/264858450
+Manila,412,Urban Lofts Lourdes,apartments,25,7,height,303,tall,14.592677,121.021318,way/310603784
+Manila,413,Times Plaza,commercial,24,7,height,2637,tall,14.582491,120.984117,way/74866702
+Manila,414,Amaia Skies Avenida,residential,24,4,height,4492,tall,14.60477,120.981145,way/183543656
+Manila,415,Dynasty Twin Towers,residential,24,5,height,1791,tall,14.612529,120.975846,way/161414193
+Manila,416,Emerald Circle Avenida,retail,24,6,height,1502,tall,14.599828,120.981714,way/112548020
+Manila,417,First United Building,commercial,24,5,height,1965,tall,14.598919,120.979365,way/179308454
+Manila,418,Jaime Cardinal Sin Building,school,24,6,height,723,tall,14.578976,120.995015,way/562621531
+Marikina,1,Valderama Tower,apartments,71,19,height,406,tall,14.635059,121.104888,way/261332460
+Marikina,2,Toledo Tower,apartments,52,14,height,687,tall,14.635037,121.105094,way/261332449
+Marikina,3,Ibiza Tower,apartments,49,13,height,675,tall,14.634535,121.10646,way/550898668
+Marikina,4,Barcelona Tower,apartments,45,12,height,2928,tall,14.636445,121.100511,relation/3428163
+Marikina,5,Cordova Tower,apartments,45,12,height,1918,tall,14.636267,121.10131,relation/3428162
+Marikina,6,Philipppine International Footwear Center,commercial,41,11,height,1087,tall,14.630051,121.095857,way/29343719
+Marikina,7,Pentecostal Missionary Church Of Christ (4th Watch) Global Headquarters,,40,12,height,1866,tall,14.639235,121.098087,way/322079513
+Marikina,8,Riverbanks Center,retail,3,1,floors,40711,largest,14.630868,121.081671,way/4947816
+Marikina,9,Ever Electrical Company,,,,,16897,largest,14.642679,121.093984,way/97918511
+Marikina,10,E-COM Building,retail,3,1,floors,14585,largest,14.629336,121.081647,way/4947814
+Marikina,11,S&R Membership Shopping,retail,6,2,floors,9468,largest,14.633531,121.10522,way/1091221312
+Marikina,12,Permaline Container Corporation,,,,,5926,largest,14.662953,121.12564,way/19716666
+Marikina,13,Dongfeng,retail,,,,5134,largest,14.63062,121.102085,way/36748073
+Marikina,14,Riverbanks Activity Area,retail,3,1,floors,4422,largest,14.63132,121.083121,way/16827525
+Marikina,15,Toyota Marikina,commercial,,,,4253,largest,14.634211,121.102331,way/550899550
+Marikina,16,Graceland Plaza,retail,9,3,floors,3956,largest,14.646096,121.096957,way/434696409
+Marikina,17,Blue Wave Mall,retail,9,3,floors,3869,largest,14.63555,121.101158,way/97546634
+Marikina,18,Marikina Public Market - Wet Section,retail,,,,3322,largest,14.633004,121.096214,way/124349760
+Marikina,19,South Supermarket,supermarket,,,,2957,largest,14.647043,121.097953,way/31973624
+Marikina,20,Riverbanks ICT Building,retail,3,1,floors,2930,largest,14.631906,121.083546,way/16827540
+Marikina,21,Marist School Auditorium,,,,,2833,largest,14.645712,121.124494,way/115831119
+Marikina,22,Ford,retail,,,,2786,largest,14.634393,121.101285,way/1027646841
+Marikina,23,Rusty Lopez Factory,,,,,2777,largest,14.657938,121.119148,way/116129637
+Marikina,24,C&B Circle Mall,retail,,,,2728,largest,14.649952,121.116725,way/28040779
+Marikina,25,Marikina Public Market - Dry Section,retail,9,3,floors,2686,largest,14.632926,121.095677,way/124349761
+Marikina,26,Xeland Marikina,retail,,,,2558,largest,14.637293,121.101517,way/881199631
+Marikina,27,Marikina City Hall,civic,6,2,floors,2517,largest,14.633031,121.098945,way/7972240
+Marikina,28,Riverbanks Arcade,retail,3,1,floors,2463,largest,14.632144,121.082728,way/52872085
+Marikina,29,Savemore,commercial,6,2,floors,2274,largest,14.637058,121.097682,way/38663924
+Marikina,30,Marist High School Gymnasium,roof,,,,2188,largest,14.646406,121.124443,way/36748027
+Muntinlupa,1,Crimson Hotel,hotel,102,27,height,1863,tall,14.419962,121.042218,way/568837224
+Muntinlupa,2,Entrata,commercial,102,27,height,2048,tall,14.419403,121.042604,way/568837223
+Muntinlupa,3,Tower Four,office,95,25,height,2312,tall,14.424701,121.038183,way/560878894
+Muntinlupa,4,Tower One,office,95,25,height,2209,tall,14.423896,121.037453,way/555943180
+Muntinlupa,5,Tower Three,office,95,24,height,2489,tall,14.42391,121.038194,way/766529448
+Muntinlupa,6,Tower Two,office,95,25,height,2286,tall,14.424709,121.037472,way/555943181
+Muntinlupa,7,Asian Star Building,commercial,84,22,height,1430,tall,14.419791,121.037941,way/32977003
+Muntinlupa,8,Somerset Alabang Manila,,84,22,height,1858,tall,14.420126,121.037518,way/451478030
+Muntinlupa,9,La Vie Flats,residential,83,22,height,936,tall,14.413208,121.036149,way/555425390
+Muntinlupa,10,Mondrian Residences,residential,83,22,height,870,tall,14.419103,121.035291,way/32976359
+Muntinlupa,11,Vivant Flats,apartments,83,22,height,1020,tall,14.413544,121.036648,way/107662052
+Muntinlupa,12,Polaris Corporate Center,commercial,76,20,height,2689,tall,14.420642,121.038267,way/451485139
+Muntinlupa,13,Vector Three,office,76,20,height,2250,tall,14.425278,121.037454,way/560878895
+Muntinlupa,14,Parque España Residence Hotel,hotel,72,19,height,890,tall,14.418529,121.035107,way/32976372
+Muntinlupa,15,Studio City Tower 1,residential,68,18,height,768,tall,14.424493,121.034265,way/598250784
+Muntinlupa,16,Studio City Tower 2,residential,68,18,height,696,tall,14.425049,121.034087,way/598250783
+Muntinlupa,17,Studio City Tower 3,residential,68,18,height,598,tall,14.424977,121.033794,way/1061229882
+Muntinlupa,18,Studio City Tower 4,residential,68,18,height,737,tall,14.424653,121.033242,way/1061229881
+Muntinlupa,19,Studio City Tower 5,residential,68,18,height,737,tall,14.424673,121.033743,way/1061511913
+Muntinlupa,20,Aeon Center,commercial,64,17,height,2193,tall,14.423117,121.039821,way/360783195
+Muntinlupa,21,3 Forty Fifth Residences,apartments,61,16,height,724,tall,14.423867,121.040333,way/560879312
+Muntinlupa,22,Hudson Tower 1,residential,61,18,height,1135,tall,14.44689,121.048045,way/505986243
+Muntinlupa,23,Far Eastern University Alabang,university,61,16,height,2021,tall,14.410677,121.037984,way/537070657
+Muntinlupa,24,Capella Building,office,58,20,height,2157,tall,14.420287,121.038517,way/440429805
+Muntinlupa,25,Filinvest Three,office,57,15,height,1695,tall,14.423206,121.038388,way/249284379
+Muntinlupa,26,HSBC,office,57,15,height,1868,tall,14.423225,121.03782,way/249284380
+Muntinlupa,27,Vector 1,office,57,15,height,1842,tall,14.425421,121.038047,way/64624496
+Muntinlupa,28,Vector 2,,57,15,height,1861,tall,14.425419,121.0384,way/64624497
+Muntinlupa,29,Alder Building,apartments,57,15,height,596,tall,14.424169,121.035285,way/555943179
+Muntinlupa,30,Birch Building,apartments,57,15,height,596,tall,14.42405,121.035666,way/555943178
+Muntinlupa,31,Cedar Building,apartments,57,15,height,596,tall,14.424008,121.036078,way/555943177
+Muntinlupa,32,Prime Land Building,commercial,54,14,height,825,tall,14.428776,121.027852,way/205386540
+Muntinlupa,33,BPI-AIA Center,commercial,53,14,height,1113,tall,14.426923,121.024132,way/28092866
+Muntinlupa,34,Studio One,,53,14,height,867,tall,14.42646,121.040921,way/109096891
+Muntinlupa,35,Studio Two,,53,14,height,867,tall,14.426643,121.040923,way/109096893
+Muntinlupa,36,CTP Asean Tower,office,50,13,height,2114,tall,14.419816,121.038696,way/1060931495
+Muntinlupa,37,1210 Acacia,office,49,13,height,818,tall,14.425703,121.023384,way/1061229898
+Muntinlupa,38,Workspace,office,49,13,height,1019,tall,14.423915,121.025526,way/1061229880
+Muntinlupa,39,2301 Civic Place,,46,12,height,763,tall,14.414183,121.043421,way/44782958
+Muntinlupa,40,One Prime Tower,,46,12,height,1648,tall,14.422218,121.038231,way/942801772
+Muntinlupa,41,Plaz@ E,commercial,46,12,height,2003,tall,14.426881,121.039573,way/300878924
+Muntinlupa,42,Azul,,45,12,height,1249,tall,14.422391,121.047112,way/1061600790
+Muntinlupa,43,B Hotel,hotel,45,12,height,921,tall,14.428429,121.026681,way/75837704
+Muntinlupa,44,JD Tower,office,45,12,height,634,tall,14.423614,121.024447,way/28092856
+Muntinlupa,45,Kingston Tower,office,45,12,height,742,tall,14.42631,121.023375,way/111730003
+Muntinlupa,46,MAN Tower,,45,12,height,828,tall,14.424103,121.022912,way/1061229885
+Muntinlupa,47,Michelangelo Tower,apartments,45,12,height,706,tall,14.466551,121.053909,way/110610509
+Muntinlupa,48,Monet Tower,apartments,45,12,height,590,tall,14.466653,121.054303,way/286206518
+Muntinlupa,49,Paz Madrigal Plaza,commercial,45,12,height,1126,tall,14.426612,121.0256,way/682261594
+Muntinlupa,50,Philamlife IT Building,office,45,12,height,981,tall,14.426068,121.023995,way/28092873
+Muntinlupa,51,Picasso Tower,apartments,45,12,height,735,tall,14.466111,121.053787,way/110610516
+Muntinlupa,52,Renoir Tower,apartments,45,12,height,644,tall,14.466587,121.054627,way/286206519
+Muntinlupa,53,Azalea Tower 1,residential,44,13,height,1500,tall,14.443173,121.046241,way/556744632
+Muntinlupa,54,Mapfre Insular Building,office,42,11,height,650,tall,14.424017,121.023532,way/87902026
+Muntinlupa,55,Tower A,,42,11,height,767,tall,14.411485,121.037601,way/1061604380
+Muntinlupa,56,Bryant Tower 3,,41,12,height,1101,tall,14.447746,121.046615,way/285243494
+Muntinlupa,57,Chelsea 1 Tower,residential,41,12,height,1103,tall,14.446847,121.046551,way/285243498
+Muntinlupa,58,Chelsea 2 Tower,residential,41,12,height,1119,tall,14.447286,121.046594,way/285243496
+Muntinlupa,59,Chelsea 3 Tower,residential,41,12,height,1092,tall,14.446905,121.047013,way/285243500
+Muntinlupa,60,Fordham Tower,,41,12,height,2560,tall,14.448229,121.046621,way/516926695
+Muntinlupa,61,Hudson Towers,residential,41,12,height,1296,tall,14.446736,121.048409,way/516547462
+Muntinlupa,62,Hudson Towers,residential,41,12,height,1174,tall,14.446722,121.0488,way/516547459
+Muntinlupa,63,Viola Building,residential,41,12,height,1765,tall,14.445555,121.047971,way/102234987
+Muntinlupa,64,Alabang Corporate Center,commercial,40,9,height,1330,tall,14.424678,121.04507,way/31234752
+Muntinlupa,65,Civic Prime,,38,10,height,1507,tall,14.418358,121.043352,way/50292475
+Muntinlupa,66,Filinvest One,office,38,10,height,2140,tall,14.42335,121.037279,way/203862698
+Muntinlupa,67,SouthKey Hub,,38,10,height,2784,tall,14.425547,121.040856,way/560879956
+Muntinlupa,68,Parktrade Centre,office,38,10,height,852,tall,14.424355,121.022905,way/32975753
+Muntinlupa,69,JGC Building,commercial,34,9,height,1831,tall,14.428769,121.026863,way/32975520
+Muntinlupa,70,Unioil Center,office,30,8,height,676,tall,14.423727,121.023448,way/32975781
+Muntinlupa,71,iHub2,office,30,9,height,2124,tall,14.42443,121.038952,way/64624500
+Muntinlupa,72,Building A,residential,26,7,height,1013,tall,14.386433,121.044342,way/797850623
+Muntinlupa,73,Building B,residential,26,7,height,1173,tall,14.386681,121.043591,way/797850624
+Muntinlupa,74,Building C,residential,26,7,height,1106,tall,14.386938,121.043728,way/797850625
+Muntinlupa,75,Building D,residential,26,7,height,1010,tall,14.386734,121.044461,way/797850626
+Muntinlupa,76,Richville Corporate Centre,office,26,7,height,589,tall,14.423724,121.023107,way/32975714
+Muntinlupa,77,Westgate Tower,office,26,7,height,850,tall,14.42565,121.022812,way/107578931
+Muntinlupa,78,Building A Escalade South Metro,residential,25,8,floors,1449,tall,14.451703,121.04904,way/516547431
+Muntinlupa,79,Building B Escalade South Metro,residential,25,8,floors,1281,tall,14.452204,121.049073,way/516547430
+Muntinlupa,80,Sato 1,apartments,25,8,floors,826,tall,14.437793,121.04389,way/555594628
+Muntinlupa,81,Sato 2,apartments,25,8,floors,865,tall,14.4376,121.044395,way/555594625
+Muntinlupa,82,Sato 3,apartments,25,8,floors,867,tall,14.437505,121.044663,way/636455415
+Muntinlupa,83,Sato 4,apartments,25,8,floors,1143,tall,14.437429,121.04391,way/555594630
+Muntinlupa,84,Sato 5,apartments,25,8,floors,1052,tall,14.437656,121.043337,way/555594632
+Muntinlupa,85,Building 2,hospital,24,6,height,1924,tall,14.419786,121.050771,way/947502885
+Muntinlupa,86,Parkway Corporate Center,office,24,6,height,2201,tall,14.415351,121.037831,way/965275905
+Navotas,1,Kapitbahayan Elementary School,education,,,,9177,largest,14.644365,120.957556,way/159633360
+Navotas,2,Columbia Candy,industrial,,,,4402,largest,14.642562,120.963397,way/267374328
+Navotas,3,Puregold,,,,,3440,largest,14.65929,120.947942,way/546725498
+Navotas,4,Polaris Cold Chain Solutions,industrial,,,,3072,largest,14.639958,120.95788,way/1445832450
+Navotas,5,Pioneer Ice Storage,commercial,,,,2785,largest,14.641818,120.963829,way/267374329
+Navotas,6,Navotas City Hospital,hospital,,,,2385,largest,14.66013,120.945864,way/288588367
+Navotas,7,San Roque Supermarket,,3,1,floors,2289,largest,14.644762,120.952963,way/608368601
+Navotas,8,Vifel Ice Plant,commercial,,,,2057,largest,14.639024,120.956937,way/149885290
+Navotas,9,Fil Anchor,warehouse,,,,2005,largest,14.640346,120.964375,way/313451535
+Navotas,10,Navotas Sports Complex,roof,,,,1819,largest,14.657437,120.948434,way/149881938
+Navotas,11,Staples Food Corporation - 1,,,,,1796,largest,14.639608,120.957146,way/313800665
+Navotas,12,San Jose De Navotas Parish Church,church,,,,1698,largest,14.662706,120.944527,way/288755509
+Navotas,13,Lorenzo Ruiz de Manila Church,church,,,,1276,largest,14.644949,120.957925,way/159633364
+Navotas,14,Philippine Fisheries Development Authority,commercial,9,3,floors,1196,largest,14.643567,120.951109,way/608116311
+Navotas,15,Navotas City Hall,civic,,,,1020,largest,14.658072,120.947894,way/288588060
+Navotas,16,Philmariner Building,,9,3,floors,883,largest,14.645068,120.952963,way/608368600
+Navotas,17,"Lokal ng Navotas, Iglesia ni Cristo",church,,,,869,largest,14.666421,120.944094,way/139821293
+Navotas,18,San Rafael Parish Church,church,,,,831,largest,14.635449,120.965541,way/313454094
+Navotas,19,The Church of Jesus Christ of Latter-day Saints,church,,,,697,largest,14.660439,120.945837,way/1433105921
+Navotas,20,San Roque Supermaket,retail,,,,654,largest,14.672374,120.935196,way/548974567
+Navotas,21,Lordfel,commercial,,,,636,largest,14.665532,120.94486,way/548860480
+Navotas,22,LDH Garment Corp.,warehouse,,,,597,largest,14.637653,120.964868,way/313455377
+Navotas,23,National Housing Authority - Malabon/Navotas/Valenzuela District Office,civic,13,4,floors,566,largest,14.644556,120.956388,way/675846630
+Navotas,24,The United Methodist Church,church,,,,560,largest,14.672457,120.936081,way/1229913042
+Navotas,25,Navotas Housing,apartments,,,,557,largest,14.645814,120.959126,way/550721963
+Navotas,26,Santo Niño de Passion Parish Church,church,,,,551,largest,14.66948,120.941614,way/149862767
+Navotas,27,McDonald's,retail,,,,541,largest,14.658623,120.947409,way/607674337
+Navotas,28,Kapitbahayan Covered Court,roof,,,,539,largest,14.646608,120.955877,way/266499987
+Navotas,29,St. Joseph Fish Brokerage Inc. Main Office,,3,1,floors,522,largest,14.643034,120.951105,way/550741545
+Navotas,30,Iglesia ni Cristo,church,,,,503,largest,14.673102,120.935887,way/288452639
+Parañaque,1,Chateau de Baie,residential,77,21,height,1193,tall,14.527567,120.994057,way/35798765
+Parañaque,2,Bayview International Tower 1,apartments,74,20,height,919,tall,14.518936,120.994064,way/896427384
+Parañaque,3,Bayview International Tower 2 & 3,apartments,74,20,height,1825,tall,14.51924,120.994079,way/245317904
+Parañaque,4,Eduarosa Tower,apartments,74,20,height,966,tall,14.518691,120.993985,way/102944062
+Parañaque,5,Diamond Tower,,66,18,height,602,tall,14.518998,120.996162,way/1063059588
+Parañaque,6,Grand Marina Luxury Residences,apartments,66,18,height,1642,tall,14.507967,120.989806,way/745291696
+Parañaque,7,Bahamas,apartments,63,20,floors,2250,tall,14.485266,121.044311,way/953476656
+Parañaque,8,Boracay,apartments,63,20,floors,984,tall,14.484723,121.044559,way/446286130
+Parañaque,9,Kingsford Hotel,hotel,63,20,floors,1580,tall,14.518236,120.98133,way/775865048
+Parañaque,10,Maldives,apartments,63,20,floors,1145,tall,14.483827,121.044608,way/446286128
+Parañaque,11,Maui,apartments,63,20,floors,1630,tall,14.48326,121.044706,way/446286131
+Parañaque,12,Miami,apartments,63,20,floors,1204,tall,14.483275,121.04401,way/265393836
+Parañaque,13,Positano,apartments,63,20,floors,1238,tall,14.483664,121.043427,way/265393838
+Parañaque,14,Rio,apartments,63,20,floors,1607,tall,14.484094,121.042676,way/265393839
+Parañaque,15,Santorini,apartments,63,20,floors,1234,tall,14.484484,121.043265,way/265393835
+Parañaque,16,St. Tropez,apartments,63,20,floors,1329,tall,14.484716,121.043946,way/265393837
+Parañaque,17,Crowne Bay Tower,residential,62,17,height,738,tall,14.526554,120.994108,way/85692795
+Parañaque,18,Tower D,apartments,62,17,height,1025,tall,14.514463,120.995515,way/1063059599
+Parañaque,19,Tower E,apartments,62,17,height,931,tall,14.514518,120.995064,way/1063059602
+Parañaque,20,Tower F,apartments,62,17,height,980,tall,14.514573,120.994613,way/396615361
+Parañaque,21,Pacific Coast Plaza,apartments,60,20,height,1583,tall,14.511034,120.992928,way/181985245
+Parañaque,22,Almond Tower,,55,15,height,1838,tall,14.463182,121.025438,way/1063033273
+Parañaque,23,Building 1,apartments,55,15,height,751,tall,14.517522,120.997538,way/572091709
+Parañaque,24,Building 2,apartments,55,15,height,1032,tall,14.518039,120.997638,way/572091707
+Parañaque,25,Building 3,apartments,55,15,height,1176,tall,14.518617,120.997736,way/859965324
+Parañaque,26,Building 4,apartments,55,15,height,1226,tall,14.518904,120.998233,way/572091704
+Parañaque,27,Building 5,apartments,55,15,height,1052,tall,14.518649,120.998531,way/572091702
+Parañaque,28,Building 6,apartments,55,15,height,1163,tall,14.518164,120.998254,way/1063059593
+Parañaque,29,Building 7,apartments,55,15,height,1102,tall,14.517675,120.997929,way/859965326
+Parañaque,30,Helicia Tower,,55,15,height,1848,tall,14.463887,121.025353,way/1063033279
+Parañaque,31,Oak Tower,,55,16,height,1840,tall,14.464251,121.025982,way/1063033272
+Parañaque,32,SSK Building,office,55,15,height,2151,tall,14.507394,120.989648,way/941716528
+Parañaque,33,Tower 1,,55,15,height,1919,tall,14.457246,121.042012,way/288398059
+Parañaque,34,Tower 2,,55,15,height,1669,tall,14.457566,121.04209,way/890764510
+Parañaque,35,Tower 3,,55,15,height,1574,tall,14.457584,121.041774,way/890776449
+Parañaque,36,Tower 4,,55,15,height,1599,tall,14.457678,121.041401,way/890764511
+Parañaque,37,Tower 5,,55,15,height,1511,tall,14.457906,121.040674,way/890776451
+Parañaque,38,Tower 6,,55,15,height,1601,tall,14.457773,121.041089,way/890776450
+Parañaque,39,Tower A,residential,55,15,height,975,tall,14.524646,120.994154,way/1063059589
+Parañaque,40,Tower A,apartments,55,15,height,996,tall,14.513718,120.995442,way/775437523
+Parañaque,41,Tower B,residential,55,15,height,1147,tall,14.524318,120.994427,way/1063059595
+Parañaque,42,Tower B,apartments,55,15,height,1203,tall,14.513779,120.995,way/775437524
+Parañaque,43,Tower C,residential,55,15,height,1314,tall,14.524308,120.994074,way/1063059586
+Parañaque,44,Tower C,apartments,55,15,height,1323,tall,14.513842,120.994511,way/775437525
+Parañaque,45,Central Link,,54,17,height,9040,tall,14.513076,120.991792,way/924173335
+Parañaque,46,The Excelsior,residential,52,14,height,713,tall,14.525792,120.994111,way/85692793
+Parañaque,47,I-Land Residences Sucat - Lime Tower,residential,50,16,floors,1018,tall,14.462112,121.021375,way/1571298137
+Parañaque,48,I-Land Residences Sucat - Olive Tower,residential,50,16,floors,555,tall,14.462321,121.021809,way/1571298138
+Parañaque,49,I-Land Residences Sucat - Sage Tower,residential,50,16,floors,1006,tall,14.462489,121.021302,way/1571298140
+Parañaque,50,Tower 1,apartments,48,13,height,749,tall,14.48525,120.995333,way/106232364
+Parañaque,51,Tower 2,apartments,48,13,height,764,tall,14.484939,120.995035,way/106232366
+Parañaque,52,Tower 3,apartments,48,13,height,663,tall,14.484625,120.99519,way/242552623
+Parañaque,53,Tower 4,apartments,48,13,height,686,tall,14.484443,120.994949,way/242552626
+Parañaque,54,Tower 5,apartments,48,13,height,679,tall,14.485208,120.994917,way/242552622
+Parañaque,55,Tower 6,apartments,48,13,height,716,tall,14.485459,120.994748,way/242552624
+Parañaque,56,Tower 7,apartments,48,13,height,719,tall,14.485209,120.994486,way/505974131
+Parañaque,57,Tower 8,apartments,48,13,height,1064,tall,14.485772,120.994478,way/505974132
+Parañaque,58,Tower 9,apartments,48,13,height,1038,tall,14.485344,120.994028,way/1061945446
+Parañaque,59,VM Tower Condominium,,48,13,height,749,tall,14.526979,120.994087,way/85692796
+Parañaque,60,Harton Corporate Center,office,47,15,floors,1345,tall,14.528328,120.991787,way/1382197311
+Parañaque,61,Pixel Residences,residential,47,15,floors,1459,tall,14.528273,120.991313,way/710769425
+Parañaque,62,Building 1,apartments,44,12,height,1803,tall,14.480152,120.993297,way/653905787
+Parañaque,63,Building 10,apartments,44,12,height,912,tall,14.480936,120.993255,way/158182281
+Parañaque,64,Building 2,apartments,44,12,height,2110,tall,14.479516,120.99304,way/653905789
+Parañaque,65,Building 3,apartments,44,12,height,1650,tall,14.478905,120.992516,way/653905800
+Parañaque,66,Building 7,apartments,44,12,height,1620,tall,14.479356,120.991795,way/653905798
+Parañaque,67,Building 8,apartments,44,12,height,2110,tall,14.479991,120.992702,way/653905790
+Parañaque,68,Building 9,apartments,44,12,height,1353,tall,14.480563,120.992603,way/158182280
+Parañaque,69,Lavender Tower,,44,12,height,2176,tall,14.464136,121.022223,way/1063033277
+Parañaque,70,Marantina Tower,apartments,44,12,height,2320,tall,14.464898,121.022454,way/1063033274
+Parañaque,71,Tower 1,residential,44,12,height,1526,tall,14.489325,120.996146,way/160892894
+Parañaque,72,Tower 2,residential,44,12,height,1065,tall,14.488746,120.995888,way/160892889
+Parañaque,73,Tower 3,residential,44,12,height,1097,tall,14.489132,120.995655,way/693473596
+Parañaque,74,Tower A,apartments,44,12,height,1952,tall,14.512526,120.993434,way/1063059598
+Parañaque,75,Tower B,apartments,44,12,height,1908,tall,14.512382,120.994158,way/1063059601
+Parañaque,76,Tower C,apartments,44,12,height,1909,tall,14.512237,120.994896,way/1063059592
+Parañaque,77,Uzume,commercial,44,12,height,1581,tall,14.51153,120.990131,way/696675896
+Parañaque,78,Building 5,apartments,41,11,height,1919,tall,14.478114,120.990916,way/892742476
+Parañaque,79,Aseana Three,commercial,38,12,floors,2949,tall,14.525538,120.989729,way/499451178
+Parañaque,80,Ri Rance Corporate Center Two,commercial,38,12,floors,1818,tall,14.527911,120.992535,way/929009283
+Parañaque,81,Ri-Rance Corporate Center 1,commercial,38,12,floors,1108,tall,14.526449,120.991713,way/572103623
+Parañaque,82,Solaire Parking Building,parking,38,12,floors,11302,tall,14.522774,120.984302,way/340379043
+Parañaque,83,Building 4,apartments,37,10,height,2313,tall,14.478325,120.991633,way/624084171
+Parañaque,84,Building 6,apartments,37,10,height,1482,tall,14.478714,120.991232,way/892742473
+Parañaque,85,Platinum Office Tower,office,31,10,floors,2591,tall,14.525803,120.991647,way/775891992
+Parañaque,86,Sinocan Corporate Center,office,31,10,floors,1858,tall,14.527983,120.988981,way/706248370
+Parañaque,87,Solaire Casino,parking,31,10,floors,7821,tall,14.523212,120.982363,way/315848440
+Parañaque,88,Aria,residential,26,7,height,897,tall,14.462952,121.024531,way/553651257
+Parañaque,89,Blanca,residential,26,7,height,1401,tall,14.462661,121.024986,way/553651256
+Parañaque,90,Esperanza,residential,26,7,height,1472,tall,14.463598,121.024794,way/1063033271
+Parañaque,91,Fidela,residential,26,7,height,1558,tall,14.463751,121.024539,way/1063033280
+Parañaque,92,Leonia Tower,apartments,26,7,height,920,tall,14.465146,121.022043,way/1063033278
+Parañaque,93,Zebrina Tower,apartments,26,7,height,929,tall,14.464498,121.021934,way/1063033270
+Parañaque,94,8912 Asean Ave,commercial,25,8,floors,4616,tall,14.525445,120.988816,way/703809849
+Parañaque,95,Alpina Condominium A,apartments,25,8,floors,580,tall,14.461103,121.038615,way/890778504
+Parañaque,96,Alpina Condominium B,apartments,25,8,floors,603,tall,14.461078,121.038287,way/1151689488
+Parañaque,97,Alpina Condominium C,,25,8,floors,780,tall,14.461088,121.038028,way/1151689487
+Parañaque,98,BIN 3,commercial,25,8,floors,96,tall,14.52805,120.997068,way/290183000
+Pasay,1,North Tower,apartments,132,41,height,1176,tall,14.556735,120.995963,way/102231118
+Pasay,2,South Tower,apartments,132,41,height,1347,tall,14.55615,120.996238,way/102231393
+Pasay,3,Avida Towers Prime Taft 3,,103,29,height,1113,tall,14.557626,120.995177,way/308679433
+Pasay,4,2201 Residences Tower 1,residential,100,28,height,1092,tall,14.549974,120.991346,way/1060942192
+Pasay,5,Avida Towers Prime Taft 2,residential,92,26,height,1036,tall,14.557633,120.995959,way/533298891
+Pasay,6,Asiawealth Tower,,90,25,height,1347,tall,14.557865,120.993601,way/84272287
+Pasay,7,Atrium Hotel,hotel,89,25,height,2298,tall,14.553465,120.996947,way/238829134
+Pasay,8,Balagtas Royale Mansions,apartments,80,20,height,1078,tall,14.559649,120.991892,way/128478877
+Pasay,9,Tower A,apartments,78,22,height,1250,tall,14.546998,121.008796,way/123998424
+Pasay,10,Tower B,apartments,78,22,height,989,tall,14.546938,121.008269,way/123998432
+Pasay,11,Tower C,apartments,78,22,height,1001,tall,14.546974,121.008458,way/123998426
+Pasay,12,Tower D,apartments,78,22,height,544,tall,14.547189,121.008677,way/123998434
+Pasay,13,Harrison Mansion,,75,21,height,1349,tall,14.547045,120.994089,way/140622326
+Pasay,14,Park Avenue Mansions,residential,75,21,height,2916,tall,14.540303,120.998401,way/24061861
+Pasay,15,IPI Buendia Tower,residential,75,21,height,706,tall,14.554462,121.000318,way/288132531
+Pasay,16,Monaco Garden Tower,apartments,75,21,height,705,tall,14.557689,120.998554,way/390944899
+Pasay,17,Antel Seaview Tower A,residential,71,20,height,1068,tall,14.540937,120.992648,way/295828569
+Pasay,18,Antel Seaview Tower B,residential,71,20,height,1074,tall,14.541016,120.993117,way/295828570
+Pasay,19,Antel Seaview Tower C,residential,71,20,height,1101,tall,14.541094,120.993589,way/295828571
+Pasay,20,Bonanza Timbao Building,apartments,71,20,height,1770,tall,14.54933,120.996026,way/1060942198
+Pasay,21,Somerset Tower 1,,71,20,height,575,tall,14.558237,120.993208,way/290089458
+Pasay,22,Somerset Tower 2,,71,20,height,575,tall,14.558152,120.99288,way/128478879
+Pasay,23,Studio Zen,residential,66,21,floors,1027,tall,14.558359,120.995896,way/533298892
+Pasay,24,Hotel Jen,,64,18,height,2759,tall,14.558615,120.988202,way/29282164
+Pasay,25,Fairway Terraces Tower,apartments,63,20,floors,2101,tall,14.525405,121.024212,way/516925793
+Pasay,26,Sunset View Towers,apartments,57,16,height,1186,tall,14.548345,120.991297,way/128969899
+Pasay,27,Boracay,,56,18,floors,971,tall,14.542717,120.990049,way/927689959
+Pasay,28,Panglao,,56,18,floors,971,tall,14.543006,120.989999,way/927689960
+Pasay,29,Government Service Insurance System,commercial,49,11,height,25733,tall,14.547208,120.98443,way/32978061
+Pasay,30,Avida Towers Taft Prime 1,residential,47,15,floors,1229,tall,14.558197,120.995518,way/533298893
+Pasay,31,Marbella 1,,46,13,height,1208,tall,14.548828,120.991037,way/24063168
+Pasay,32,Midas Hotel and Casino,,46,13,height,3628,tall,14.539777,120.993194,way/24063525
+Pasay,33,Tower 2,residential,44,12,height,1092,tall,14.539283,120.996912,way/1060942189
+Pasay,34,Tower 1,residential,44,12,height,1067,tall,14.538997,120.99695,way/1060942184
+Pasay,35,Gam Parklane,,44,14,floors,303,tall,14.537235,120.998874,way/793344035
+Pasay,36,Hong Ji Gardens,residential,44,14,floors,3721,tall,14.532866,120.990932,way/241125080
+Pasay,37,Horizon Centre,commercial,44,14,floors,2783,tall,14.519001,121.017738,way/35837757
+Pasay,38,S Residences Tower 1,residential,44,14,floors,3095,tall,14.534714,120.987935,way/927685939
+Pasay,39,S Residences Tower 3,residential,44,14,floors,3095,tall,14.533462,120.988081,way/927685941
+Pasay,40,Villaruel Tower,,43,12,height,770,tall,14.552978,120.996037,way/238829087
+Pasay,41,NAIA Air Traffic Control Tower,,40,,height,77,tall,14.509853,121.011699,way/1166332873
+Pasay,42,Copacabana Apartment Hotel,hotel,39,11,height,1137,tall,14.53687,120.994671,way/35356285
+Pasay,43,Sunjoy Baclaran,retail,39,11,height,3002,tall,14.535573,120.997375,way/290300484
+Pasay,44,Aspire Corporate Plaza,office,38,11,height,2945,tall,14.533585,120.990836,way/683977159
+Pasay,45,DoubleDragon Center East,commercial,38,12,floors,1847,tall,14.536457,120.991881,way/1018918357
+Pasay,46,DoubleDragon Center West,commercial,38,12,floors,2233,tall,14.534985,120.989632,way/927682138
+Pasay,47,DoubleDragon Tower,,38,12,floors,4210,tall,14.535711,120.991902,way/1018918355
+Pasay,48,Eastfield Center,commercial,38,12,floors,3618,tall,14.534493,120.989734,way/538669622
+Pasay,49,Filinvest Cyberzone Bay City,office,38,12,floors,10614,tall,14.534688,120.990918,way/538669623
+Pasay,50,HC Bay Center,office,38,12,floors,2326,tall,14.54999,120.980956,way/961464981
+Pasay,51,Philflex,office,38,12,floors,1206,tall,14.531203,120.986733,way/1381659184
+Pasay,52,Plaza 66,commercial,38,12,floors,8409,tall,14.523917,121.013531,way/312881902
+Pasay,53,Marriott Grand Ballroom,commercial,36,,height,10509,tall,14.521126,121.017385,way/310487805
+Pasay,54,Selah Pods Hotel,hotel,36,10,height,621,tall,14.553831,120.991932,way/1060942186
+Pasay,55,Richview Residence,residential,36,10,height,3289,tall,14.535301,120.994914,way/1063059594
+Pasay,56,Senate of the Philippines,commercial,36,8,height,6954,tall,14.546644,120.983252,way/1466778656
+Pasay,57,Lime Resort Manila,hotel,34,11,floors,2326,tall,14.549867,120.980629,way/1160677812
+Pasay,58,Belmont Hotel,hotel,31,10,floors,2261,tall,14.520945,121.016515,way/310487804
+Pasay,59,DD Meridian Tower,apartments,31,10,floors,2788,tall,14.535644,120.988512,way/1186703111
+Pasay,60,DoubleDragon Plaza,commercial,31,10,floors,18347,tall,14.535879,120.990383,way/1056572863
+Pasay,61,Holiday Inn Express,hotel,31,10,floors,3700,tall,14.517882,121.019459,way/142511876
+Pasay,62,Marriot West Wing,,31,10,floors,1610,tall,14.521356,121.017986,way/1462765741
+Pasay,63,NexGen Tower,commercial,31,10,floors,2078,tall,14.535264,120.987008,way/662356072
+Pasay,64,One E-com Center,office,31,10,floors,9354,tall,14.538036,120.981137,relation/5416937
+Pasay,65,Overseas Workers Welfare Administration,public,31,10,floors,1139,tall,14.552599,120.992303,way/272980946
+Pasay,66,Newport Mall,,30,4,height,6139,tall,14.518876,121.019915,way/308870222
+Pasay,67,National University,university,28,9,floors,6781,tall,14.530575,120.981103,way/684169667
+Pasay,68,Networld Hotel,,28,9,floors,1059,tall,14.55302,120.989807,way/73538316
+Pasay,69,The Aston Place,apartments,27,7,height,5715,tall,14.558383,120.998389,way/1062248943
+Pasay,70,Trium Square 駿昇廣場,office,26,6,height,3027,tall,14.554071,120.995116,way/84272465
+Pasay,71,Cavdeal,,25,8,floors,331,tall,14.537253,120.999193,way/95486912
+Pasay,72,Lucksys Building,,25,8,floors,1274,tall,14.538028,120.995337,way/278142979
+Pasay,73,MOA Square,commercial,25,8,floors,18675,tall,14.532405,120.982674,way/707188468
+Pasay,74,Oceanaire,residential,25,8,floors,4989,tall,14.532513,120.986483,way/356577528
+Pasay,75,MAAX Building,commercial,25,10,height,8672,tall,14.530886,120.983584,way/48954382
+Pasay,76,Main Mall,,25,5,height,40812,tall,14.535154,120.982019,way/131561646
+Pasay,77,Grand View Tower,residential,24,5,height,3173,tall,14.553042,120.994445,way/290102582
+Pasig,1,Imperium,,240,62,height,962,tall,14.575663,121.064186,way/566350862
+Pasig,2,The Royalton,apartments,240,65,height,836,tall,14.575903,121.0646,way/361651570
+Pasig,3,Corporate Finance Plaza,commercial,226,57,height,3391,tall,14.585681,121.060741,way/954357668
+Pasig,4,Fairlane Residences,apartments,193,51,height,2154,tall,14.569723,121.055122,way/931649774
+Pasig,5,GLAS Tower,commercial,188,42,height,2337,tall,14.587111,121.060694,way/469474072
+Pasig,6,Brent Tower,apartments,170,45,height,2019,tall,14.569012,121.055122,way/931649729
+Pasig,7,Weston Tower,apartments,170,45,height,1967,tall,14.56947,121.054541,way/931649728
+Pasig,8,AvantGarde Residences,residential,169,54,floors,1386,tall,14.583537,121.063373,way/370826540
+Pasig,9,The Exchange Square,commercial,160,51,floors,2272,tall,14.582758,121.060399,way/60126163
+Pasig,10,The Exchange Regency,residential,158,42,height,1459,tall,14.5832,121.063341,way/32836116
+Pasig,11,"Sheridan Towers, North Tower",apartments,155,42,height,2003,tall,14.570245,121.052624,relation/13726688
+Pasig,12,"Sheridan Towers, South Tower",residential,155,42,height,1775,tall,14.569138,121.052443,way/453255640
+Pasig,13,One San Miguel Avenue,,153,49,floors,1040,tall,14.578118,121.05764,way/30176802
+Pasig,14,Jollibee Tower,commercial,150,40,height,2467,tall,14.587944,121.062073,way/67302670
+Pasig,15,Joy-Nostalg Centre,office,150,42,height,1882,tall,14.587534,121.060125,way/61876290
+Pasig,16,One Corporate Centre,,138,44,floors,2818,tall,14.583916,121.063291,way/30178940
+Pasig,17,East Tower,residential,136,36,height,1159,tall,14.572888,121.059693,way/408450245
+Pasig,18,North Tower,apartments,131,42,floors,1450,tall,14.570067,121.066974,way/944577121
+Pasig,19,West Tower,residential,128,34,height,975,tall,14.572643,121.05934,way/408450247
+Pasig,20,Sandstone,apartments,128,41,floors,1067,tall,14.574482,121.065409,way/448768973
+Pasig,21,ADB Avenue Tower,residential,125,40,floors,1446,tall,14.588961,121.060338,way/315120692
+Pasig,22,Robinsons Equitable Tower,,125,40,floors,1985,tall,14.589576,121.0599,way/32803982
+Pasig,23,Discovery Suites,,120,,height,2187,tall,14.585916,121.060213,way/60238673
+Pasig,24,The Orient Square,,120,38,height,895,tall,14.585384,121.061299,way/676166549
+Pasig,25,Exquadra Tower,commercial,119,38,floors,2297,tall,14.583424,121.06271,way/1044375626
+Pasig,26,iSquare,,119,38,floors,1664,tall,14.585647,121.063388,way/60194372
+Pasig,27,Robinsons Cyberscape Beta,commercial,116,37,floors,2195,tall,14.588071,121.060724,way/383572986
+Pasig,28,Robinsons Cyberscape Gamma,commercial,116,37,floors,1924,tall,14.587583,121.060706,way/61876280
+Pasig,29,West Tower,apartments,116,37,floors,1804,tall,14.569352,121.066935,way/944577122
+Pasig,30,Horizon Condominium,apartments,113,36,floors,1673,tall,14.586267,121.063417,way/32836094
+Pasig,31,Tower C,apartments,113,36,floors,1424,tall,14.586375,121.0814,way/453652646
+Pasig,32,Tower D,apartments,113,36,floors,1246,tall,14.585669,121.081442,way/453652647
+Pasig,33,Citadines Millennium Ortigas Manila,commercial,106,34,floors,772,tall,14.589592,121.062224,way/533523927
+Pasig,34,One Filinvest,office,106,34,floors,1550,tall,14.590187,121.061438,way/905219786
+Pasig,35,Spectrum Ortigas,,106,34,floors,863,tall,14.584707,121.062171,way/1150598894
+Pasig,36,AIC Empire Tower,office,100,32,floors,2788,tall,14.589671,121.061064,way/32804333
+Pasig,37,The Currency,,100,32,floors,960,tall,14.584728,121.061935,way/67302562
+Pasig,38,The Linden Suites Tower I,hotel,100,,height,676,tall,14.581609,121.060307,way/60011589
+Pasig,39,The Malayan Plaza,,100,,height,1533,tall,14.586537,121.060112,way/60238670
+Pasig,40,Tower E,apartments,97,31,floors,1103,tall,14.586677,121.080578,way/453652644
+Pasig,41,Tower F,apartments,97,31,floors,1074,tall,14.585964,121.080552,way/453652645
+Pasig,42,Privato Hotel,hotel,94,25,height,491,tall,14.57292,121.062963,way/304361766
+Pasig,43,AIC Gold Tower,,94,30,floors,2073,tall,14.588901,121.06195,way/32804337
+Pasig,44,City & Land Mega Plaza,,94,30,floors,2146,tall,14.58924,121.060599,way/27788084
+Pasig,45,Cyber Omega,commercial,94,30,floors,1924,tall,14.579541,121.059995,way/129813200
+Pasig,46,East Tower,,94,30,floors,3785,tall,14.582541,121.062069,way/34155078
+Pasig,47,Pacific Place Condominium,,94,30,floors,1439,tall,14.582281,121.060839,way/35677538
+Pasig,48,Prestige Tower,commercial,94,30,floors,1442,tall,14.585956,121.062068,way/67302487
+Pasig,49,Raffles Corporate Center,,94,30,floors,1521,tall,14.586248,121.062074,way/67302451
+Pasig,50,Renaissance 3000 Tower,,94,30,floors,877,tall,14.581361,121.065541,way/117034304
+Pasig,51,Suntree Tower,commercial,94,30,floors,1503,tall,14.585968,121.06339,way/67306323
+Pasig,52,West Tower,,94,30,floors,3419,tall,14.582543,121.061351,way/34154758
+Pasig,53,Holiday Inn Manila Galleria,hotel,91,29,floors,1315,tall,14.589978,121.060182,way/410987043
+Pasig,54,Astoria Plaza,,90,,height,1526,tall,14.577505,121.059559,way/30176990
+Pasig,55,Medical Plaza Ortigas,,88,28,floors,1077,tall,14.580266,121.059456,way/60120700
+Pasig,56,45 San Miguel Avenue,commercial,85,27,floors,1050,tall,14.582397,121.060356,way/317877417
+Pasig,57,The IBP Tower,commercial,85,27,floors,1588,tall,14.584039,121.061353,way/60063100
+Pasig,58,Emerald Mansion,,81,26,floors,1759,tall,14.586626,121.062084,way/67302417
+Pasig,59,Hanston Square,office,78,25,floors,1247,tall,14.579359,121.058645,way/60011962
+Pasig,60,The JMT Corporate Condominium,,78,25,floors,1300,tall,14.58556,121.060228,way/60238678
+Pasig,61,Tower A,apartments,78,25,floors,1293,tall,14.586145,121.082258,way/453652649
+Pasig,62,Tower B,apartments,78,25,floors,1285,tall,14.585266,121.082229,way/453652648
+Pasig,63,Wynsum Corporate Plaza,,78,25,floors,1285,tall,14.585968,121.061308,way/59916107
+Pasig,64,Richmonde Hotel,,75,24,floors,1157,tall,14.579737,121.059061,way/30177135
+Pasig,65,The Centerpoint,office,75,24,floors,1347,tall,14.584785,121.062565,way/67303760
+Pasig,66,Octagon Center,,72,23,floors,1141,tall,14.582083,121.060365,way/60126164
+Pasig,67,Robinsons Cyberscape Alpha,apartments,69,22,floors,1987,tall,14.589378,121.06139,way/32804334
+Pasig,68,Strata 100,,69,22,floors,1785,tall,14.586553,121.061335,way/59916105
+Pasig,69,Strata 2000,,69,22,floors,1308,tall,14.587173,121.062034,way/67302299
+Pasig,70,The Taipan Place,,69,22,floors,1445,tall,14.585046,121.06205,way/67302533
+Pasig,71,Christ Commision Fellowship,commercial,66,21,floors,1898,tall,14.588847,121.077966,way/840455849
+Pasig,72,One Magnificent Mile Citra Building,office,63,20,floors,786,tall,14.581834,121.060366,way/60126155
+Pasig,73,Shine Residences,,63,20,floors,1859,tall,14.582118,121.064951,way/538459357
+Pasig,74,The Crescent,,63,20,floors,851,tall,14.58086,121.059774,way/60126162
+Pasig,75,Pacific Center Building,commercial,60,,height,433,tall,14.581218,121.060035,way/60126152
+Pasig,76,AIC Grande Tower,,56,18,floors,1848,tall,14.589146,121.061655,way/32804336
+Pasig,77,Parc Chateau,,56,18,floors,2809,tall,14.586461,121.062748,way/43885478
+Pasig,78,Belvedere Tower,,53,17,floors,785,tall,14.579645,121.05887,way/30643745
+Pasig,79,One Paseo,commercial,53,17,floors,2629,tall,14.578806,121.074899,way/285472077
+Pasig,80,Jollibee Center,office,50,16,floors,921,tall,14.579134,121.058415,way/30643789
+Pasig,81,Millennium Place,commercial,50,16,floors,998,tall,14.58532,121.063466,way/60194373
+Pasig,82,Crisanta Tower,apartments,47,15,floors,1870,tall,14.57506,121.06639,way/131940368
+Pasig,83,Hacana,apartments,47,15,floors,1738,tall,14.617637,121.087827,way/913422638
+Pasig,84,PLDT,,47,15,floors,1244,tall,14.587511,121.062076,way/67302297
+Pasig,85,Rockwell Tower 1,commercial,47,15,floors,2062,tall,14.589753,121.067567,way/156578258
+Pasig,86,Rockwell Tower 2,commercial,47,15,floors,1987,tall,14.59011,121.068204,way/156578259
+Pasig,87,Rockwell Tower 3,commercial,47,15,floors,2026,tall,14.589582,121.068329,way/130570075
+Pasig,88,The Linden Suites Tower II,hotel,47,15,floors,922,tall,14.58139,121.060167,way/60126153
+Pasig,89,Meralco Building,office,44,14,floors,4625,tall,14.589935,121.06374,way/30213089
+Pasig,90,Anson's,,40,,height,1561,tall,14.586231,121.060139,way/60238666
+Pasig,91,One Capitol Condominium,residential,38,10,height,448,tall,14.57512,121.058849,way/942810944
+Pasig,92,Agustin I. Building,commercial,38,12,floors,998,tall,14.585053,121.061344,way/60034307
+Pasig,93,Hop Inn,hotel,38,12,floors,543,tall,14.581072,121.059944,way/532029138
+Pasig,94,Greenhills Christian Fellowship,,34,8,height,938,tall,14.588806,121.060994,way/905219236
+Pasig,95,Bali Oasis,residential,31,10,floors,162,tall,14.621653,121.088055,way/294483278
+Pasig,96,Building 1A,apartments,31,10,floors,866,tall,14.55057,121.100022,way/551029852
+Pasig,97,Building 1B,apartments,31,10,floors,858,tall,14.550147,121.100047,way/551029848
+Pasig,98,Building 1C,apartments,31,10,floors,858,tall,14.549974,121.099697,way/551029849
+Pasig,99,Building 2A,apartments,31,10,floors,826,tall,14.550388,121.099683,way/551029851
+Pasig,100,Building 2B,apartments,31,10,floors,829,tall,14.550223,121.09933,way/551029850
+Pasig,101,Building 2C,apartments,31,10,floors,838,tall,14.549779,121.099379,way/551029847
+Pasig,102,Philcom,industrial,31,10,floors,603,tall,14.566325,121.075594,way/306664648
+Pasig,103,SMB Prestige Building,,31,10,floors,1205,tall,14.567688,121.072406,way/261633390
+Pasig,104,Cityland Grand Emerald Tower,,31,9,height,2347,tall,14.588463,121.061542,way/61876415
+Pasig,105,UnionBank Plaza,,29,7,height,1434,tall,14.587187,121.063407,way/676174777
+Pasig,106,D'Ace Plaza,commercial,29,6,height,4609,tall,14.573172,121.05903,way/131287348
+Pasig,107,Banjar,apartments,28,9,floors,1584,tall,14.620759,121.091148,way/445869122
+Pasig,108,Christ's Commision Fellowship,religious,28,9,floors,10216,tall,14.589027,121.079048,way/840455847
+Pasig,109,Estancia,commercial,28,9,floors,12084,tall,14.576241,121.062943,relation/8116584
+Pasig,110,Jayapura,apartments,28,9,floors,1598,tall,14.62132,121.091497,way/445869120
+Pasig,111,Kendal,apartments,28,9,floors,1223,tall,14.621033,121.090631,way/803646883
+Pasig,112,Citystate Centre,,25,8,floors,1827,tall,14.573486,121.063384,way/27241522
+Pasig,113,OAC Building,,25,8,floors,745,tall,14.580576,121.059592,way/60120702
+Pasig,114,Ortigas Technopointe One,commercial,25,8,floors,3930,tall,14.584865,121.066288,way/589128431
+Pasig,115,Semicon Building,,25,8,floors,948,tall,14.619899,121.095969,way/310468317
+Pateros,1,Nesabel New Building,,,,,1205,largest,14.545864,121.06582,way/1420430639
+Pateros,2,Pateros Elementary School Gym,roof,,,,969,largest,14.547131,121.067447,way/114505112
+Pateros,3,"Dambanang Pangdiyosesis ni Santa Marta, Parokya ni San Roque",church,,,,911,largest,14.545452,121.067186,relation/18912134
+Pateros,4,Pateros Sports Complex,roof,6,2,floors,821,largest,14.547101,121.066717,way/1015382597
+Pateros,5,Pateros Sports Complex (Aguho Covered Court),roof,,,,799,largest,14.541898,121.064588,way/114532409
+Pateros,6,San Joaquin Unisave,retail,,,,708,largest,14.550767,121.07571,way/343230402
+Pateros,7,Pateros Technological College,school,,,,677,largest,14.552742,121.069263,way/117187104
+Pateros,8,Liberty Baptist Academy,school,,,,672,largest,14.551894,121.072121,way/293975568
+Pateros,9,Lokal ng Pateros,church,,,,601,largest,14.550458,121.074085,way/114506142
+Pateros,10,San Joaquin Tiangge,retail,,,,583,largest,14.551348,121.074502,way/345896313
+Pateros,11,Pateros Municipal Hall,civic,,,,579,largest,14.542123,121.064588,way/114532417
+Pateros,12,AMC Gym,roof,,,,542,largest,14.540301,121.071796,way/163568863
+Pateros,13,San Roque Covered Court,roof,,,,510,largest,14.540307,121.069145,way/121870019
+Pateros,14,The Church of Jesus Christ of Latter-day Saints,religious,,,,490,largest,14.551084,121.072871,way/117177965
+Pateros,15,Kingdom Hall of Jehovah's Witnesses,religious,,,,489,largest,14.552724,121.066952,way/117190769
+Pateros,16,Gabaldon Building,,,,,475,largest,14.546704,121.067479,way/114505117
+Pateros,17,C. Santiago Memorial Homes,house,,,,438,largest,14.539118,121.067539,way/163555729
+Pateros,18,Lexington Garden Village Clubhouse,,,,,434,largest,14.548996,121.076619,way/114055069
+Pateros,19,Magtanggol Covered Court,roof,,,,431,largest,14.548397,121.069842,way/114505604
+Pateros,20,C & N Building,,,,,430,largest,14.54575,121.068643,way/132993691
+Pateros,21,Avila Polyclinic,medical,,,,427,largest,14.544169,121.064804,way/133318665
+Pateros,22,Villa Eugenia,,,,,426,largest,14.544877,121.066573,way/132993695
+Pateros,23,Hotel B,,,,,379,largest,14.550023,121.072867,way/164962990
+Pateros,24,Santa Ana Covered Court,roof,,,,363,largest,14.546963,121.071681,way/133729456
+Pateros,25,Pateros Post Office,post_office,,,,361,largest,14.546261,121.065969,way/114505127
+Pateros,26,Jan's Supersaver,,,,,356,largest,14.544444,121.068696,way/132993701
+Pateros,27,Simbahang Ebangheliko ng Pateros,church,,,,355,largest,14.547331,121.06912,way/133316803
+Pateros,28,Arm Building,commercial,,,,339,largest,14.543533,121.067242,way/404339446
+Pateros,29,Pateros Market,,,,,338,largest,14.545421,121.066073,way/132987425
+Pateros,30,Artina Pavilion,,,,,333,largest,14.543783,121.065969,way/132993694
+Quezon City,1,DDT Sky Tower,,280,65,height,3936,tall,14.641507,121.038691,way/655567674
+Quezon City,2,The Crestmont,apartments,184,49,height,2376,tall,14.642968,121.037295,way/693142678
+Quezon City,3,High Park Tower 2,residential,180,48,height,1662,tall,14.647662,121.038495,way/800231670
+Quezon City,4,One Vertis Plaza,,175,41,height,2370,tall,14.647383,121.037703,way/1060944461
+Quezon City,5,Solaire Resort North,,170,38,height,2657,tall,14.650012,121.034853,way/776509706
+Quezon City,6,Fern at Grass Residences Tower 4,apartments,169,45,height,1802,tall,14.659111,121.027063,way/560607766
+Quezon City,7,Fern at Grass Residences Tower 5,apartments,169,45,height,1848,tall,14.658788,121.028518,way/560607767
+Quezon City,8,The Orabella,apartments,169,45,height,1882,tall,14.622532,121.064028,way/978348307
+Quezon City,9,101 Xavierville,apartments,158,42,height,1647,tall,14.634276,121.073496,way/316651464
+Quezon City,10,Tower 1,,154,41,height,1449,tall,14.647933,121.039259,way/1060944462
+Quezon City,11,Eastwood Global Plaza,residential,153,49,floors,3484,tall,14.607545,121.081256,way/1160570948
+Quezon City,12,North Tower,,150,40,height,2170,tall,14.627817,121.067328,way/854138158
+Quezon City,13,North Zinnia Tower,apartments,150,45,height,1997,tall,14.65619,121.015553,way/551647201
+Quezon City,14,South Tower,,150,40,height,2198,tall,14.627191,121.067605,way/854138159
+Quezon City,15,South Zinnia Tower,apartments,150,50,height,2102,tall,14.65529,121.015355,way/551647200
+Quezon City,16,"One Eastwood Avenue, Tower 1",residential,144,46,floors,1241,tall,14.608113,121.079476,way/541770232
+Quezon City,17,Grass Residences Tower 1,apartments,143,38,height,2757,tall,14.659578,121.028002,way/116902164
+Quezon City,18,Grass Residences Tower 2,apartments,143,38,height,2335,tall,14.660198,121.027156,way/116902157
+Quezon City,19,Grass Residences Tower 3,apartments,143,38,height,2689,tall,14.659669,121.028993,way/116902165
+Quezon City,20,Victoria Station I,,143,38,height,1393,tall,14.634929,121.043002,way/362357203
+Quezon City,21,Tower B,apartments,143,38,height,886,tall,14.614262,121.039116,way/1061038512
+Quezon City,22,Tower C,apartments,143,38,height,701,tall,14.613913,121.039023,way/803104339
+Quezon City,23,Congressional Town Center Tower 1,apartments,138,42,height,1073,tall,14.671711,121.040379,way/525214928
+Quezon City,24,Congressional Town Center Tower 2,apartments,138,42,height,897,tall,14.672056,121.039974,way/1100998907
+Quezon City,25,Tower A,apartments,136,36,height,715,tall,14.614952,121.03902,way/803104340
+Quezon City,26,High Park Tower 1,residential,136,36,height,1640,tall,14.64839,121.038112,way/800231669
+Quezon City,27,Tower 2,,135,36,height,1617,tall,14.648464,121.039246,way/1060944460
+Quezon City,28,Tower D,apartments,135,36,height,687,tall,14.613513,121.038693,way/795248370
+Quezon City,29,Cyberpark 2,office,135,30,height,2375,tall,14.618147,121.054104,way/720823005
+Quezon City,30,Berkeley Residences,apartments,132,35,height,1326,tall,14.644751,121.074227,way/33175685
+Quezon City,31,Regalia Tower Suites C,residential,132,35,height,639,tall,14.616161,121.053506,way/803334205
+Quezon City,32,101 Xavierville,residential,131,42,floors,127,tall,14.676796,121.03851,way/540013098
+Quezon City,33,Eastwood Parkview Tower 1,,131,42,floors,1187,tall,14.61069,121.079918,way/532004552
+Quezon City,34,Eastwood Parkview Tower 2,,131,42,floors,1036,tall,14.610363,121.080295,way/532004553
+Quezon City,35,Avila South Tower,apartments,128,41,floors,793,tall,14.601944,121.089028,way/1289768287
+Quezon City,36,Tower 1,residential,128,34,height,1123,tall,14.623335,121.05466,way/263584110
+Quezon City,37,Tower 2,residential,128,34,height,1123,tall,14.623167,121.054298,way/533523930
+Quezon City,38,Tower 3,residential,128,34,height,1000,tall,14.622979,121.053926,way/533523931
+Quezon City,39,Winland Tower 5,apartments,125,38,height,2023,tall,14.610288,121.036377,way/311074620
+Quezon City,40,Winland Tower Residences,residential,125,34,height,2894,tall,14.625314,121.032666,way/148400041
+Quezon City,41,Cyberpark 1,office,124,33,height,2529,tall,14.619235,121.054617,way/533523937
+Quezon City,42,Regalia Tower Suites A,residential,120,32,height,644,tall,14.615632,121.053478,way/533525441
+Quezon City,43,Regalia Tower Suites B,residential,120,32,height,644,tall,14.615891,121.053502,way/533525440
+Quezon City,44,Skyline Tower 1,residential,120,32,height,1777,tall,14.615467,121.039244,way/150859126
+Quezon City,45,Skyline Tower 2,residential,120,32,height,1241,tall,14.614781,121.03963,way/794349362
+Quezon City,46,Studio A,apartments,120,32,height,836,tall,14.634302,121.073175,way/259940429
+Quezon City,47,UNTV Broadcast Center,,120,37,height,931,tall,14.650008,121.033233,way/123745122
+Quezon City,48,One Castilla Place,residential,116,36,height,2087,tall,14.610818,121.03479,way/523408419
+Quezon City,49,The Sentinel Residences,apartments,116,37,floors,789,tall,14.61316,121.054417,way/720824778
+Quezon City,50,EDSA Grand Residences,apartments,113,30,height,1227,tall,14.657344,121.024433,way/103493914
+Quezon City,51,Eastwood Le Grand Tower 2,residential,113,36,floors,2559,tall,14.607859,121.081834,way/97206838
+Quezon City,52,LeGrand 1,residential,113,36,floors,1755,tall,14.608028,121.081556,way/97206837
+Quezon City,53,One Central Park,,113,36,floors,827,tall,14.610707,121.079438,way/532004555
+Quezon City,54,Cityland North Residences,apartments,109,29,height,1034,tall,14.657,121.02194,way/103493910
+Quezon City,55,Citic Tower,apartments,105,28,height,683,tall,14.631482,121.002604,way/317477263
+Quezon City,56,North Tower,,105,28,height,1487,tall,14.632037,121.076668,way/1066990133
+Quezon City,57,One Katipunan Residences,residential,105,28,height,422,tall,14.63205,121.073882,way/1066990137
+Quezon City,58,Valencia Hills Tower E,residential,105,28,height,817,tall,14.610783,121.033236,way/1061038508
+Quezon City,59,Crowne Plaza Manila Galleria,,103,33,floors,1418,tall,14.590682,121.060817,way/30177235
+Quezon City,60,MDC 100,commercial,103,33,floors,2574,tall,14.607855,121.078831,way/128028100
+Quezon City,61,DILG–NAPOLCOM Center,office,102,27,height,1183,tall,14.644607,121.036657,way/261524953
+Quezon City,62,Viera Residences,apartments,102,27,height,2178,tall,14.627973,121.03226,relation/21139399
+Quezon City,63,Global One,,100,32,floors,2427,tall,14.608593,121.081498,way/27605453
+Quezon City,64,IBM Plaza,,100,32,floors,2016,tall,14.607635,121.079944,way/23394981
+Quezon City,65,Olympic Heights,,100,32,floors,767,tall,14.611002,121.078923,way/541770231
+Quezon City,66,Richmonde Hotel,,100,32,floors,697,tall,14.609892,121.080294,way/532004554
+Quezon City,67,Pharmacy Building,retail,100,9,height,234,tall,14.677876,121.029813,way/1176282754
+Quezon City,68,Portovita North Tower,apartments,98,26,height,556,tall,14.619534,121.058478,way/262969734
+Quezon City,69,Portovita South Tower,apartments,98,26,height,528,tall,14.61912,121.058554,way/262969755
+Quezon City,70,Manhattan Heights Tower C,apartments,97,31,floors,1122,tall,14.620628,121.05723,way/1290229723
+Quezon City,71,Residencia de Regina,apartments,94,25,height,496,tall,14.634089,121.07239,way/255887705
+Quezon City,72,El Jardin del Presidente 2,,94,30,floors,679,tall,14.638121,121.038942,way/134365832
+Quezon City,73,Galleria Corporate Center,commercial,94,30,floors,1103,tall,14.591492,121.058485,way/30679620
+Quezon City,74,Symphony Tower 1,apartments,90,24,height,970,tall,14.634107,121.041636,way/731140220
+Quezon City,75,Symphony Tower 2,apartments,90,24,height,945,tall,14.634356,121.041549,way/731140218
+Quezon City,76,Upper Story,apartments,90,24,height,658,tall,14.617158,121.044612,way/1061038507
+Quezon City,77,West Tower,apartments,90,24,height,1740,tall,14.632014,121.075785,way/1066990140
+Quezon City,78,Eastwood Excelsior,,88,28,floors,1999,tall,14.609482,121.078851,way/23394929
+Quezon City,79,Eastwood Palazzo Residence,,88,28,floors,2485,tall,14.609871,121.078551,way/23394936
+Quezon City,80,Olympic Heights,,88,28,floors,816,tall,14.611626,121.079567,way/532004557
+Quezon City,81,Olympic Heights,,88,28,floors,816,tall,14.611277,121.079432,way/532004556
+Quezon City,82,One Orchard Road,apartments,88,28,floors,973,tall,14.610652,121.078668,way/532004559
+Quezon City,83,Suntrust Capitol Plaza,apartments,88,25,height,2113,tall,14.645104,121.0505,way/1115119279
+Quezon City,84,Future Point Plaza Suites,residential,86,23,height,1100,tall,14.638832,121.031874,way/958274677
+Quezon City,85,Francesca Tower,residential,83,23,height,1146,tall,14.637116,121.041594,way/133340753
+Quezon City,86,La Breza Hotel,hotel,83,22,height,826,tall,14.641457,121.037034,way/844735913
+Quezon City,87,One Burgundy Plaza,apartments,83,22,height,1149,tall,14.638075,121.073939,way/25775500
+Quezon City,88,Valencia Hills Tower C,residential,83,22,height,855,tall,14.60985,121.034095,way/276909939
+Quezon City,89,Valencia Hills Tower D,residential,83,22,height,701,tall,14.609771,121.034424,way/276909938
+Quezon City,90,One Lafayette,,81,26,floors,739,tall,14.608721,121.079696,way/23394892
+Quezon City,91,Three Lafayette,,81,26,floors,911,tall,14.609136,121.079237,way/23394919
+Quezon City,92,Two Lafayette,,81,26,floors,772,tall,14.60892,121.079475,way/23394914
+Quezon City,93,Sofia Tower,residential,79,21,height,649,tall,14.63003,121.029008,way/195668428
+Quezon City,94,Gilmore Heights,residential,79,21,height,917,tall,14.611146,121.035721,way/48958657
+Quezon City,95,Tower 1,,79,21,height,757,tall,14.61034,121.046672,way/231402457
+Quezon City,96,Tower 2,residential,79,21,height,757,tall,14.609895,121.046616,way/231402461
+Quezon City,97,Tower 3,residential,79,21,height,757,tall,14.60997,121.046933,way/231402459
+Quezon City,98,Tower 4,residential,79,21,height,771,tall,14.609372,121.047066,way/231402460
+Quezon City,99,Tower 5,residential,79,21,height,771,tall,14.609317,121.046751,way/541734101
+Quezon City,100,Avila North Tower,apartments,78,25,floors,707,tall,14.602155,121.088742,way/1289768286
+Quezon City,101,MPlace Residences Tower B,apartments,78,25,floors,314,tall,14.638184,121.03835,way/844734091
+Quezon City,102,Garden Island Condoville 1,residential,75,20,height,572,tall,14.611834,121.037143,way/523401216
+Quezon City,103,Studio 7 Building 1,office,75,20,height,2313,tall,14.636359,121.042,way/813773013
+Quezon City,104,Xavier Hills Condominium Tower 3,apartments,71,19,height,540,tall,14.611396,121.036606,way/533526861
+Quezon City,105,UnionBank Square,office,69,22,floors,1818,tall,14.607293,121.079115,way/23394967
+Quezon City,106,New York Mansion,,68,18,height,1194,tall,14.627517,121.048959,way/260611114
+Quezon City,107,Panorama TechnoCenter,commercial,68,18,height,2668,tall,14.656863,121.022342,way/148404470
+Quezon City,108,Prince David,apartments,68,18,height,1522,tall,14.637819,121.07394,way/25775491
+Quezon City,109,West Trade Center,office,68,18,height,588,tall,14.651424,121.029387,way/109696363
+Quezon City,110,Quirino West Tower,apartments,66,21,floors,984,tall,14.675017,121.087945,way/796463619
+Quezon City,111,Xanland Place,,64,17,height,1225,tall,14.640027,121.073931,way/25775489
+Quezon City,112,Diliman Commercial Center,,63,20,floors,1459,tall,14.681788,121.0856,way/96705748
+Quezon City,113,Future Point Plaza 1,,60,16,height,1098,tall,14.638991,121.032119,way/38896770
+Quezon City,114,PYP Mansion,apartments,60,16,height,416,tall,14.617375,121.051037,way/146597822
+Quezon City,115,Triumph Square,commercial,60,17,height,1250,tall,14.642084,121.035032,way/927868909
+Quezon City,116,Garden Island Condoville 2,apartments,60,16,height,541,tall,14.611395,121.037191,way/523401215
+Quezon City,117,Hop Inn Hotel - North EDSA,hotel,59,19,floors,497,tall,14.652282,121.031785,way/103493554
+Quezon City,118,Red Hotel,hotel,56,15,height,378,tall,14.620629,121.050076,way/263385195
+Quezon City,119,Cluster 5,residential,56,15,height,455,tall,14.610119,121.04801,way/231402455
+Quezon City,120,Hexagon Corporate Center,office,56,15,height,1730,tall,14.640637,121.030745,way/354590717
+Quezon City,121,SM Cyber West Avenue,office,56,15,height,2554,tall,14.655272,121.029411,way/123683343
+Quezon City,122,Valencia Hills Tower A,residential,56,15,height,968,tall,14.610492,121.033464,way/27441567
+Quezon City,123,Valencia Hills Tower B,residential,56,15,height,855,tall,14.61016,121.033822,way/27441625
+Quezon City,124,West Avenue Suites,hotel,56,15,height,467,tall,14.650643,121.029215,way/524465184
+Quezon City,125,World Citi Medical Center,hospital,56,15,height,1416,tall,14.626959,121.063318,way/283053426
+Quezon City,126,One Felicity Center,commercial,53,17,floors,1279,tall,14.677694,121.082207,way/313210688
+Quezon City,127,Jaena Building,apartments,53,15,height,999,tall,14.610165,121.046262,way/538554253
+Quezon City,128,Bright Place Condominium,residential,53,14,height,707,tall,14.638322,121.035377,way/260902214
+Quezon City,129,Corporate 145,commercial,53,14,height,1530,tall,14.64064,121.035673,way/177930634
+Quezon City,130,Crown 88 Condominium,,53,14,height,1286,tall,14.637281,121.029357,way/75032758
+Quezon City,131,Jenkinsen Tower,residential,53,14,height,551,tall,14.633852,121.038473,way/260880729
+Quezon City,132,The Richwell Center,,53,14,height,717,tall,14.633311,121.040846,way/260892280
+Quezon City,133,Theresa Tower,residential,53,14,height,1646,tall,14.616497,121.050804,way/198734683
+Quezon City,134,Aurora Milestone,office,53,14,height,1439,tall,14.630952,121.071906,way/25775542
+Quezon City,135,Escalades East Tower,apartments,53,14,height,1360,tall,14.625224,121.060656,way/714997529
+Quezon City,136,Quezon City Hall,public,53,14,height,1980,tall,14.646377,121.050007,way/25784138
+Quezon City,137,Xavier Hills Condominium Tower 2,apartments,53,16,height,577,tall,14.611295,121.036358,way/1061038510
+Quezon City,138,A3 AUTO DETAILING SERVICES,retail,50,1,height,24,tall,14.678503,121.027303,way/1176282757
+Quezon City,139,F. Lerma House,,50,,height,109,tall,14.677415,121.027828,way/333600491
+Quezon City,140,Go Hotels Timog,hotel,49,13,height,765,tall,14.634898,121.036731,way/260881184
+Quezon City,141,JV Managers Tower,residential,49,13,height,519,tall,14.630828,121.02581,way/260942646
+Quezon City,142,Cluster 1,residential,49,13,height,426,tall,14.609478,121.048391,way/231402452
+Quezon City,143,Cluster 2,residential,49,13,height,433,tall,14.609723,121.048429,way/231402451
+Quezon City,144,Cluster 6,residential,49,13,height,521,tall,14.609979,121.04776,way/231402453
+Quezon City,145,Cluster 7,residential,49,13,height,494,tall,14.609649,121.047847,way/231402448
+Quezon City,146,Victoria Arts and Theater Tower,residential,47,15,floors,2920,tall,14.633627,121.042394,way/82699977
+Quezon City,147,AAP Tower,office,46,12,height,773,tall,14.613453,121.033417,way/325358264
+Quezon City,148,Future Point Plaza 2,residential,45,12,height,1098,tall,14.638641,121.032352,way/134365779
+Quezon City,149,Imperial Palace Suites,hotel,45,12,height,1471,tall,14.635211,121.035655,way/29493005
+Quezon City,150,Jade Pacific Residences,apartments,45,12,height,930,tall,14.616171,121.050377,way/500535855
+Quezon City,151,The Forum,office,45,12,height,804,tall,14.636964,121.041336,way/694938155
+Quezon City,152,Triumph Building,,45,12,height,911,tall,14.641497,121.034106,way/261044995
+Quezon City,153,Amio Tuazon,residential,45,12,height,367,tall,14.620237,121.060546,way/408701537
+Quezon City,154,Burgundy Plaza,apartments,45,12,height,633,tall,14.641824,121.074186,way/138252950
+Quezon City,155,Cluster 3,residential,45,12,height,433,tall,14.610049,121.048339,way/231402450
+Quezon City,156,Hotel Dream World North EDSA,hotel,45,12,height,565,tall,14.654512,121.030311,way/307309593
+Quezon City,157,MC Premiere Building,commercial,45,12,height,1282,tall,14.657004,121.003376,way/801001878
+Quezon City,158,MPire Center,office,45,12,height,1468,tall,14.648998,121.028192,way/525356139
+Quezon City,159,Prince Gregory Condominium,residential,45,12,height,802,tall,14.617943,121.057249,way/260956880
+Quezon City,160,Prince John Condominium,residential,45,12,height,498,tall,14.620891,121.061394,way/46649007
+Quezon City,161,SSS Main Building,office,45,12,height,1764,tall,14.639793,121.047405,way/82699896
+Quezon City,162,The Oracle Residences,,45,12,height,570,tall,14.63934,121.074028,way/162338077
+Quezon City,163,Tower 1,apartments,45,12,height,536,tall,14.624982,121.060273,way/263583902
+Quezon City,164,Xavier Hills Condominium Tower 4,apartments,45,12,height,458,tall,14.611746,121.036476,way/533526862
+Quezon City,165,BG Isis Mansion,apartments,44,14,floors,487,tall,14.634684,121.006589,way/266997102
+Quezon City,166,St. Luke's College of Medicine William H. Quasha Memorial,college,44,14,floors,1078,tall,14.623929,121.023044,way/37022066
+Quezon City,167,Victoria Sports Tower A,residential,43,10,height,3301,tall,14.635968,121.042292,way/731140219
+Quezon City,168,Victoria Sports Tower B,residential,43,10,height,3297,tall,14.635667,121.041927,way/731140217
+Quezon City,169,One Grand View Lux Tower,,42,6,height,908,tall,14.624795,121.006371,way/312197257
+Quezon City,170,Harvester Corporate Center,commercial,42,11,height,1073,tall,14.617155,121.054969,way/251777314
+Quezon City,171,Tower 2,apartments,41,11,height,535,tall,14.624682,121.060289,way/558107186
+Quezon City,172,Tower 3,apartments,41,11,height,535,tall,14.624521,121.059916,way/558107188
+Quezon City,173,Tower 4,apartments,41,11,height,535,tall,14.624821,121.05972,way/558107184
+Quezon City,174,Tower 5,apartments,41,11,height,535,tall,14.625117,121.059655,way/558107191
+Quezon City,175,Tower 6,apartments,41,11,height,535,tall,14.62528,121.059999,way/558107192
+Quezon City,176,Antonia's Mansion,apartments,41,9,height,433,tall,14.634028,121.001739,way/317617163
+Quezon City,177,B Hotel,hotel,41,10,height,818,tall,14.635056,121.029622,way/408683546
+Quezon City,178,Cyberpod One,commercial,41,13,floors,1956,tall,14.642729,121.039282,way/41246190
+Quezon City,179,Cyberpod Three,commercial,41,13,floors,4295,tall,14.641219,121.040261,way/251261183
+Quezon City,180,Cyberpod Two,commercial,41,13,floors,1917,tall,14.642027,121.039741,way/123745123
+Quezon City,181,DN One Corporate Center,commercial,40,10,height,1128,tall,14.638193,121.028733,way/261031555
+Quezon City,182,ONE Condominium,commercial,40,10,height,1474,tall,14.622098,121.057896,way/37891232
+Quezon City,183,UCKG HelpCenter,religious,40,8,height,1224,tall,14.621492,121.052273,way/30146149
+Quezon City,184,Union Square Condo,,40,10,height,1516,tall,14.622369,121.057868,way/37554272
+Quezon City,185,Xavier Hills Condominium Tower 1,apartments,40,10,height,506,tall,14.611599,121.036199,way/1061038511
+Quezon City,186,UP Carillon Tower,entertainment,40,,height,106,tall,14.656603,121.066552,way/102676442
+Quezon City,187,Go Hotel,,38,10,height,455,tall,14.620657,121.048767,way/749679190
+Quezon City,188,Hawthorne Heights,,38,9,height,1533,tall,14.632857,121.073902,way/1066990141
+Quezon City,189,STI Academy Center,college,38,10,height,1034,tall,14.616394,121.054115,way/720822062
+Quezon City,190,Red Planet Timog,hotel,38,10,height,323,tall,14.633365,121.040683,way/408683429
+Quezon City,191,Sunnymede IT Center Building,office,38,10,height,1521,tall,14.64182,121.034519,way/182812094
+Quezon City,192,10 Acacia Place,apartments,38,10,height,1213,tall,14.623044,121.063713,way/978348308
+Quezon City,193,Azure Business Center,office,38,10,height,694,tall,14.657128,121.018111,way/75499040
+Quezon City,194,Red Planet,hotel,38,10,height,549,tall,14.624422,121.055697,way/263316826
+Quezon City,195,CRS Building,public,38,12,floors,1775,tall,14.63916,121.044892,way/804055394
+Quezon City,196,Felina Corporate Plaza,,38,12,floors,1660,tall,14.607452,121.079535,way/23394973
+Quezon City,197,Victoria de Tomas Morato,residential,38,12,floors,1761,tall,14.636454,121.036339,way/1060960825
+Quezon City,198,CVEA Building,public,35,9,height,648,tall,14.639266,121.045511,way/560350227
+Quezon City,199,TAM Building,public,35,9,height,648,tall,14.638826,121.045402,way/560350226
+Quezon City,200,Hotel Sogo,hotel,34,9,height,671,tall,14.635562,121.033634,way/524238326
+Quezon City,201,Pacific Century Tower,office,34,9,height,721,tall,14.639907,121.031537,way/987560997
+Quezon City,202,Centro Residences,residential,34,9,height,580,tall,14.617043,121.045249,way/606613720
+Quezon City,203,Araneta Center - Cubao,transportation,33,3,height,4135,tall,14.622857,121.052964,way/184582280
+Quezon City,204,Gilmore,train_station,33,3,height,1787,tall,14.613461,121.034016,way/188169761
+Quezon City,205,Banawe Lifestyle Center,commercial,33,8,height,732,tall,14.631309,121.002671,way/267012772
+Quezon City,206,Great Eastern Hotel,hotel,33,8,height,1934,tall,14.639476,121.028852,way/261031114
+Quezon City,207,Bureau of Telecommunications Building,,32,8,height,1361,tall,14.630101,121.025084,way/99661547
+Quezon City,208,National Book Store Superstore,,32,8,height,1289,tall,14.621598,121.052572,way/30146143
+Quezon City,209,PhilamLife Building,,32,8,height,1294,tall,14.622085,121.052025,way/323123057
+Quezon City,210,Hotel Sogo,hotel,32,,height,530,tall,14.637133,121.00129,way/525302335
+Quezon City,211,1880 Eastwood Avenue,,31,10,floors,3649,tall,14.610141,121.07914,way/27912921
+Quezon City,212,Ablaza Building,office,31,10,floors,972,tall,14.619087,121.0142,way/268025800
+Quezon City,213,Camia,residential,31,10,floors,888,tall,14.665863,121.077456,way/591836820
+Quezon City,214,Coher Center,commercial,31,10,floors,685,tall,14.639039,121.02985,way/261031556
+Quezon City,215,King Center,commercial,31,10,floors,1103,tall,14.644264,120.996381,way/435074977
+Quezon City,216,Loyola Heights Condominium,apartments,31,10,floors,930,tall,14.640483,121.07349,way/138252955
+Quezon City,217,Magnolia,residential,31,10,floors,1081,tall,14.666029,121.078015,way/775163778
+Quezon City,218,QC Civic Center A,public,31,10,floors,773,tall,14.645551,121.049964,way/223101348
+Quezon City,219,QC Civic Center B,public,31,10,floors,705,tall,14.645589,121.050409,way/223101349
+Quezon City,220,Regis Center,retail,31,10,floors,1128,tall,14.640812,121.074237,way/138252959
+Quezon City,221,Sampaguita,residential,31,10,floors,623,tall,14.665907,121.078562,way/775163779
+Quezon City,222,South Insula,,31,10,floors,1355,tall,14.634935,121.036481,way/82700009
+Quezon City,223,Wheels Automall Complex,,31,10,floors,1845,tall,14.620249,121.018557,way/155400239
+Quezon City,224,№ 96 Nordstrum Place,,31,10,floors,761,tall,14.640205,121.048867,way/582794919
+Quezon City,225,Mezza II Residences,residential,31,6,height,2484,tall,14.607275,121.01956,way/1069085699
+Quezon City,226,Opus Mall,commercial,31,5,height,20215,tall,14.592924,121.081008,way/1110151516
+Quezon City,227,Tower 1,residential,30,8,height,2419,tall,14.614906,121.046414,way/363408081
+Quezon City,228,Tower 2,residential,30,8,height,2815,tall,14.614374,121.046177,way/363408082
+Quezon City,229,Aberdeen Court,,30,8,height,1025,tall,14.639752,121.029066,way/261031076
+Quezon City,230,Gateway Mall 1,commercial,30,5,height,10127,tall,14.621703,121.053086,way/30146167
+Quezon City,231,Gateway Mall 2,,30,5,height,12146,tall,14.620193,121.05302,way/46304155
+Quezon City,232,Hotel Sogo,hotel,30,5,height,955,tall,14.651909,121.032042,way/123745129
+Quezon City,233,Robinsons Galleria,retail,30,4,height,33586,tall,14.591164,121.059596,way/30177229
+Quezon City,234,SM Araneta City,,30,5,height,17664,tall,14.619137,121.055664,way/19571916
+Quezon City,235,Universal Tower,commercial,30,10,height,696,tall,14.641016,121.031492,way/695762188
+Quezon City,236,Giga Tower,office,29,7,height,3059,tall,14.592028,121.080385,way/929523581
+Quezon City,237,Zeta Tower,office,29,7,height,6641,tall,14.591406,121.081221,way/1162292395
+Quezon City,238,The Ignacia Place,commercial,29,9,height,443,tall,14.641273,121.036824,way/107508751
+Quezon City,239,Xavierville Royale Condominium,apartments,28,9,floors,734,tall,14.635414,121.069579,way/261361006
+Quezon City,240,Torre Venezia,,28,7,height,1393,tall,14.635776,121.029216,way/60615713
+Quezon City,241,Smart Araneta Coliseum,,28,4,height,9480,tall,14.620716,121.053356,way/4935803
+Quezon City,242,Torre Lorenzo Loyola,parking,26,5,height,1004,tall,14.636591,121.073744,way/160265610
+Quezon City,243,Anonas LRT City Center,retail,26,7,height,2844,tall,14.627437,121.064498,way/568549468
+Quezon City,244,CBT Condominium,residential,26,7,height,536,tall,14.643915,121.027649,way/109688448
+Quezon City,245,National Electrification Administration,public,26,7,height,1711,tall,14.63789,121.044201,way/177930639
+Quezon City,246,Victoria One Building,,26,6,height,643,tall,14.642753,121.036219,way/524491530
+Quezon City,247,Z Square,retail,26,5,height,3377,tall,14.638658,121.000472,way/303902375
+Quezon City,248,Caswynn Building,commercial,25,8,floors,757,tall,14.632702,121.043715,way/260771998
+Quezon City,249,Commonwealth General Hospital,hospital,25,8,floors,1130,tall,14.73159,121.060798,way/589276452
+Quezon City,250,Dr. Carlos Lanting College Annex Building,education,25,8,floors,1064,tall,14.679965,121.021404,way/344088696
+Quezon City,251,EU Tower,,25,8,floors,363,tall,14.620901,121.005681,way/266977427
+Quezon City,252,Medical Arts Building,hospital,25,8,floors,689,tall,14.620182,121.017951,way/155400237
+Quezon City,253,Newport Building,apartments,25,8,floors,948,tall,14.665577,121.075373,way/98718337
+Quezon City,254,Office of the Ombudsman Annex Building,office,25,8,floors,2296,tall,14.649138,121.041284,way/559120890
+Quezon City,255,PPSTA 3,,25,8,floors,441,tall,14.623797,121.007406,way/155404144
+Quezon City,256,R Residences,apartments,25,8,floors,756,tall,14.661209,121.043356,way/524840717
+Quezon City,257,Tower 1,apartments,25,8,floors,1101,tall,14.730517,121.058583,way/589276444
+Quezon City,258,Tower 2,apartments,25,8,floors,1300,tall,14.730524,121.059577,way/794279344
+Quezon City,259,Villa Alicia Condominium 3,,25,8,floors,380,tall,14.615134,121.04916,way/198734685
+Quezon City,260,Ali Mall,retail,25,5,height,22655,tall,14.619698,121.05668,way/19571922
+Quezon City,261,Car Park A,garage,25,7,height,1872,tall,14.659332,121.028802,way/262151881
+Quezon City,262,Vista Residences,apartments,25,5,height,1339,tall,14.638273,121.073946,way/290831035
+Quezon City,263,Amaia Skies Cubao,residential,24,6,height,7371,tall,14.615446,121.053786,way/1061022366
+Quezon City,264,Gonzalez Hall,library,24,,height,3948,tall,14.655102,121.071155,way/20283525
+Quezon City,265,Puregold,retail,24,4,height,3689,tall,14.621469,121.051461,way/76720053
+Quezon City,266,Robinsons Cybergate Magnolia,,24,6,height,4617,tall,14.613801,121.038127,way/1061038504
+Quezon City,267,The Skysuites Tower,commercial,24,7,height,2940,tall,14.644167,121.036479,way/30262887
+San Juan,1,The Residences at Paragon Centre,,196,53,height,967,tall,14.603625,121.0505,way/283066350
+San Juan,2,The Viridian at Greenhills,apartments,190,53,height,1993,tall,14.601763,121.052337,way/541731679
+San Juan,3,Primex Tower,commercial,188,50,height,1403,tall,14.601791,121.058689,way/1060927036
+San Juan,4,Verano Greenhills,,184,51,height,1016,tall,14.605934,121.055749,way/264400870
+San Juan,5,The Connor at Greenhills,apartments,174,55,height,5186,tall,14.603195,121.04925,way/38207861
+San Juan,6,27 Annapolis,apartments,150,45,height,903,tall,14.604965,121.053565,way/264400868
+San Juan,7,Chimes Greenhills,apartments,148,40,height,1016,tall,14.605715,121.055261,way/737035567
+San Juan,8,One Wilson Square Condo,,140,49,height,682,tall,14.600764,121.047287,way/1069509079
+San Juan,9,Swire Elan Hotel Suites Modern,hotel,136,37,height,963,tall,14.603826,121.050955,way/124473107
+San Juan,10,LPL Condominium,apartments,126,34,height,1197,tall,14.604947,121.049338,way/263505786
+San Juan,11,Goldland Plaza,apartments,120,27,height,2164,tall,14.604352,121.049545,way/263505788
+San Juan,12,West Residences,apartments,119,38,floors,946,tall,14.607086,121.03433,way/1551262785
+San Juan,13,Atlanta Centre,,117,35,height,824,tall,14.604778,121.053109,way/264400869
+San Juan,14,One Beverly Place,apartments,107,32,height,951,tall,14.604563,121.052645,way/81233130
+San Juan,15,East Residences,apartments,106,34,floors,787,tall,14.606946,121.03467,way/1551262784
+San Juan,16,The Eisenhower Condominium,residential,96,26,height,1187,tall,14.604083,121.049636,way/263505782
+San Juan,17,Annapolis Wilshire Plaza,apartments,89,24,height,1296,tall,14.605823,121.05551,way/81233134
+San Juan,18,Antel Platinum 1000,apartments,89,26,height,1039,tall,14.605616,121.055026,way/81233133
+San Juan,19,Le Gran,,89,24,height,790,tall,14.607324,121.048437,way/117337845
+San Juan,20,Platinum 2000,apartments,81,22,height,1023,tall,14.606032,121.055965,way/81233135
+San Juan,21,Tiffany Mansion,apartments,78,21,height,945,tall,14.605299,121.0492,way/263505790
+San Juan,22,Little Baguio Terraces Tower 1,residential,75,24,floors,893,tall,14.610364,121.030199,way/183176192
+San Juan,23,Little Baguio Terraces Tower 2,residential,75,24,floors,983,tall,14.610523,121.030363,way/183176923
+San Juan,24,Little Baguio Terraces Tower 3,residential,75,24,floors,858,tall,14.610824,121.029962,way/183176924
+San Juan,25,Little Baguio Terraces Tower 4,residential,75,24,floors,840,tall,14.611021,121.030115,way/183176195
+San Juan,26,Saint Joseph Multi-Purpose Building,residential,69,22,floors,1318,tall,14.603448,121.031661,way/1009805624
+San Juan,27,Goldland Tower,apartments,66,28,height,1165,tall,14.604678,121.049572,way/263505784
+San Juan,28,Strata Suites 300,apartments,66,21,floors,952,tall,14.601354,121.035449,way/131286118
+San Juan,29,Crownpointe Condominium,residential,63,20,floors,1288,tall,14.601712,121.037867,way/116914981
+San Juan,30,The Silhouette,apartments,59,19,floors,314,tall,14.593369,121.037563,way/357032513
+San Juan,31,One Wilson Place,residential,56,18,floors,994,tall,14.596765,121.03755,way/153733801
+San Juan,32,Goldhill Tower,apartments,55,15,height,1193,tall,14.60614,121.056208,way/81233136
+San Juan,33,Jafer Place,apartments,55,15,height,506,tall,14.605094,121.049176,way/263505783
+San Juan,34,Avalon Condominium,apartments,44,22,height,1341,tall,14.60611,121.039887,way/35153349
+San Juan,35,BTTC Center,office,44,12,height,1476,tall,14.603526,121.045017,way/217379034
+San Juan,36,Cortijos Greenhills,apartments,44,12,height,543,tall,14.605611,121.048992,way/263505789
+San Juan,37,Baron 3 Gardens,apartments,41,13,floors,832,tall,14.596182,121.039827,way/501913405
+San Juan,38,Twelve,apartments,38,12,floors,419,tall,14.598532,121.037809,way/279367180
+San Juan,39,Strata Views,apartments,34,11,floors,580,tall,14.60083,121.03588,way/131291377
+San Juan,40,One Wilson Square,residential,32,6,height,1604,tall,14.600833,121.047261,way/454119400
+San Juan,41,Richbelt Terraces,apartments,28,9,floors,704,tall,14.605308,121.054357,way/899734295
+San Juan,42,Beztower & Residences Hotel,apartments,27,10,height,492,tall,14.604154,121.025162,way/311076606
+San Juan,43,Greenhils Washington Residences,apartments,26,7,height,1392,tall,14.605502,121.040904,way/446748904
+San Juan,44,Meridien,,25,8,floors,933,tall,14.604858,121.053348,way/264400864
+Taguig,1,The Sequoia,apartments,202,53,height,1573,tall,14.54609,121.052403,way/846365706
+Taguig,2,Uptown Arts Residence,apartments,196,45,height,2064,tall,14.559714,121.054088,way/613886947
+Taguig,3,West Tower,apartments,191,50,height,1523,tall,14.552112,121.054258,way/72861481
+Taguig,4,The Financial Centre,office,185,24,height,3531,tall,14.547176,121.050748,way/323731649
+Taguig,5,Pacific Plaza North Tower,apartments,179,52,height,1468,tall,14.548174,121.045077,way/27442841
+Taguig,6,Pacific Plaza South Tower,apartments,179,52,height,1442,tall,14.547372,121.044959,way/27442849
+Taguig,7,Uptown Ritz Residences,apartments,170,45,height,1151,tall,14.557673,121.053292,way/538347432
+Taguig,8,East Gallery Place,apartments,169,51,height,1953,tall,14.548547,121.052272,way/538341464
+Taguig,9,One Uptown Residence,apartments,163,45,height,2489,tall,14.556952,121.052983,way/713418275
+Taguig,10,Park Triangle Residences,apartments,163,49,height,1599,tall,14.552923,121.054469,way/1071370324
+Taguig,11,The Red Oak,apartments,153,40,height,1420,tall,14.546337,121.053118,way/182107193
+Taguig,12,West Gallery Place,apartments,151,45,height,1371,tall,14.548878,121.051082,way/1070584575
+Taguig,13,East Tower,apartments,150,41,height,1626,tall,14.551789,121.055209,way/72861479
+Taguig,14,The Meranti,apartments,150,45,height,1277,tall,14.546762,121.052502,way/188703205
+Taguig,15,One McKinley Place,residential,149,43,height,1167,tall,14.549137,121.045418,way/37075972
+Taguig,16,W Sixth Building,,146,28,height,1212,tall,14.547574,121.047693,way/1481757995
+Taguig,17,The Curve,office,137,32,height,1438,tall,14.554417,121.047069,way/66405486
+Taguig,18,"Park Triangle Corporate Plaza, North Tower",office,128,30,height,2216,tall,14.552953,121.053695,way/783121691
+Taguig,19,Six/NEO,office,127,28,height,2825,tall,14.549401,121.046547,way/66405543
+Taguig,20,Hotel 101 Fort,hotel,126,33,height,440,tall,14.545907,121.056229,way/1074359791
+Taguig,21,Essensa Cameron,apartments,125,30,height,1403,tall,14.543726,121.046592,way/138513412
+Taguig,22,Essensa Lawton,apartments,125,30,height,1404,tall,14.543048,121.046862,way/138513411
+Taguig,23,Ecoprime Tower,office,122,32,height,1697,tall,14.553274,121.052567,way/763323140
+Taguig,24,One World Place,,122,31,height,21,tall,14.552921,121.053151,way/469658015
+Taguig,25,Pioneer House BGC,,120,27,height,1790,tall,14.548631,121.047112,way/781744845
+Taguig,26,Ridgewood Towers Premier,apartments,118,31,height,1106,tall,14.541565,121.055013,way/101294739
+Taguig,27,Eco Tower,office,118,31,height,1707,tall,14.552846,121.051803,way/69685415
+Taguig,28,Arthaland Century Pacific Tower,office,115,30,height,2161,tall,14.552653,121.048558,way/182331875
+Taguig,29,Fairways Tower,apartments,115,30,height,1539,tall,14.545644,121.045425,way/27442876
+Taguig,30,Fort Legend Towers,office,115,30,height,1439,tall,14.554074,121.046956,way/32487698
+Taguig,31,The Aston,apartments,115,30,height,1190,tall,14.54685,121.053518,way/112311962
+Taguig,32,Cork Elite,office,114,30,height,1799,tall,14.553395,121.048806,way/131229047
+Taguig,33,Bonifacio One Technology Tower,office,111,29,height,2471,tall,14.553919,121.045568,way/38063488
+Taguig,34,Seibu Tower,apartments,107,28,height,1383,tall,14.547242,121.047572,way/32080481
+Taguig,35,The Venice Luxury Residences - Alessandro Tower,apartments,107,28,height,1041,tall,14.533851,121.049903,way/456282376
+Taguig,36,The Venice Luxury Residences - Bellini Tower,apartments,107,28,height,1041,tall,14.533494,121.0501,way/531431196
+Taguig,37,The Venice Luxury Residences - Caruso Tower,apartments,107,28,height,1033,tall,14.533169,121.050272,way/531431190
+Taguig,38,The Venice Luxury Residences - Domenico Tower,apartments,107,28,height,1041,tall,14.532842,121.050437,way/531431193
+Taguig,39,The Venice Luxury Residences - Emmanuelle Tower,apartments,107,28,height,1057,tall,14.533976,121.050492,way/531431202
+Taguig,40,The Venice Luxury Residences - Giovanni Tower,apartments,107,28,height,1061,tall,14.534413,121.050363,way/531431199
+Taguig,41,Ascendas Tower,office,103,27,height,1092,tall,14.553749,121.045002,way/51354823
+Taguig,42,Ridgewood Tower 2,apartments,103,27,height,624,tall,14.542159,121.055516,way/456281777
+Taguig,43,Marajo Tower,office,99,26,height,1301,tall,14.549627,121.045908,way/30446142
+Taguig,44,Picadilly Star,office,99,25,height,1117,tall,14.549979,121.045996,way/30446143
+Taguig,45,Cyber Sigma,office,96,25,height,3440,tall,14.535332,121.0431,way/547784194
+Taguig,46,One Global Place,office,96,25,height,1138,tall,14.548306,121.047011,way/32487518
+Taguig,47,Park Triangle Corporate Center,office,96,25,height,2437,tall,14.552564,121.055133,way/919829861
+Taguig,48,Twenty-five Seven McKinley,office,92,24,height,1497,tall,14.54746,121.048052,way/360977065
+Taguig,49,Twenty-four Seven McKinley,office,92,24,height,1400,tall,14.547116,121.047938,way/222123034
+Taguig,50,Brittany Hotel,hotel,92,24,height,1229,tall,14.545065,121.052732,way/945677491
+Taguig,51,BGC Corporate Center,office,88,23,height,2294,tall,14.551489,121.053223,way/428836645
+Taguig,52,Bench Tower,office,88,23,height,1678,tall,14.553621,121.045446,way/71124744
+Taguig,53,Penhurst Parkplace,apartments,88,23,height,802,tall,14.553489,121.043901,way/32487669
+Taguig,54,The Venice Luxury Residences - Emmanuelle Tower,apartments,88,28,floors,1010,tall,14.53355,121.050684,way/531431205
+Taguig,55,World Commerce Place,office,88,28,floors,6363,tall,14.557153,121.05598,way/763416701
+Taguig,56,World Plaza,office,85,27,floors,2360,tall,14.553039,121.048687,way/317139890
+Taguig,57,Morgan Suites Executive Residences I,apartments,84,22,height,705,tall,14.533388,121.048847,way/456282366
+Taguig,58,Morgan Suites Executive Residences II,apartments,84,22,height,700,tall,14.533125,121.04898,way/456282369
+Taguig,59,Morgan Suites Executive Residences III,apartments,84,22,height,793,tall,14.532853,121.049123,way/456282370
+Taguig,60,Three/Neo,office,84,22,height,1440,tall,14.553228,121.046678,way/32487545
+Taguig,61,Viceroy Tower 1,,84,22,height,700,tall,14.532609,121.049271,way/456282373
+Taguig,62,Viceroy Tower 2,,84,22,height,708,tall,14.532402,121.049449,way/456282374
+Taguig,63,Viceroy Tower 3,apartments,84,22,height,693,tall,14.532555,121.049773,way/456282375
+Taguig,64,Viceroy Tower 4,apartments,84,22,height,585,tall,14.532634,121.050032,way/456282368
+Taguig,65,Altiva Building,apartments,78,25,floors,885,tall,14.528472,121.057938,way/93169612
+Taguig,66,Belmira Building,apartments,78,25,floors,874,tall,14.529139,121.058168,way/93169611
+Taguig,67,Celesta Building,apartments,78,25,floors,955,tall,14.528647,121.058462,way/93169610
+Taguig,68,Garnet,,78,25,floors,1406,tall,14.528418,121.062623,way/46769562
+Taguig,69,Ivory,apartments,78,25,floors,1379,tall,14.528651,121.063118,way/46769565
+Taguig,70,Milestone at Fifth Avenue,office,76,20,height,2204,tall,14.548511,121.046213,way/940894325
+Taguig,71,The Grand Hamptons Tower II,,76,20,height,794,tall,14.554378,121.044176,way/32487622
+Taguig,72,The Florence Tower,apartments,76,20,height,1471,tall,14.533339,121.049587,way/835786208
+Taguig,73,The Florence Tower 1,apartments,76,20,height,728,tall,14.533684,121.049304,way/1074359792
+Taguig,74,The Florence Tower 3,apartments,76,20,height,671,tall,14.532948,121.049642,way/1074359793
+Taguig,75,One Park Drive,apartments,75,24,floors,2248,tall,14.55589,121.053507,way/538697026
+Taguig,76,Bonifacio Stop Over Corporate Center,office,73,19,height,2646,tall,14.554793,121.045333,way/538344758
+Taguig,77,Four/Neo,office,73,19,height,2694,tall,14.55321,121.047079,way/32487557
+Taguig,78,Bauhinia Tower,apartments,69,18,height,741,tall,14.55206,121.044428,way/80323778
+Taguig,79,HHIC Building,office,69,18,height,1028,tall,14.558529,121.05695,way/101376478
+Taguig,80,Ridgewood Tower 1,apartments,69,18,height,551,tall,14.541964,121.055189,way/102236448
+Taguig,81,Ridgewood Tower 2,apartments,69,18,height,591,tall,14.541828,121.055656,way/102236449
+Taguig,82,Stamford Executive Residences,apartments,69,18,height,733,tall,14.53411,121.048479,way/456282372
+Taguig,83,Stamford Executive Residences II,apartments,69,18,height,733,tall,14.53388,121.048591,way/456282371
+Taguig,84,Stamford Executive Residences III,apartments,69,18,height,733,tall,14.533635,121.048723,way/456282367
+Taguig,85,Sun Life Centre,office,69,18,height,1839,tall,14.547981,121.046221,way/51355717
+Taguig,86,10 West Campus,office,65,17,height,2375,tall,14.535118,121.043649,way/741976408
+Taguig,87,Jasmine,apartments,65,17,height,1999,tall,14.551565,121.054193,way/846377964
+Taguig,88,Mahogany,apartments,65,17,height,2044,tall,14.551175,121.054968,way/27671996
+Taguig,89,Panorama Tower,office,65,17,height,1361,tall,14.555952,121.050075,way/317143972
+Taguig,90,Tuscany Private Estate,apartments,65,17,height,1082,tall,14.537958,121.051776,way/106473295
+Taguig,91,Del Rosario Law Centre,office,63,18,height,781,tall,14.543615,121.047269,way/334446096
+Taguig,92,2 Citi Plaza,commercial,63,20,floors,3322,tall,14.554199,121.053478,way/428836646
+Taguig,93,Jade,apartments,63,20,floors,1479,tall,14.52855,121.063589,way/46769566
+Taguig,94,The Encino,apartments,62,17,height,1615,tall,14.54776,121.053009,way/1070584561
+Taguig,95,The Flats,apartments,58,16,height,788,tall,14.556424,121.049738,way/776520737
+Taguig,96,Commerce & Industry Plaza,commercial,57,15,height,1898,tall,14.534563,121.052343,way/96380843
+Taguig,97,Intellectual Property Center,office,57,15,height,2000,tall,14.535006,121.051044,way/131676928
+Taguig,98,One/Neo,office,57,15,height,1519,tall,14.549749,121.045524,way/27665161
+Taguig,99,Three World Square,office,57,15,height,1382,tall,14.534985,121.05051,way/95341567
+Taguig,100,Tower 1,residential,57,15,height,1261,tall,14.503006,121.047129,way/805525022
+Taguig,101,Tower 1,residential,57,15,height,1214,tall,14.503846,121.048208,way/805524989
+Taguig,102,Tower 2,residential,57,15,height,977,tall,14.502633,121.046814,way/986273273
+Taguig,103,Tower 2,residential,57,15,height,1090,tall,14.503265,121.048056,way/805524990
+Taguig,104,Tower 3,residential,57,15,height,1405,tall,14.502733,121.046246,way/986273274
+Taguig,105,Tower 3,residential,57,15,height,1172,tall,14.503153,121.047462,way/805525021
+Taguig,106,Two World Square,office,57,15,height,1382,tall,14.53498,121.050118,way/131601737
+Taguig,107,Vista Hub,office,57,15,height,2186,tall,14.543117,121.047468,way/473425446
+Taguig,108,East Tower,,54,15,height,1628,tall,14.50633,121.048111,way/1062486795
+Taguig,109,North Tower,,54,15,height,1275,tall,14.506368,121.047579,way/1062486790
+Taguig,110,Savya Financial Center South Tower,office,54,14,height,2241,tall,14.509663,121.04855,way/914532301
+Taguig,111,South Tower,,54,15,height,1297,tall,14.505906,121.04782,way/1062486791
+Taguig,112,Bamboo,apartments,54,14,height,2189,tall,14.550558,121.054672,way/27672006
+Taguig,113,Manta Corporate Plaza,office,54,14,height,2078,tall,14.506355,121.044335,way/914532304
+Taguig,114,Savya Financial Center North Tower,office,54,14,height,2241,tall,14.510013,121.048327,way/914532300
+Taguig,115,Bamberton Place,,50,13,height,2967,tall,14.50901,121.04897,way/914532302
+Taguig,116,Tryne Enterprise Plaza 1,office,50,13,height,3032,tall,14.503798,121.041825,way/914532303
+Taguig,117,M3 Corporate Center,office,47,15,floors,1004,tall,14.559337,121.057377,way/1432734632
+Taguig,118,MDC Corporate Center,office,47,15,floors,1010,tall,14.503028,121.042704,way/798621971
+Taguig,119,56 Central,,46,12,height,4585,tall,14.507312,121.048211,way/914529190
+Taguig,120,East Tower,apartments,46,12,height,1504,tall,14.50484,121.048901,way/1021551152
+Taguig,121,Fern Building,residential,46,12,height,1986,tall,14.506095,121.049309,way/1021551156
+Taguig,122,JY Campos Center,office,46,12,height,1890,tall,14.551358,121.051303,way/242294490
+Taguig,123,Jade Building,,46,12,height,3068,tall,14.506568,121.049152,way/1062486787
+Taguig,124,Narra,apartments,46,12,height,2480,tall,14.550973,121.054319,way/846377965
+Taguig,125,North Tower,apartments,46,12,height,1517,tall,14.505361,121.048627,way/1021551153
+Taguig,126,Olive Building,apartments,46,12,height,3139,tall,14.506978,121.048867,way/1062486794
+Taguig,127,Pine Building,residential,46,12,height,2211,tall,14.505673,121.049502,way/1021551155
+Taguig,128,South Tower,apartments,46,12,height,2211,tall,14.504575,121.048499,way/1021551151
+Taguig,129,The Belize,apartments,46,12,height,1307,tall,14.548429,121.053728,way/27672267
+Taguig,130,V & A Law Center,office,46,12,height,857,tall,14.558971,121.056459,way/118204420
+Taguig,131,West Tower,apartments,46,12,height,2235,tall,14.505123,121.048063,way/1021551150
+Taguig,132,Willow Building,residential,46,12,height,2175,tall,14.505246,121.049705,way/1021551154
+Taguig,133,Health and Physical Science Building,university,45,12,height,2216,tall,14.562361,121.05592,way/121907589
+Taguig,134,The Dolce,apartments,44,12,height,1268,tall,14.548339,121.053213,way/1070584560
+Taguig,135,One World Square,office,42,11,height,5706,tall,14.535186,121.048187,way/37870694
+Taguig,136,Orè Central,office,41,9,height,2733,tall,14.552498,121.051476,way/363498126
+Taguig,137,The Callery,apartments,40,11,height,1723,tall,14.54778,121.053963,way/1070584563
+Taguig,138,18/20 Upper McKinley Road,office,38,10,height,2436,tall,14.534994,121.049555,relation/2404914
+Taguig,139,8/10 Upper McKinley Road,office,38,10,height,2435,tall,14.534994,121.048949,relation/2404915
+Taguig,140,Alveo High Street South Block,office,38,10,height,2033,tall,14.549951,121.050416,way/69740688
+Taguig,141,Kingsley Tower,apartments,38,10,height,1232,tall,14.537355,121.04251,way/794195946
+Taguig,142,Science Hub Tower 1,office,38,10,height,2717,tall,14.532098,121.051922,way/262466390
+Taguig,143,Science Hub Tower 2,office,38,10,height,2484,tall,14.531554,121.051934,way/262466400
+Taguig,144,Science Hub Tower 3,office,38,10,height,2242,tall,14.531069,121.05215,way/262466406
+Taguig,145,Science Hub Tower 4,office,38,10,height,2256,tall,14.530706,121.052504,way/510286211
+Taguig,146,St. Moritz Cluster 1,apartments,38,10,height,1970,tall,14.538572,121.045923,way/552037178
+Taguig,147,St. Moritz Cluster 2,house,38,10,height,1407,tall,14.53791,121.045304,way/552037177
+Taguig,148,Wells Fargo Enterprise Global Services,office,38,10,height,6073,tall,14.531773,121.053461,way/835788724
+Taguig,149,Yorkshire Tower,apartments,38,10,height,1309,tall,14.537695,121.043755,way/794195945
+Taguig,150,Capital House,office,38,12,floors,1977,tall,14.554444,121.05298,way/538697024
+Taguig,151,Grand Hyatt Manila,hotel,37,6,height,10275,tall,14.557088,121.052037,way/580263354
+Taguig,152,Eight Forbes Town Road,apartments,36,6,height,3543,tall,14.550963,121.043955,way/80323776
+Taguig,153,A.T. Yuchengco Centre,office,34,6,height,2809,tall,14.548413,121.047509,way/145147832
+Taguig,154,Abbot,office,33,9,height,2684,tall,14.533021,121.051691,way/425368065
+Taguig,155,One World Place,commercial,32,7,height,1808,tall,14.553118,121.05322,way/203893556
+Taguig,156,Parkwest Tower,apartments,31,7,height,3959,tall,14.557684,121.051281,way/533345978
+Taguig,157,Seven/Neo,office,31,5,height,5601,tall,14.549944,121.04679,way/359969680
+Taguig,158,"Häfele Philippines, Inc.",,31,10,floors,3979,tall,14.531546,121.066526,way/96955802
+Taguig,159,World Plaza,office,31,6,height,4765,tall,14.553195,121.047758,way/32487609
+Taguig,160,Tower 1,,31,8,height,2339,tall,14.504482,121.046954,way/1062486783
+Taguig,161,HSBC Centre,office,30,8,height,2724,tall,14.553666,121.048021,way/32487732
+Taguig,162,W Global Center,commercial,30,8,height,1837,tall,14.551173,121.051876,way/145147831
+Taguig,163,Administration Building,university,30,8,height,2556,tall,14.562803,121.055975,way/28554912
+Taguig,164,Fort Victoria,apartments,30,6,height,4829,tall,14.547106,121.045687,way/35826504
+Taguig,165,Avida Cityflex Towers,apartments,30,7,height,4971,tall,14.556332,121.050625,way/783113262
+Taguig,166,The Suites at One Bonifacio High Street,apartments,29,4,height,5799,tall,14.551561,121.046385,way/203910666
+Taguig,167,Globe Telecom Headquarters,office,29,6,height,2370,tall,14.553453,121.04991,way/35826310
+Taguig,168,Grand Hyatt Manila Residences South,hotel,29,6,height,2558,tall,14.555885,121.051662,way/746423902
+Taguig,169,The Montane,apartments,28,6,height,3194,tall,14.556149,121.052799,way/302944456
+Taguig,170,MySpace Hotel @ East Rembo,,28,9,floors,352,tall,14.550968,121.063249,way/1207176501
+Taguig,171,Icon Plaza,apartments,28,,height,2580,tall,14.548226,121.047844,way/38063498
+Taguig,172,Menarco Tower,office,28,7,height,1669,tall,14.553223,121.052897,way/452965288
+Taguig,173,NAC Tower,office,27,6,height,1737,tall,14.552964,121.051432,way/203893622
+Taguig,174,The Beaufort,apartments,27,6,height,3087,tall,14.546379,121.045375,way/32836364
+Taguig,175,Fort Palm Springs,apartments,26,,height,1128,tall,14.55403,121.04409,way/32487630
+Taguig,176,Central Square,,26,5,height,6153,tall,14.552019,121.048501,way/205968610
+Taguig,177,JPMorgan Chase & Co.,office,26,5,height,4174,tall,14.559339,121.054835,way/723036371
+Taguig,178,Shangri-La at the Fort,hotel,26,5,height,5014,tall,14.552512,121.04669,way/469845356
+Taguig,179,Mariano K. Tan Center,,26,7,height,1551,tall,14.551493,121.050893,way/781744843
+Taguig,180,Udenna Building,office,26,6,height,1384,tall,14.548198,121.045903,way/1069827303
+Taguig,181,Uptown Parksuites,apartments,26,4,height,6858,tall,14.558354,121.053552,way/538697027
+Taguig,182,Net Plaza,office,25,6,height,4649,tall,14.555319,121.043305,way/32488000
+Taguig,183,MyTown Los Angeles,apartments,25,8,floors,1574,tall,14.559312,121.058117,way/1411715800
+Taguig,184,Inoza Tower,office,25,6,height,1696,tall,14.559834,121.055963,way/485453812
+Taguig,185,Palm,apartments,24,8,height,8445,tall,14.550335,121.053682,way/27671928
+Taguig,186,The Almond: Section B,apartments,24,5,height,7607,tall,14.549109,121.053911,way/27672132
+Taguig,187,The Verve Residences One,apartments,24,5,height,3063,tall,14.548633,121.049224,way/1070584580
+Taguig,188,The Verve Residences Two,apartments,24,5,height,2494,tall,14.549047,121.049375,way/1070584578
+Taguig,189,Forbeswood Parklane,apartments,24,5,height,2575,tall,14.55048,121.044752,way/182107192
+Taguig,190,CocoLight Center,office,24,6,height,904,tall,14.559643,121.056177,way/485453813
+Taguig,191,Avecshares Center,office,24,6,height,915,tall,14.558512,121.057303,way/101376481
+Taguig,192,Asian Century Center,office,24,6,height,3253,tall,14.550555,121.045952,way/359973939
+Taguig,193,The Luxe Residences,apartments,24,6,height,1388,tall,14.550856,121.046284,way/32487789
+Taguig,194,Two/Neo,office,24,6,height,1482,tall,14.550988,121.045886,way/32487901
+Taguig,195,W City Center,commercial,24,3,height,4521,tall,14.552772,121.049785,way/531995980
+Valenzuela,1,College of Medicine,college,34,11,floors,579,tall,14.677823,120.980502,way/50982871
+Valenzuela,2,RISE Tower 1,college,25,8,floors,1708,tall,14.681594,120.979455,way/50982922
+Valenzuela,3,Mayer Steel Pipe Corporation,industrial,,,,39334,largest,14.714655,120.976823,way/292038610
+Valenzuela,4,Coca Cola Beverages Philippines Inc,industrial,,,,27408,largest,14.751155,120.990617,way/164473143
+Valenzuela,5,Continental Steel,,,,,19441,largest,14.715906,120.97734,way/237878499
+Valenzuela,6,Mayer Steel Pipe Corporation,industrial,,,,15663,largest,14.710521,120.985838,way/552938983
+Valenzuela,7,CDO,,,,,12349,largest,14.702053,120.994875,way/82869502
+Valenzuela,8,Partas Bus,,,,,11265,largest,14.701202,120.995123,way/171616177
+Valenzuela,9,Happy Go Shopping Mall Bignay,retail,6,2,floors,10996,largest,14.746951,120.99641,way/789181320
+Valenzuela,10,Solvic,,,,,9372,largest,14.69462,120.972202,way/171606957
+Valenzuela,11,South Supermarket,supermarket,,,,8855,largest,14.692833,120.971208,way/171611935
+Valenzuela,12,Marulas Barangay Hall,civic,,,,8707,largest,14.674269,120.988498,way/54719504
+Valenzuela,13,PowerPack Packaging,,,,,8510,largest,14.688886,120.9736,way/50979679
+Valenzuela,14,Luzon Mahogany Corporation,industrial,,,,6382,largest,14.703498,120.994204,way/27427304
+Valenzuela,15,Puregold,retail,,,,6324,largest,14.708586,120.993896,way/41441189
+Valenzuela,16,Balintawak Enterprises,,,,,6324,largest,14.701903,120.997801,way/117327216
+Valenzuela,17,Timber Yard,,,,,5976,largest,14.694708,120.973515,way/171606959
+Valenzuela,18,Wilcon Depot,,,,,5455,largest,14.707548,120.959335,way/518578552
+Valenzuela,19,J. I. B. Enterprises Incorporated,industrial,,,,5380,largest,14.680529,120.980817,way/50982907
+Valenzuela,20,Valenzuela,train_station,6,2,floors,4801,largest,14.715231,120.961327,way/801909052
+Valenzuela,21,L. S. Automotive Sales Enterprises,,,,,4591,largest,14.704382,121.008637,way/124951705
+Valenzuela,22,Texaco Vinyl Product Corporation,industrial,,,,4383,largest,14.686183,120.969025,way/50979686
+Valenzuela,23,Padoson Corporation,industrial,,,,4199,largest,14.713317,120.986442,way/237880115
+Valenzuela,24,Sky 360 Plaza,commercial,,,,3859,largest,14.717434,120.977411,way/934310734
+Valenzuela,25,Polyfoam Chemical Corporation,,,,,3729,largest,14.723955,120.989082,way/277763409
+Valenzuela,26,Wellness Entertainment Sports Arena,,,,,3719,largest,14.741714,120.988822,way/792758624
+Valenzuela,27,VGC Bus Terminal,transportation,5,1,height,3718,largest,14.711771,120.993444,way/696118391
+Valenzuela,28,One Mall Valenzuela,retail,,,,3599,largest,14.687296,121.000175,way/1301037625
+Valenzuela,29,Kadiwa Center,,,,,3537,largest,14.713299,120.959122,way/292426784
+Valenzuela,30,golden asia,,,,,3414,largest,14.753865,120.990919,way/171620874

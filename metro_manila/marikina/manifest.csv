@@ -1,0 +1,3 @@
+rank,name,height_m,floors,osm,status,file,mapillary_url,captured,photographer,distance_m,off_centre_deg,license
+1,Valderama Tower,71,19,way/261332460,ok,001_valderama-tower.jpg,https://www.mapillary.com/app/?pKey=1163767858210508,2024-05-09,kaartcam,75,4,CC BY-SA 4.0
+2,Toledo Tower,52,14,way/261332449,ok,002_toledo-tower.jpg,https://www.mapillary.com/app/?pKey=26812460638398401,2024-05-15,kaartcam,77,3,CC BY-SA 4.0
