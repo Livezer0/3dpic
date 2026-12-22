@@ -1,3 +1,99 @@
 rank,name,height_m,floors,osm,status,file,mapillary_url,captured,photographer,distance_m,off_centre_deg,license
 1,Chateau de Baie,77,21,way/35798765,ok,001_chateau-de-baie.jpg,https://www.mapillary.com/app/?pKey=1549550559602754,2026-01-09,Yivan000,59,8,CC BY-SA 4.0
 2,Bayview International Tower 1,74,20,way/896427384,ok,002_bayview-international-tower-1.jpg,https://www.mapillary.com/app/?pKey=1158312876097304,2026-01-09,Yivan000,85,1,CC BY-SA 4.0
+3,Bayview International Tower 2 & 3,74,20,way/245317904,ok,003_bayview-international-tower-2-3.jpg,https://www.mapillary.com/app/?pKey=874395405326752,2026-01-09,Yivan000,61,4,CC BY-SA 4.0
+4,Eduarosa Tower,74,20,way/102944062,ok,004_eduarosa-tower.jpg,https://www.mapillary.com/app/?pKey=183373143658169,2019-06-05,GOwin,130,3,CC BY-SA 4.0
+5,Diamond Tower,66,18,way/1063059588,ok,005_diamond-tower.jpg,https://www.mapillary.com/app/?pKey=1655182055284709,2024-04-17,kaart_4,39,1,CC BY-SA 4.0
+6,Grand Marina Luxury Residences,66,18,way/745291696,ok,006_grand-marina-luxury-residences.jpg,https://www.mapillary.com/app/?pKey=1526008701197192,2022-11-20,dp24ph,55,10,CC BY-SA 4.0
+7,Bahamas,63,20,way/953476656,ok,007_bahamas.jpg,https://www.mapillary.com/app/?pKey=1024145381786363,2022-03-13,kaart_4,88,1,CC BY-SA 4.0
+8,Boracay,63,20,way/446286130,ok,008_boracay.jpg,https://www.mapillary.com/app/?pKey=5113276028729749,2022-03-13,kaart_4,66,1,CC BY-SA 4.0
+9,Kingsford Hotel,63,20,way/775865048,ok,009_kingsford-hotel.jpg,https://www.mapillary.com/app/?pKey=521095716064466,2022-03-07,kaart_4,73,2,CC BY-SA 4.0
+10,Maldives,63,20,way/446286128,ok,010_maldives.jpg,https://www.mapillary.com/app/?pKey=301597212136548,2022-03-16,kaart_4,34,2,CC BY-SA 4.0
+11,Maui,63,20,way/446286131,ok,011_maui.jpg,https://www.mapillary.com/app/?pKey=6949002978489084,2023-11-06,Yivan000,99,2,CC BY-SA 4.0
+12,Miami,63,20,way/265393836,ok,012_miami.jpg,https://www.mapillary.com/app/?pKey=317030070563144,2022-03-17,kaart_4,97,0,CC BY-SA 4.0
+13,Positano,63,20,way/265393838,ok,013_positano.jpg,https://www.mapillary.com/app/?pKey=542995400503242,2022-03-17,kaart_4,160,0,CC BY-SA 4.0
+14,Rio,63,20,way/265393839,ok,014_rio.jpg,https://www.mapillary.com/app/?pKey=2994776060797360,2018-08-08,noie,167,5,CC BY-SA 4.0
+15,Santorini,63,20,way/265393835,ok,015_santorini.jpg,https://www.mapillary.com/app/?pKey=485136692911397,2018-08-08,noie,166,26,CC BY-SA 4.0
+16,St. Tropez,63,20,way/265393837,ok,016_st-tropez.jpg,https://www.mapillary.com/app/?pKey=1882928901900548,2022-03-16,kaart_4,106,0,CC BY-SA 4.0
+17,Crowne Bay Tower,62,17,way/85692795,ok,017_crowne-bay-tower.jpg,https://www.mapillary.com/app/?pKey=755344189886422,2024-05-04,kaartcam,85,0,CC BY-SA 4.0
+18,Tower D,62,17,way/1063059599,ok,018_tower-d.jpg,https://www.mapillary.com/app/?pKey=412798858407811,2024-04-17,kaart_4,69,2,CC BY-SA 4.0
+19,Tower E,62,17,way/1063059602,ok,019_tower-e.jpg,https://www.mapillary.com/app/?pKey=921613029736074,2024-04-17,kaart_4,100,3,CC BY-SA 4.0
+20,Tower F,62,17,way/396615361,ok,020_tower-f.jpg,https://www.mapillary.com/app/?pKey=447212751279720,2024-04-17,kaart_4,152,10,CC BY-SA 4.0
+21,Pacific Coast Plaza,60,20,way/181985245,ok,021_pacific-coast-plaza.jpg,https://www.mapillary.com/app/?pKey=1930308500487313,2022-04-23,kaart_1,78,0,CC BY-SA 4.0
+22,Almond Tower,55,15,way/1063033273,ok,022_almond-tower.jpg,https://www.mapillary.com/app/?pKey=884662350704203,2026-01-09,Yivan000,124,1,CC BY-SA 4.0
+23,Building 1,55,15,way/572091709,ok,023_building-1.jpg,https://www.mapillary.com/app/?pKey=1851031895547963,2026-01-18,Kaart---LEFT,52,0,CC BY-SA 4.0
+24,Building 2,55,15,way/572091707,ok,024_building-2.jpg,https://www.mapillary.com/app/?pKey=1171039970746102,2024-04-17,kaart_4,97,7,CC BY-SA 4.0
+25,Building 3,55,15,way/859965324,ok,025_building-3.jpg,https://www.mapillary.com/app/?pKey=762840836344510,2026-01-18,Kaart---LEFT,128,1,CC BY-SA 4.0
+26,Building 4,55,15,way/572091704,ok,026_building-4.jpg,https://www.mapillary.com/app/?pKey=430211759727745,2024-04-06,kaart_4,90,0,CC BY-SA 4.0
+27,Building 5,55,15,way/572091702,ok,027_building-5.jpg,https://www.mapillary.com/app/?pKey=2121276458241789,2024-04-06,kaart_4,69,11,CC BY-SA 4.0
+28,Building 6,55,15,way/1063059593,ok,028_building-6.jpg,https://www.mapillary.com/app/?pKey=424272789061102,2022-04-26,kaart_2,79,3,CC BY-SA 4.0
+29,Building 7,55,15,way/859965326,ok,029_building-7.jpg,https://www.mapillary.com/app/?pKey=1559278038453961,2026-01-18,Kaart---LEFT,49,1,CC BY-SA 4.0
+30,Helicia Tower,55,15,way/1063033279,ok,030_helicia-tower.jpg,https://www.mapillary.com/app/?pKey=318611940403561,2022-03-16,kaart_4,173,0,CC BY-SA 4.0
+31,Oak Tower,55,16,way/1063033272,no photo found,,,,,,,
+32,SSK Building,55,15,way/941716528,ok,032_ssk-building.jpg,https://www.mapillary.com/app/?pKey=101118785888106,2022-03-07,kaart_4,126,0,CC BY-SA 4.0
+33,Tower 1,55,15,way/288398059,no photo found,,,,,,,
+34,Tower 2,55,15,way/890764510,no photo found,,,,,,,
+35,Tower 3,55,15,way/890776449,no photo found,,,,,,,
+36,Tower 4,55,15,way/890764511,no photo found,,,,,,,
+37,Tower 5,55,15,way/890776451,no photo found,,,,,,,
+38,Tower 6,55,15,way/890776450,no photo found,,,,,,,
+39,Tower A,55,15,way/1063059589,ok,039_tower-a.jpg,https://www.mapillary.com/app/?pKey=418744204386518,2024-04-06,kaart_4,141,22,CC BY-SA 4.0
+40,Tower A,55,15,way/775437523,ok,040_tower-a.jpg,https://www.mapillary.com/app/?pKey=7693298554069325,2024-04-17,kaart_4,18,3,CC BY-SA 4.0
+41,Tower B,55,15,way/1063059595,ok,041_tower-b.jpg,https://www.mapillary.com/app/?pKey=1104351977313496,2024-04-06,kaart_4,55,0,CC BY-SA 4.0
+42,Tower B,55,15,way/775437524,ok,042_tower-b.jpg,https://www.mapillary.com/app/?pKey=1138902144091307,2024-04-17,kaart_4,65,4,CC BY-SA 4.0
+43,Tower C,55,15,way/1063059586,ok,043_tower-c.jpg,https://www.mapillary.com/app/?pKey=1121268545850215,2024-04-06,kaart_4,50,1,CC BY-SA 4.0
+44,Tower C,55,15,way/775437525,ok,044_tower-c.jpg,https://www.mapillary.com/app/?pKey=814813470187203,2024-04-17,kaart_4,137,1,CC BY-SA 4.0
+45,Central Link,54,17,way/924173335,ok,045_central-link.jpg,https://www.mapillary.com/app/?pKey=474618421081919,2022-03-16,kaart_4,98,1,CC BY-SA 4.0
+46,The Excelsior,52,14,way/85692793,ok,046_the-excelsior.jpg,https://www.mapillary.com/app/?pKey=1378904572728209,2024-04-06,kaart_4,75,1,CC BY-SA 4.0
+47,I-Land Residences Sucat - Lime Tower,50,16,way/1571298137,ok,047_i-land-residences-sucat-lime-tower.jpg,https://www.mapillary.com/app/?pKey=314311736764273,2019-07-14,GOwin,167,19,CC BY-SA 4.0
+48,I-Land Residences Sucat - Olive Tower,50,16,way/1571298138,ok,048_i-land-residences-sucat-olive-tower.jpg,https://www.mapillary.com/app/?pKey=149112320936115,2022-03-17,kaart_4,135,1,CC BY-SA 4.0
+49,I-Land Residences Sucat - Sage Tower,50,16,way/1571298140,ok,049_i-land-residences-sucat-sage-tower.jpg,https://www.mapillary.com/app/?pKey=697982041350802,2022-03-17,kaart_4,141,0,CC BY-SA 4.0
+50,Tower 1,48,13,way/106232364,ok,050_tower-1.jpg,https://www.mapillary.com/app/?pKey=3152655765051429,2022-04-26,kaart_2,106,1,CC BY-SA 4.0
+51,Tower 2,48,13,way/106232366,ok,051_tower-2.jpg,https://www.mapillary.com/app/?pKey=1406574497915160,2026-01-09,Yivan000,100,1,CC BY-SA 4.0
+52,Tower 3,48,13,way/242552623,ok,052_tower-3.jpg,https://www.mapillary.com/app/?pKey=302496445412269,2022-04-26,kaart_2,84,0,CC BY-SA 4.0
+53,Tower 4,48,13,way/242552626,ok,053_tower-4.jpg,https://www.mapillary.com/app/?pKey=1903034217086815,2026-01-09,Yivan000,50,3,CC BY-SA 4.0
+54,Tower 5,48,13,way/242552622,ok,054_tower-5.jpg,https://www.mapillary.com/app/?pKey=856066847224276,2026-01-09,Yivan000,101,1,CC BY-SA 4.0
+55,Tower 6,48,13,way/242552624,ok,055_tower-6.jpg,https://www.mapillary.com/app/?pKey=1561160151640867,2026-01-09,Yivan000,112,5,CC BY-SA 4.0
+56,Tower 7,48,13,way/505974131,ok,056_tower-7.jpg,https://www.mapillary.com/app/?pKey=2546729888802662,2022-04-26,kaart_2,70,2,CC BY-SA 4.0
+57,Tower 8,48,13,way/505974132,ok,057_tower-8.jpg,https://www.mapillary.com/app/?pKey=280946160885185,2022-03-07,kaart_4,46,3,CC BY-SA 4.0
+58,Tower 9,48,13,way/1061945446,ok,058_tower-9.jpg,https://www.mapillary.com/app/?pKey=1319190526643243,2026-01-09,Yivan000,60,4,CC BY-SA 4.0
+59,VM Tower Condominium,48,13,way/85692796,ok,059_vm-tower-condominium.jpg,https://www.mapillary.com/app/?pKey=406209728987275,2024-04-06,kaart_4,117,0,CC BY-SA 4.0
+60,Harton Corporate Center,47,15,way/1382197311,ok,060_harton-corporate-center.jpg,https://www.mapillary.com/app/?pKey=3200301160253867,2022-03-07,kaart_4,101,1,CC BY-SA 4.0
+61,Pixel Residences,47,15,way/710769425,ok,061_pixel-residences.jpg,https://www.mapillary.com/app/?pKey=523238382542262,2022-03-07,kaart_4,146,1,CC BY-SA 4.0
+62,Building 1,44,12,way/653905787,no photo found,,,,,,,
+63,Building 10,44,12,way/158182281,no photo found,,,,,,,
+64,Building 2,44,12,way/653905789,no photo found,,,,,,,
+65,Building 3,44,12,way/653905800,no photo found,,,,,,,
+66,Building 7,44,12,way/653905798,no photo found,,,,,,,
+67,Building 8,44,12,way/653905790,no photo found,,,,,,,
+68,Building 9,44,12,way/158182280,no photo found,,,,,,,
+69,Lavender Tower,44,12,way/1063033277,ok,069_lavender-tower.jpg,https://www.mapillary.com/app/?pKey=1013822729233033,2022-03-16,kaart_4,51,3,CC BY-SA 4.0
+70,Marantina Tower,44,12,way/1063033274,ok,070_marantina-tower.jpg,https://www.mapillary.com/app/?pKey=1120443948744005,2022-03-16,kaart_4,127,1,CC BY-SA 4.0
+71,Tower 1,44,12,way/160892894,ok,071_tower-1.jpg,https://www.mapillary.com/app/?pKey=767709198746225,2024-04-17,kaart_4,89,4,CC BY-SA 4.0
+72,Tower 2,44,12,way/160892889,ok,072_tower-2.jpg,https://www.mapillary.com/app/?pKey=1381000702610119,2024-04-17,kaart_4,88,2,CC BY-SA 4.0
+73,Tower 3,44,12,way/693473596,ok,073_tower-3.jpg,https://www.mapillary.com/app/?pKey=3381951978615174,2024-04-17,kaart_4,47,13,CC BY-SA 4.0
+74,Tower A,44,12,way/1063059598,ok,074_tower-a.jpg,https://www.mapillary.com/app/?pKey=1045032836370564,2022-03-16,kaart_4,84,3,CC BY-SA 4.0
+75,Tower B,44,12,way/1063059601,ok,075_tower-b.jpg,https://www.mapillary.com/app/?pKey=7576838315737016,2024-04-17,kaart_4,131,1,CC BY-SA 4.0
+76,Tower C,44,12,way/1063059592,ok,076_tower-c.jpg,https://www.mapillary.com/app/?pKey=3617037298545915,2024-04-17,kaart_4,53,1,CC BY-SA 4.0
+77,Uzume,44,12,way/696675896,ok,077_uzume.jpg,https://www.mapillary.com/app/?pKey=894814295594827,2023-10-13,dp24ph,84,2,CC BY-SA 4.0
+78,Building 5,41,11,way/892742476,no photo found,,,,,,,
+79,Aseana Three,38,12,way/499451178,ok,079_aseana-three.jpg,https://www.mapillary.com/app/?pKey=1453966785073585,2022-03-07,kaart_4,63,3,CC BY-SA 4.0
+80,Ri Rance Corporate Center Two,38,12,way/929009283,ok,080_ri-rance-corporate-center-two.jpg,https://www.mapillary.com/app/?pKey=883085758013159,2026-01-09,Yivan000,118,1,CC BY-SA 4.0
+81,Ri-Rance Corporate Center 1,38,12,way/572103623,ok,081_ri-rance-corporate-center-1.jpg,https://www.mapillary.com/app/?pKey=1231572338894875,2026-01-09,Yivan000,131,2,CC BY-SA 4.0
+82,Solaire Parking Building,38,12,way/340379043,ok,082_solaire-parking-building.jpg,https://www.mapillary.com/app/?pKey=1189843941840985,2022-03-07,kaart_4,114,1,CC BY-SA 4.0
+83,Building 4,37,10,way/624084171,no photo found,,,,,,,
+84,Building 6,37,10,way/892742473,no photo found,,,,,,,
+85,Platinum Office Tower,31,10,way/775891992,ok,085_platinum-office-tower.jpg,https://www.mapillary.com/app/?pKey=1632880514507921,2026-01-09,Yivan000,40,1,CC BY-SA 4.0
+86,Sinocan Corporate Center,31,10,way/706248370,ok,086_sinocan-corporate-center.jpg,https://www.mapillary.com/app/?pKey=1171785563835720,2024-04-06,kaart_4,169,2,CC BY-SA 4.0
+87,Solaire Casino,31,10,way/315848440,ok,087_solaire-casino.jpg,https://www.mapillary.com/app/?pKey=450590864180629,2024-04-06,kaart_4,115,0,CC BY-SA 4.0
+88,Aria,26,7,way/553651257,ok,088_aria.jpg,https://www.mapillary.com/app/?pKey=1370703224255385,2026-01-09,Yivan000,34,3,CC BY-SA 4.0
+89,Blanca,26,7,way/553651256,ok,089_blanca.jpg,https://www.mapillary.com/app/?pKey=1147664526049235,2022-03-17,kaart_4,48,0,CC BY-SA 4.0
+90,Esperanza,26,7,way/1063033271,ok,090_esperanza.jpg,https://www.mapillary.com/app/?pKey=1198897182335822,2026-01-09,Yivan000,128,2,CC BY-SA 4.0
+91,Fidela,26,7,way/1063033280,ok,091_fidela.jpg,https://www.mapillary.com/app/?pKey=5193544417355789,2022-03-16,kaart_4,120,0,CC BY-SA 4.0
+92,Leonia Tower,26,7,way/1063033278,ok,092_leonia-tower.jpg,https://www.mapillary.com/app/?pKey=518240009815440,2022-03-16,kaart_4,146,0,CC BY-SA 4.0
+93,Zebrina Tower,26,7,way/1063033270,ok,093_zebrina-tower.jpg,https://www.mapillary.com/app/?pKey=891092566979490,2026-01-09,Yivan000,85,3,CC BY-SA 4.0
+94,8912 Asean Ave,25,8,way/703809849,ok,094_8912-asean-ave.jpg,https://www.mapillary.com/app/?pKey=1506281013634183,2024-04-06,kaart_4,68,0,CC BY-SA 4.0
+95,Alpina Condominium A,25,8,way/890778504,no photo found,,,,,,,
+96,Alpina Condominium B,25,8,way/1151689488,no photo found,,,,,,,
+97,Alpina Condominium C,25,8,way/1151689487,no photo found,,,,,,,
+98,BIN 3,25,8,way/290183000,ok,098_bin-3.jpg,https://www.mapillary.com/app/?pKey=469363116046467,2024-05-04,kaartcam,101,2,CC BY-SA 4.0
